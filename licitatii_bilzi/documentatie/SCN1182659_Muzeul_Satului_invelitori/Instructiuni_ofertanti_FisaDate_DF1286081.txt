@@ -1,0 +1,1428 @@
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+
+                                           Instructiuni pentru ofertanti/candidati
+                                                        (Fisa de date)
+                                                    Tip anunt: Anunt de participare simplificat
+                                                      Tip Legislatie: Legea nr. 98/23.05.2016
+
+
+
+          S-a organizat o consultare de piata: Nu
+
+
+Sectiunea I Autoritatea contractanta
+
+    I.1) Denumire si adrese
+    MUZEUL NATIONAL AL SATULUI "DIMITRIE GUSTI"
+    Cod de identificare fiscala: 4754848; Adresa: Strada: Kiseleff Pavel Dimitrievici, g-ral., nr. 28-30; Localitate: Bucuresti; Cod Postal: 011347;
+    Tara: Romania; Codul NUTS: RO321 Bucureşti; Adresa de e-mail: achpub_mnsdg@yahoo.com; Nr de telefon: 0730642809; Fax: +40
+    213179068; Persoana de contact: Mariana Bondrea; Adresa web a sediului principal al autoritatii/entitatii contractante(URL)
+    http://www.muzeul-satului.ro; Adresa web a profilului cumparatorului: https://www.e-licitatie.ro;
+
+
+    I.2) Achizitie comuna
+    Contractul implica o achizitie comuna: Nu
+    Contractul este atribuit de un organism central de achizitie: Nu
+    Rolul organismului central pe achizitie: -
+
+
+    I.3) Comunicare
+    Documentele de achizitii publice sunt disponibile pentru acces direct, nerestrictionat, complet si gratuit la (Website): https://www.e-
+    licitatie.ro
+    Numar zile pana la care se pot solicita clarificari inainte de data limita de depunere a ofertelor/candidaturilor 6
+    Informatii suplimentare pot fi obtinute de la:
+    Ofertele, candidaturile sau cererile de participare trebuie depuse la:
+
+
+    I.4) Tipul autoritatii contractante
+    Minister sau orice altă autoritate națională sau federală
+
+
+    I.5) Activitate principala
+    Recreere, cultura si religie
+
+
+Sectiunea II Obiectul contractului
+    II.1 Obiectul achizitiei
+          II.1.1 Titlu:
+          Lucrări de restaurare a obiectivelor muzeale din cadrul Muzeului Naţional al Satului “Dimitrie Gusti”
+          Numar de referinta atribuit dosarului de autoritatea contractanta: 6176/11.11.2026
+
+
+          II.1.2 Cod CPV Principal:
+          45454100-5 Lucrari de restaurare (Rev.2)
+
+
+          II.1.3 Tip de contract:
+          Lucrari
+          Executarea, prin orice mijloace, a unei lucrari, conform cerintelor specificate de autoritatea contractanta
+
+
+          II.1.4 Descrierea succinta a contractului sau a achizitiei/achizitiilor
+                   Lucrări de restaurare a obiectivelor muzeale din cadrul Muzeului Naţional al Satului “Dimitrie Gusti”
+
+
+          II.1.5) Valoarea totala estimata:
+          Valoarea estimata fara TVA : 267945,84 ; Moneda: RON
+
+
+          Alte valori:
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                Pagina 1
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+
+          II.1.6) Impartire in loturi:
+          Da
+          Pot fi depuse oferte pentru: Numarul maxim de loturi
+          Numarul maxim de loturi care pot fi atribuite unui singur ofertant 4
+
+
+    II.2 Descriere
+          II.2.1 - Denumire lot
+          1 - - Lucrări de refacere a învelitorii Șurei Drăguș, jud. Brașov
+
+
+          II.2.2 Coduri CPV aditionale
+          Cod CPV Principal: Lucrari la invelitoarea acoperisului (Rev.2)
+
+
+          II.2.3 Locul de executare
+          Cod NUTS: RO321 Bucureşti
+          Locul principal de executare:
+          Muzeul Naţional al Satului Dimitrie Gusti, Șos. Kiseleff nr. 28-30, sector 1, 011347, București
+
+
+          II.2.4 Descrierea achizitiei publice
+          (natura si cantitatea lucrarilor, produselor sau serviciilor sau o mentiune privind nevoile si cerintele)
+          Lucrări de refacere a învelitorii Șurei Drăguș, jud. Brașov, din cadrul Muzeului Naţional al Satului Dimitrie Gusti, conform cerințelor
+          solicitate in caietul de sarcini. Muzeul pune la dispozitie materiale in valoare de 20.382,00 lei TVA inclus.
+
+
+          II.2.5 Criterii de atribuire
+          Cel mai bun raport calitate – pret
+
+
+
+               Denumire factor evaluare                Descriere                               Pondere
+
+               Pretul ofertei                          Componenta financiara                   30%
+                                                                                               Punctaj maxim factor: 30
+
+               Algoritm de calcul: Punctajul se acorda astfel: a) Pentru cel mai scazut dintre preturi se acorda punctajul maxim
+               alocat; b) Pentru celelalte preturi ofertate punctajul P(n) se calculeaza proportional, astfel: P(n) = (Pret minim
+               ofertat / Pret n) x punctaj maxim alocat.
+
+               Calificarea și experiența               Calificarea și experiența               30%
+               personalului                            personalului
+                                                                                               Punctaj maxim factor: 30
+
+               Algoritm de calcul: Pentru 5 persoane atestate* se acordă punctaj maxim.
+               - Pentru mai puțin de 5 persoane atestate*, punctajul va scădea cu 6 puncte pentru fiecare persoană* în minus.
+               *Restauratori lemn, dulgheri-restauratori, meșteri constructori în tehnici tradiționale. Acest tip de intervenție
+               necesită meșteri specializați, cu o vastă experiență în restaurarea învelitorilor din snopi de paie de secară.
+
+               Experiența în lucrări similare          Experiența în lucrări similare          40%
+               (intervenții, consolidări, restaurări   (intervenții, consolidări, restaurări
+               de monumente istorice/etnografice       de monumente istorice/etnografice       Punctaj maxim factor: 40
+               – case, anexe, biserici etc.)           – case, anexe, biserici etc.)
+
+               Algoritm de calcul: Pentru 10 contracte încheiate și finalizate se acordă punctajul maxim. - Pentru mai puțin de
+               10 contracte, punctajul va scădea cu 4 puncte pentru fiecare contract în minus.
+
+               Punctaj maxim total: 100
+
+
+
+          II.2.6 Valoarea totala estimata
+          Valoarea estimata fara TVA : 58537,94; Moneda: RON
+
+
+          Alte valori:
+          Valoarea garantiei de participare: 585,38 - RON (1,0000%)
+
+
+          II.2.7 Durata contractului, concesiunii, a acordului-cadru sau a sistemului dinamic de achizitii
+          Durata in luni: 1; Durata in zile : -
+          Contractul se reinnoiesteNuNumarul de reinnoiri : 0
+
+
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                 Pagina 2
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+
+          II.2.10 Informatii privind variantele
+          Vor fi acceptate variante: Nu
+          II.2.11 Informatii privind optiunile
+          Optiuni: Nu
+          II.2.12 Informatii privind cataloagele electronice
+          Ofertele trebuie sa fie prezentate sub forma de cataloage electronice sau sa includa un catalog electronic: Nu
+          II.2.13 Informatii despre fondurile Uniunii Europene
+          Achizitia se refera la un proiect si/sau program finantat din fonduri ale Uniunii Europene: Nu
+          II.2.14 Informatii suplimentare
+          -
+          Procedura reprezinta o reluare a unei proceduri sau lot din trecut?
+          Nu
+
+
+          Este necesar a se completa formularul cu utilaje disponibile pentru contract?
+          Achizitia se refera la un proiect in care se solicita operatorilor economici sa declare utilajele pe care le vor utiliza in derularea
+          contractului (Conform HG NR. 342/2022): Nu
+
+
+          Incadrarea achizitiei in categoriile de produse si servicii la care se pot aplica criterii de atribuire ecologice
+
+          Autoritatea contractanta certifica in mod explicit ca a verificat categoriile prevazute in HG 427 din 24 aprilie 2025 pentru aprobarea
+          Programului national de achizitii ecologice 2025-2030 si achizitia pe care o deruleaza nu se poate incadra la nici una dintre acestea
+
+
+          Achizitie strategica
+          Procedura de achizitii are scopul de a reduce impactul achizitiei asupra mediului, de a indeplini obiectivele sociale si/sau de a
+          cumpara o lucrare, un bun sau un serviciu inovator. (BT-06) Nu
+
+
+          Achizitie ecologica
+          Contractul implica un proces de achizitii de bunuri, servicii si lucrari cu un impact de mediu redus pe toata durata de viata a
+          acestora. (BT-774) Nu
+
+
+          Achizitie sociala
+          Contractul urmareste un obiectiv social promovat de lucrarile, de bunurile sau de serviciile respective (de exemplu, conditii de
+          munca echitabile). (BT-775) Nu
+
+
+          Achizitie in domeniul inovarii
+          Contractul implica achizitionare de lucrari, bunuri sau servicii inovatoare. (BT-776) Nu
+
+
+          Accesibilitate
+          Sunt utilizate in specificatiile tehnice a criteriilor de accesibilitate pentru persoanele cu handicap (BT-754) Nu
+
+
+
+          II.2.1 - Denumire lot
+          2 - - Lucrări de refacere a învelitorii Șurei Paros din cadrul Gospodăriei Clopotiva
+
+
+          II.2.2 Coduri CPV aditionale
+          Cod CPV Principal: Lucrari la invelitoarea acoperisului (Rev.2)
+
+
+          II.2.3 Locul de executare
+          Cod NUTS: RO321 Bucureşti
+          Locul principal de executare:
+          Muzeul Naţional al Satului Dimitrie Gusti, Șos. Kiseleff nr. 28-30, sector 1, 011347, București
+
+
+          II.2.4 Descrierea achizitiei publice
+          (natura si cantitatea lucrarilor, produselor sau serviciilor sau o mentiune privind nevoile si cerintele)
+          Lucrări de refacere a învelitorii Șurei Paros din cadrul Gospodăriei Clopotiva, din cadrul Muzeului Naţional al Satului Dimitrie Gusti,
+          conform cerințelor solicitate in caietul de sarcini. Muzeul pune la dispozitie materiale in valoare de 14.599,20 lei TVA inclus.
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                    Pagina 3
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+
+
+          II.2.5 Criterii de atribuire
+          Cel mai bun raport calitate – pret
+
+
+
+               Denumire factor evaluare                Descriere                                Pondere
+
+               Pretul ofertei                          Componenta financiara                    30%
+                                                                                                Punctaj maxim factor: 30
+
+               Algoritm de calcul: Punctajul se acorda astfel: a) Pentru cel mai scazut dintre preturi se acorda punctajul maxim
+               alocat; b) Pentru celelalte preturi ofertate punctajul P(n) se calculeaza proportional, astfel: P(n) = (Pret minim
+               ofertat / Pret n) x punctaj maxim alocat.
+
+               Calificarea și experiența               Calificarea și experiența                30%
+               personalului                            personalului
+                                                                                                Punctaj maxim factor: 30
+
+               Algoritm de calcul: Pentru 5 persoane atestate* se acordă punctaj maxim. - Pentru mai puțin de 5 persoane
+               atestate*, punctajul va scădea cu 6 puncte pentru fiecare persoană* în minus. *Restauratori lemn, dulgheri-
+               restauratori, meșteri constructori în tehnici tradiționale. Acest tip de intervenție necesită meșteri specializați, cu
+               o vastă experiență în restaurarea învelitorilor din snopi de paie de secară.
+
+               Experiența în lucrări similare          Experiența în lucrări similare           40%
+               (intervenții, consolidări, restaurări   (intervenții, consolidări, restaurări
+               de monumente istorice/etnografice       de monumente istorice/etnografice        Punctaj maxim factor: 40
+               – case, anexe, biserici etc.)           – case, anexe, biserici etc.)
+
+               Algoritm de calcul: Pentru 10 contracte încheiate și finalizate se acordă punctajul maxim. - Pentru mai puțin de
+               10 contracte, punctajul va scădea cu 4 puncte pentru fiecare contract în minus..
+
+               Punctaj maxim total: 100
+
+
+
+          II.2.6 Valoarea totala estimata
+          Valoarea estimata fara TVA : 42237,42; Moneda: RON
+
+
+          Alte valori:
+          Valoarea garantiei de participare: 422,37 - RON (1,0000%)
+
+
+          II.2.7 Durata contractului, concesiunii, a acordului-cadru sau a sistemului dinamic de achizitii
+          Durata in luni: 1; Durata in zile : -
+          Contractul se reinnoiesteNuNumarul de reinnoiri : 0
+
+
+          II.2.10 Informatii privind variantele
+          Vor fi acceptate variante: Nu
+          II.2.11 Informatii privind optiunile
+          Optiuni: Nu
+          II.2.12 Informatii privind cataloagele electronice
+          Ofertele trebuie sa fie prezentate sub forma de cataloage electronice sau sa includa un catalog electronic: Nu
+          II.2.13 Informatii despre fondurile Uniunii Europene
+          Achizitia se refera la un proiect si/sau program finantat din fonduri ale Uniunii Europene: Nu
+          II.2.14 Informatii suplimentare
+          -
+          Procedura reprezinta o reluare a unei proceduri sau lot din trecut?
+          Nu
+
+
+          Este necesar a se completa formularul cu utilaje disponibile pentru contract?
+          Achizitia se refera la un proiect in care se solicita operatorilor economici sa declare utilajele pe care le vor utiliza in derularea
+          contractului (Conform HG NR. 342/2022): Nu
+
+
+          Incadrarea achizitiei in categoriile de produse si servicii la care se pot aplica criterii de atribuire ecologice
+
+          Autoritatea contractanta certifica in mod explicit ca a verificat categoriile prevazute in HG 427 din 24 aprilie 2025 pentru aprobarea
+          Programului national de achizitii ecologice 2025-2030 si achizitia pe care o deruleaza nu se poate incadra la nici una dintre acestea
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                    Pagina 4
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+
+
+          Achizitie strategica
+          Procedura de achizitii are scopul de a reduce impactul achizitiei asupra mediului, de a indeplini obiectivele sociale si/sau de a
+          cumpara o lucrare, un bun sau un serviciu inovator. (BT-06) Nu
+
+
+          Achizitie ecologica
+          Contractul implica un proces de achizitii de bunuri, servicii si lucrari cu un impact de mediu redus pe toata durata de viata a
+          acestora. (BT-774) Nu
+
+
+          Achizitie sociala
+          Contractul urmareste un obiectiv social promovat de lucrarile, de bunurile sau de serviciile respective (de exemplu, conditii de
+          munca echitabile). (BT-775) Nu
+
+
+          Achizitie in domeniul inovarii
+          Contractul implica achizitionare de lucrari, bunuri sau servicii inovatoare. (BT-776) Nu
+
+
+          Accesibilitate
+          Sunt utilizate in specificatiile tehnice a criteriilor de accesibilitate pentru persoanele cu handicap (BT-754) Nu
+
+
+
+          II.2.1 - Denumire lot
+          3 - - Lucrări de refacere a învelitorilor Stânei Sebeș – Șugag, jud. Alba
+
+
+          II.2.2 Coduri CPV aditionale
+          Cod CPV Principal: Lucrari la invelitoarea acoperisului (Rev.2)
+
+
+          II.2.3 Locul de executare
+          Cod NUTS: RO321 Bucureşti
+          Locul principal de executare:
+          Muzeul Naţional al Satului Dimitrie Gusti, Șos. Kiseleff nr. 28-30, sector 1, 011347, București
+
+
+          II.2.4 Descrierea achizitiei publice
+          (natura si cantitatea lucrarilor, produselor sau serviciilor sau o mentiune privind nevoile si cerintele)
+          Lucrări de refacere a învelitorilor Stânei Sebeș – Șugag, jud. Alba, din cadrul Muzeului Naţional al Satului Dimitrie Gusti, conform
+          cerințelor solicitate in caietul de sarcini.
+
+
+          II.2.5 Criterii de atribuire
+          Cel mai bun raport calitate – pret
+
+
+
+               Denumire factor evaluare                Descriere                               Pondere
+
+               Pretul ofertei                          Componenta financiara                   30%
+                                                                                               Punctaj maxim factor: 30
+
+               Algoritm de calcul: Punctajul se acorda astfel: a) Pentru cel mai scazut dintre preturi se acorda punctajul maxim
+               alocat; b) Pentru celelalte preturi ofertate punctajul P(n) se calculeaza proportional, astfel: P(n) = (Pret minim
+               ofertat / Pret n) x punctaj maxim alocat.
+
+               Calificarea și experiența               Calificarea și experiența               30%
+               personalului                            personalului
+                                                                                               Punctaj maxim factor: 30
+
+               Algoritm de calcul: Pentru 5 persoane atestate* se acordă punctaj maxim. - Pentru mai puțin de 5 persoane
+               atestate*, punctajul va scădea cu 6 puncte pentru fiecare persoană* în minus. *Restauratori lemn, dulgheri-
+               restauratori, meșteri constructori în tehnici tradiționale.
+
+               Experiența în lucrări similare          Experiența în lucrări similare          40%
+               (intervenții, consolidări, restaurări   (intervenții, consolidări, restaurări
+               de monumente istorice/etnografice       de monumente istorice/etnografice       Punctaj maxim factor: 40
+               – case, anexe, biserici etc.)           – case, anexe, biserici etc.)
+
+               Algoritm de calcul: Pentru 10 contracte încheiate și finalizate se acordă punctajul maxim. - Pentru mai puțin de
+               10 contracte, punctajul va scădea cu 4 puncte pentru fiecare contract în minus.
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                  Pagina 5
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+               Punctaj maxim total: 100
+
+
+
+          II.2.6 Valoarea totala estimata
+          Valoarea estimata fara TVA : 98223,41; Moneda: RON
+
+
+          Alte valori:
+          Valoarea garantiei de participare: 982,23 - RON (1,0000%)
+
+
+          II.2.7 Durata contractului, concesiunii, a acordului-cadru sau a sistemului dinamic de achizitii
+          Durata in luni: 1; Durata in zile : -
+          Contractul se reinnoiesteNuNumarul de reinnoiri : 0
+
+
+          II.2.10 Informatii privind variantele
+          Vor fi acceptate variante: Nu
+          II.2.11 Informatii privind optiunile
+          Optiuni: Nu
+          II.2.12 Informatii privind cataloagele electronice
+          Ofertele trebuie sa fie prezentate sub forma de cataloage electronice sau sa includa un catalog electronic: Nu
+          II.2.13 Informatii despre fondurile Uniunii Europene
+          Achizitia se refera la un proiect si/sau program finantat din fonduri ale Uniunii Europene: Nu
+          II.2.14 Informatii suplimentare
+          -
+          Procedura reprezinta o reluare a unei proceduri sau lot din trecut?
+          Nu
+
+
+          Este necesar a se completa formularul cu utilaje disponibile pentru contract?
+          Achizitia se refera la un proiect in care se solicita operatorilor economici sa declare utilajele pe care le vor utiliza in derularea
+          contractului (Conform HG NR. 342/2022): Nu
+
+
+          Incadrarea achizitiei in categoriile de produse si servicii la care se pot aplica criterii de atribuire ecologice
+
+          Autoritatea contractanta certifica in mod explicit ca a verificat categoriile prevazute in HG 427 din 24 aprilie 2025 pentru aprobarea
+          Programului national de achizitii ecologice 2025-2030 si achizitia pe care o deruleaza nu se poate incadra la nici una dintre acestea
+
+
+          Achizitie strategica
+          Procedura de achizitii are scopul de a reduce impactul achizitiei asupra mediului, de a indeplini obiectivele sociale si/sau de a
+          cumpara o lucrare, un bun sau un serviciu inovator. (BT-06) Nu
+
+
+          Achizitie ecologica
+          Contractul implica un proces de achizitii de bunuri, servicii si lucrari cu un impact de mediu redus pe toata durata de viata a
+          acestora. (BT-774) Nu
+
+
+          Achizitie sociala
+          Contractul urmareste un obiectiv social promovat de lucrarile, de bunurile sau de serviciile respective (de exemplu, conditii de
+          munca echitabile). (BT-775) Nu
+
+
+          Achizitie in domeniul inovarii
+          Contractul implica achizitionare de lucrari, bunuri sau servicii inovatoare. (BT-776) Nu
+
+
+          Accesibilitate
+          Sunt utilizate in specificatiile tehnice a criteriilor de accesibilitate pentru persoanele cu handicap (BT-754) Nu
+
+
+
+          II.2.1 - Denumire lot
+          4 - - Lucrări de refacere a învelitorii Cabanei forestiere, Valea Doftanei, jud. Prahova
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                    Pagina 6
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+
+
+          II.2.2 Coduri CPV aditionale
+          Cod CPV Principal: Lucrari la invelitoarea acoperisului (Rev.2)
+
+
+          II.2.3 Locul de executare
+          Cod NUTS: RO321 Bucureşti
+          Locul principal de executare:
+          Muzeul Naţional al Satului Dimitrie Gusti, Șos. Kiseleff nr. 28-30, sector 1, 011347, București
+
+
+          II.2.4 Descrierea achizitiei publice
+          (natura si cantitatea lucrarilor, produselor sau serviciilor sau o mentiune privind nevoile si cerintele)
+          Lucrări de refacere a învelitorii Cabanei forestiere, Valea Doftanei, jud. Prahova, din cadrul Muzeului Naţional al Satului Dimitrie
+          Gusti, conform cerințelor solicitate in caietul de sarcini.
+
+
+          II.2.5 Criterii de atribuire
+          Cel mai bun raport calitate – pret
+
+
+
+               Denumire factor evaluare                Descriere                               Pondere
+
+               Pretul ofertei                          Componenta financiara                   30%
+                                                                                               Punctaj maxim factor: 30
+
+               Algoritm de calcul: Punctajul se acorda astfel: a) Pentru cel mai scazut dintre preturi se acorda punctajul maxim
+               alocat; b) Pentru celelalte preturi ofertate punctajul P(n) se calculeaza proportional, astfel: P(n) = (Pret minim
+               ofertat / Pret n) x punctaj maxim alocat.
+
+               Calificarea și experiența               Calificarea și experiența               30%
+               personalului                            personalului
+                                                                                               Punctaj maxim factor: 30
+
+               Algoritm de calcul: Pentru 5 persoane atestate* se acordă punctaj maxim. - Pentru mai puțin de 5 persoane
+               atestate*, punctajul va scădea cu 6 puncte pentru fiecare persoană* în minus. *Restauratori lemn, dulgheri-
+               restauratori, meșteri constructori în tehnici tradiționale.
+
+               Experiența în lucrări similare          Experiența în lucrări similare          40%
+               (intervenții, consolidări, restaurări   (intervenții, consolidări, restaurări
+               de monumente istorice/etnografice       de monumente istorice/etnografice       Punctaj maxim factor: 40
+               – case, anexe, biserici etc.)           – case, anexe, biserici etc.)
+
+               Algoritm de calcul: Pentru 10 contracte încheiate și finalizate se acordă punctajul maxim. - Pentru mai puțin de
+               10 contracte, punctajul va scădea cu 4 puncte pentru fiecare contract în minus.
+
+               Punctaj maxim total: 100
+
+
+
+          II.2.6 Valoarea totala estimata
+          Valoarea estimata fara TVA : 68947,07; Moneda: RON
+
+
+          Alte valori:
+          Valoarea garantiei de participare: 689,47 - RON (1,0000%)
+
+
+          II.2.7 Durata contractului, concesiunii, a acordului-cadru sau a sistemului dinamic de achizitii
+          Durata in luni: 1; Durata in zile : -
+          Contractul se reinnoiesteNuNumarul de reinnoiri : 0
+
+
+          II.2.10 Informatii privind variantele
+          Vor fi acceptate variante: Nu
+          II.2.11 Informatii privind optiunile
+          Optiuni: Nu
+          II.2.12 Informatii privind cataloagele electronice
+          Ofertele trebuie sa fie prezentate sub forma de cataloage electronice sau sa includa un catalog electronic: Nu
+          II.2.13 Informatii despre fondurile Uniunii Europene
+          Achizitia se refera la un proiect si/sau program finantat din fonduri ale Uniunii Europene: Nu
+          II.2.14 Informatii suplimentare
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                 Pagina 7
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+
+          -
+          Procedura reprezinta o reluare a unei proceduri sau lot din trecut?
+          Nu
+
+
+          Este necesar a se completa formularul cu utilaje disponibile pentru contract?
+          Achizitia se refera la un proiect in care se solicita operatorilor economici sa declare utilajele pe care le vor utiliza in derularea
+          contractului (Conform HG NR. 342/2022): Nu
+
+
+          Incadrarea achizitiei in categoriile de produse si servicii la care se pot aplica criterii de atribuire ecologice
+
+          Autoritatea contractanta certifica in mod explicit ca a verificat categoriile prevazute in HG 427 din 24 aprilie 2025 pentru aprobarea
+          Programului national de achizitii ecologice 2025-2030 si achizitia pe care o deruleaza nu se poate incadra la nici una dintre acestea
+
+
+          Achizitie strategica
+          Procedura de achizitii are scopul de a reduce impactul achizitiei asupra mediului, de a indeplini obiectivele sociale si/sau de a
+          cumpara o lucrare, un bun sau un serviciu inovator. (BT-06) Nu
+
+
+          Achizitie ecologica
+          Contractul implica un proces de achizitii de bunuri, servicii si lucrari cu un impact de mediu redus pe toata durata de viata a
+          acestora. (BT-774) Nu
+
+
+          Achizitie sociala
+          Contractul urmareste un obiectiv social promovat de lucrarile, de bunurile sau de serviciile respective (de exemplu, conditii de
+          munca echitabile). (BT-775) Nu
+
+
+          Achizitie in domeniul inovarii
+          Contractul implica achizitionare de lucrari, bunuri sau servicii inovatoare. (BT-776) Nu
+
+
+          Accesibilitate
+          Sunt utilizate in specificatiile tehnice a criteriilor de accesibilitate pentru persoanele cu handicap (BT-754) Nu
+
+
+
+    II.3 Ajustarea pretului contractului
+          Nu
+
+
+Sectiunea III Informatii juridice, economice, financiare si tehnice
+
+
+    III.1) CONDITII DE PARTICIPARE:
+
+          III.1.1 a) Situatia personala a candidatului sau ofertantului
+          Motive de excludere aplicabile în temeiul legislației selectate pentru procedură:
+          1. Corupție
+          2. Frauda
+          3. Participarea la o organizație criminală
+          4. Infracțiuni teroriste sau infracțiuni legate de activități teroriste
+          5. Munca copiilor și alte forme de trafic de persoane
+          6. Combaterea spălării banilor sau a finanțării terorismului
+          7. Încălcarea obligației de plată a impozitelor
+          8. Încălcarea obligației de plată a contribuțiilor la asigurările sociale
+          Motive de excludere indicate de autoritatea contractantă:
+          Cerinta 1:
+          Motiv excludere:
+          Încălcarea obligațiilor în domeniile legislației de mediu
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                    Pagina 8
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 2:
+          Motiv excludere:
+          Încălcarea obligațiilor în domeniile legislației sociale
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 3:
+          Motiv excludere:
+          Încălcarea obligațiilor în domeniile legislației muncii
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                Pagina 9
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 4:
+          Motiv excludere:
+          Faliment
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 5:
+          Motiv excludere:
+          Insolvență
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                               Pagina 10
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 6:
+          Motiv excludere:
+          Concordat
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 7:
+          Motiv excludere:
+          Situații similare, în temeiul legislației naționale, cum ar fi falimentul
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                               Pagina 11
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 8:
+          Motiv excludere:
+          Active administrate de lichidator
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 9:
+          Motiv excludere:
+          Activitățile economice sunt suspendate
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                               Pagina 12
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+          1, 2, 3, 4
+
+
+          Cerinta 10:
+          Motiv excludere:
+          Abaterea profesională gravă
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 11:
+          Motiv excludere:
+          Acorduri cu alți operatori economici care vizează denaturarea concurenței
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 12:
+          Motiv excludere:
+          Conflict de interese care decurge din participarea la procedura de achiziții publice
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                               Pagina 13
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+          Descriere:
+          Persoanele ce dețin funcții de decizie în ceea ce privește organizarea, derularea și finalizarea acestei proceduri de atribuire, în sensul
+          art. 167 alin. (1) lit. e) din Legea nr. 98/2016, cu modificările şi completările ulterioare, coroborat cu art. 21 alin. (3) lit. a) din HG nr.
+          395/2016, cu modificările și completările ulterioare, sunt:
+          1. Paulina Popoiu – Manager
+          2. Virginia Goean – Director Economic
+          3. Rareş-Ioan Dina – Director Patrimoniu Imobil
+          4. Maria Ungureanu – Şef Serviciu Planificare bugetară, resurse financiare, finanțări nerambursabile,           contabilitate, salarizare
+          5. Mariana Bondrea – Şef Serviciu Achiziţii Publice, Gestiuni, Vânzări, Inventare
+          6 Liana Tinca – Referent
+          7. Nicoleta Constantin – Consilier Juridic
+          8 Petre Terescenco – Muzeograf
+          9. Oana-Andreea Catrina – Referent
+          10. Gabriel-Cătălin Stoian - Muzeograf
+          11. Florian Dumitrache – Muzeograf
+          12. Ala Movileanu – Șef Secție Muzeul Costumului Popular – Expoziții Temporare
+          13. Iulia Cornelia Anania - Biolog
+          14. Gabriela Matei – Consilier Juridic
+          15. Eugen Țepeș-Stroia – Muzeograf
+          16. Adriana Loghin – Conservator
+          În conformitate cu art. 193 din Legea nr. 98/2016, ofertanții vor completa DUAE, urmand ca la solicitarea autorității contractante,
+          ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte documente justificative, precum certificate
+          constatatoare emise de ONRC și/sau alte documente echivalente emise de autoritățile competente din țara în care este stabilit
+          operatorul economic. Mentionam faptul ca ofertantul/subcontractantul/tertul sustinator nu trebuie sa se regaseasca in situatiile
+          prevazute la art.59-60 din Legea 98/2016 privind achizitiile publice, cu modificarile si completarile ulterioare. Încadrarea în situația
+          prevăzută la art. 59-60 din Legea nr. 98/2016 privind achizițiile publice, cu modificările și completările ulterioare atrage excluderea
+          ofertantului din cadrul procedurii aplicate pentru atribuirea contractului.
+          Autoritatea contractanta solicita o declarație privind respectarea, de către Ofertanți/Terți susținători/Subcontractanți, a prevederilor
+          stipulate de REGULAMENTUL (UE) 833/2014, modificat prin REGULAMENTUL (UE) 2022/576 al Consiliului din 8 aprilie 2022, privind
+          măsuri restrictive, având în vedere acțiunile Rusiei de destabilizare a situației în Ucraina.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 13:
+          Motiv excludere:
+          Implicare directă sau indirectă în pregătirea acestei proceduri de achiziții publice
+          Descriere:
+          Persoanele ce dețin funcții de decizie în ceea ce privește organizarea, derularea și finalizarea acestei proceduri de atribuire, în sensul
+          art. 167 alin. (1) lit. e) din Legea nr. 98/2016, cu modificările şi completările ulterioare, coroborat cu art. 21 alin. (3) lit. a) din HG nr.
+          395/2016, cu modificările și completările ulterioare, sunt:
+          1. Paulina Popoiu – Manager
+          2. Virginia Goean – Director Economic
+          3. Rareş-Ioan Dina – Director Patrimoniu Imobil
+          4. Maria Ungureanu – Şef Serviciu Planificare bugetară, resurse financiare, finanțări nerambursabile,           contabilitate, salarizare
+          5. Mariana Bondrea – Şef Serviciu Achiziţii Publice, Gestiuni, Vânzări, Inventare
+          6 Liana Tinca – Referent
+          7. Nicoleta Constantin – Consilier Juridic
+          8 Petre Terescenco – Muzeograf
+          9. Oana-Andreea Catrina – Referent
+          10. Gabriel-Cătălin Stoian - Muzeograf
+          11. Florian Dumitrache – Muzeograf
+          12. Ala Movileanu – Șef Secție Muzeul Costumului Popular – Expoziții Temporare
+          13. Iulia Cornelia Anania - Biolog
+          14. Gabriela Matei – Consilier Juridic
+          15. Eugen Țepeș-Stroia – Muzeograf
+          16. Adriana Loghin – Conservator
+          În conformitate cu art. 193 din Legea nr. 98/2016, ofertanții vor completa DUAE, urmand ca la solicitarea autorității contractante,
+          ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte documente justificative, precum certificate
+          constatatoare emise de ONRC și/sau alte documente echivalente emise de autoritățile competente din țara în care este stabilit
+          operatorul economic. Mentionam faptul ca ofertantul/subcontractantul/tertul sustinator nu trebuie sa se regaseasca in situatiile
+          prevazute la art.59-60 din Legea 98/2016 privind achizitiile publice, cu modificarile si completarile ulterioare. Încadrarea în situația
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                    Pagina 14
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+          prevăzută la art. 59-60 din Legea nr. 98/2016 privind achizițiile publice, cu modificările și completările ulterioare atrage excluderea
+          ofertantului din cadrul procedurii aplicate pentru atribuirea contractului.
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 14:
+          Motiv excludere:
+          Încetare anticipată, daune-interese sau alte sancțiuni comparabile
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          Cerinta 15:
+          Motiv excludere:
+          Au fost găsiți vinovați de fals în declarații, au divulgat informații, nu au putut furniza documentele necesare și au obținut informații
+          confidențiale ale acestei proceduri
+          Descriere:
+          Se va completa DUAE în conformitate cu art. 193 alin. (1) din Legea nr. 98/2016. Documentele justificative care probează
+          îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate la solicitarea autorității contractante, doar de către
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                               Pagina 15
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+          ofertantul clasat pe primul loc după aplicarea criteriului de atribuire. Documentele suport includ, dar nu se limitează la: caziere
+          judiciare, certificate de atestare fiscală și / sau alte documente justificative sau alte documente echivalente emise de autoritățile
+          competente din țara în care este stabilit operatorul economic. Menționam că ofertanții nu trebuie să se afle în situația de excludere
+          prevăzute la art. 167 din Legea nr. 98/2016. În acest sens, în conformitate cu art. 193 din aceeași lege, ofertanții vor completa DUAE,
+          urmând ca, la solicitarea autorității contractante, ofertantul clasat pe primul loc în urma aplicării criteriului de atribuire să prezinte
+          documente justificative, valabile la momentul prezentării.
+          Documentele justificative pot fi:
+          a) pentru sediul principal certificate fiscale cu privire la plata impozitelor, taxelor sau a contribuțiilor la bugetul general consolidat
+          (buget de stat etc.) valabile la momentul prezentării, iar pentru sediile secundare/punctele de lucru, se va prezenta o declarație pe
+          propria răspundere;
+          b) cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al
+          respectivului operator economic, sau a celor cu putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă
+          din certificatul constatator emis de ONRC / actul constitutiv;
+          c) după caz, documente prin care se demonstrează faptul ca operatorul economic poate beneficia de derogările prevăzute la art.
+          166 alin. (2), art. 167 alin. (2), art. 171 din Legea 98/2016 privind achizițiile publice; Modalitatea prin care poate fi demonstrată
+          îndeplinirea cerinței: se va completa DUAE de către operatorii economici participanți la procedura de atribuire cu informațiile
+          aferente situației lor. Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE care sa prezinte
+          informații reale/actuale la data prezentării acestora, sau în cazul ofertanților străini, documente echivalente emise în țara de
+          rezidență.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+
+          III.1.1 b) Capacitatea de exercitare a activitatii profesionale
+          Cerinta 1:
+          Loturile: 1,2,3,4
+          Înscrierea în registrul comerțului
+          Criteriu selectie:
+          Înregistrare într-un registru comercial
+          Descriere:
+          Operatorii Economici (Ofertant individual, membru al Asocierii, Subcontractant) trebuie să fie înscriși într-un registru profesional sau
+          comercial din țara în care sunt stabiliți.
+          Cerința minimă menționată mai sus referitoare la înscrierea într-un registru profesional sau comercial trebuie să fie îndeplinită de
+          toți Operatorii Economici implicați în procedură, indiferent de rolul acestora: Ofertant (Operator Economic individual), membru al
+          unei Asocieri, Subcontractanții nominalizați pe care se bazează Ofertantul.
+          În cazul în care Ofertantul:
+          i. este o Asociere de Operatori Economici,
+          ii. propune Subcontractanți (cunoscuți în momentul depunerii Ofertei),
+          fiecare Operator Economic va prezenta câte un DUAE (răspuns) separat, așa cum este specificat mai sus și va include informațiile
+          solicitate.
+          Operatorul economic (ofertant individual, membru al unei asocieri, subcontractant) completează informațiile aferente situației lor la
+          nivelul unui DUAE distinct.
+          Ca dovadă preliminară pentru verificarea capacității de exercitare a activității profesionale, Operatorii Economici (Ofertant individual,
+          membru al Asocierii, Subcontractant) trebuie să prezinte o declarație pe propria răspundere completată și semnată.
+          Declarația pe proprie răspundere este reprezentată de DUAE (răspuns).
+          Modalitatea prin care poate fi demonstrată îndeplinirea cerinței:
+          Se va completa DUAE de către operatorii economici participanți la procedura de atribuire a contractului de achiziție publică cu
+          informațiile solicitate de către autoritatea contractantă – informații referitoare la îndeplinirea cerințelor privind capacitatea de
+          exercitare a activității profesionale.
+          Pentru îndeplinirea obligației referitoare la modul de completare DUAE de către operatorii economici participanți la procedurile de
+          atribuire, prevăzută la art. 60 alin. (1), art. 69 alin. (1) și (3), art. 123 alin. (2) din HG nr. 395/2016, cu modificările și completările
+          ulterioare, este înscris în registrele comerciale în statul membru de stabilire, astfel cum este descris în anexa XI la Directiva
+          2014/24/UE, aceștia vor completa direct în SEAP, în secțiunea dedicată a procedurii de interes, DUAE-ul deja configurat de
+          autoritatea contractantă.
+          Ca urmare a unei solicitări exprese din partea Autorității Contractante și înainte de atribuirea contractului de achiziție publică,
+          Ofertantul (Ofertant individual sau Asociere de Operatori Economici) clasat pe primul loc după aplicarea criteriului de atribuire să
+          prezinte documente justificative actualizate prin care să demonstreze îndeplinirea tuturor criteriilor de calificare, în conformitate cu
+          informațiile cuprinse în DUAE (răspuns).
+          Toate documentele solicitate vor fi depuse în orice formă, cu semnătură electronică extinsă bazată pe un certificat calificat conform
+          Legii nr. 455/2001 privind semnătura electronică.
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                 Pagina 16
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+          Informațiile din certificatul O.N.R.C. trebuie să fie reale/actuale la data prezentării acestuia. Cerința de a prezenta documente
+          justificative actualizate este aplicabilă tuturor Operatorilor Economici care au legătură cu Ofertantul în această procedură
+          (Subcontractanți), dacă este cazul.
+          Documentele suport actualizate trebuie să:
+          i. susțină toate declarațiile incluse în DUAE (răspuns) în secțiunea/secțiunile solicitată(e)
+          ii. demonstreze că:
+          a. Operatorul Economic este constituit în mod legal în țara sa de origine și nu se află în niciuna dintre situațiile de anulare a
+          constituirii,
+          b. își desfășoară activitatea profesională în mod legal pe piață:
+          i. există corespondență între obiectul principal al Contractului și activitatea economică indicată în Actul Constitutiv al operatorului
+          Economic sub forma codului NACE (Clasificarea statistică a activităților economice în Comunitatea Europeană) sau echivalent pentru
+          Operatorul Economic/Operatorii Economici având rolul de Ofertant.
+          ii. există corespondență între activitatea asociată rolului Operatorului Economic în cadrul procedurii și activitatea economică
+          menționată în documentul de constituire a Operatorului Economic sub forma codului NACE (Clasificarea statistică a activităților
+          economice în Comunitatea Europeană) sau echivalent pentru Subcontractant/Subcontractanți.
+          Documentele justificative considerate adecvate pentru demonstrarea informațiilor incluse în DUAE (răspuns) pe care Operatorul
+          Economic le poate propune Autorității Contractante includ, se limitează la:
+          i. certificate eliberate de registrul profesional sau de registrul comerțului sau documente echivalente emise de autoritățile
+          competente din țara în care este stabilit Operatorul Economic;
+          ii. alte dovezi pe care Operatorul Economic le poate prezenta în conformitate cu legislația țării în care este stabilit.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+
+          III.1.2) Capacitatea economica si financiara
+
+          III.1.3.a) Capacitatea tehnica si/sau profesionala
+          Informatii si/sau nivel(uri) minim(e) necesare pentru evaluarea respectarii cerintelor mentionate:
+          Loturile: 1,2,3,4
+          Pentru contractele de achiziție de lucrări: executarea de lucrări de tipul specificat
+          Criteriu selectie:
+          Referințe despre lucrări specificate
+          Modalitatea de indeplinire:
+          Ofertantul face dovada îndeplinirii cerinţelor privind experienţa similară prin prezentarea unei liste cu lucrări de tipul specificat
+          executate în cursul unei perioade care acoperă cel mult ultimii 3 ani (raportați la data limită de depunere a ofertelor), cu indicarea
+          informațiilor privind: numărul și data contractului/contractelor invocat(e) drept experiență similară, beneficiarul, ponderea și/sau
+          activitățile pentru care ofertantul a fost responsabil, precum și valoarea contractului/contractelor, inclusiv a lucrărilor real executate.
+          Pentru demonstrarea experienţei similare se vor prezenta:
+          - contract de lucrări copie/ proces-verbal de recepție finală copie/ proces-verbal de recepție la terminarea lucrărilor copie/
+          recomandare beneficiar copie / fişa de experienţă similară / alte documente relevante.
+          Din aceste documente trebuie să reiasă: beneficiarul, valoarea și tipul /lucrărilor, perioada (inclusiv data încheierii contractului) şi
+          locul executării lucrărilor.
+          În cazul în care contractele invocate ca experiență similară conțin clauze de confidențialitate, care împiedică prezentarea acestuia în
+          integralitate, operatorul economic va prezenta paginile din contract și anexele acestuia care conțin referințele privind: părtile
+          contractante, obiectul contractului, durata contractului, prețul contractului și valorile precum și semnăturile/ștampila părților.
+          Operatorii economici nerezidenți vor prezenta copiile respective însoțite de traducerea autorizată a acestora în limba română.
+          Pentru calculul prețului contractului exprimat în altă monedă decât Lei se va folosi cursul mediu comunicat de către Banca Națională
+          a României pentru anii în care au fost încheiate contractele respective.
+          În cazul în care beneficiarul anterior este un client privat și, din motive obiective, operatorul economic nu are posibilitatea obţinerii
+          unei certificări/confirmări din partea acestuia, demonstrarea executării lucrărilor se realizează printr-o declaraţie a operatorului
+          economic.
+          Se va completa DUAE: ofertantul castigator va prezenta contracte ce fac referire la executarea de lucrari similare executate in ultimii
+          3 ani.
+          Loturile la care se aplica:
+          1, 2, 3, 4
+
+
+          III.1.3.b) Standarde de asigurare a calitatii si de protectie a mediului
+
+          III.1.5) Informatii privind contractele rezervate:
+          Nu
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                Pagina 17
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+
+
+          III.1.6) Depozite valorice si garantii solicitate:
+          III.1.6.a) Garantie de participare:
+          Garanţia de participare se va constitui în valoare de 1% din valoarea estimată fara TVA a fiecărui lot ce urmează a fi atribuit:
+          - Lot 1 – Lucrări de refacere a învelitorii Șurei Drăguș, jud. Brașov: 585,38 lei; - Lot 2 – Lucrări de refacere a învelitorii Șurei Paros din
+          cadrul Gospodăriei Clopotiva: 422,37 lei; - Lot 3 – Lucrări de refacere a învelitorilor Stânei Sebeș – Șugag, jud. Alba: 982,23 lei; - Lot 4
+          – Lucrări de refacere a învelitorii Cabanei forestiere, Valea Doftanei, jud. Prahova: 689,47 lei
+          Garanţia de participare se constituie conform art.35 din H.G.nr. 395/2016. Perioada garanţiei de participare este cel puţin egală cu
+          perioada minimă de valabilitate a ofertei. Garanţia de participare se va constitui prin virament bancar în contul deschis la Trezoreria
+          sector 1 Bucuresti, IBAN nr.RO34TREZ7015005XXX008608, CUI 4754848, sau printr-un instrument de garantare emis în condiţiile
+          legii de o societate bancară ori de o societate de asigurări. În cazul depunerii de oferte în asociere, garanţia de participare trebuie
+          constituită în numele asocierii şi să se menţioneze că acoperă în mod solidar toti membrii grupului de operatori economici. În cazul
+          în care garanţia de participare este depusă în altă monedă decât în lei, echivalenţa lei/altă valută va fi efectuată la cursul publicat de
+          BNR cu 5 zile lucrătoare înainte de data limită de depunere a ofertelor. Garanţia de participare emisă în alta limbă decât limba
+          română va fi însoţită de traducerea autorizată în limba română. Dovada constituirii garanţiei de participare se va transmite în SEAP,
+          cu semnătură electronică, până la data şi ora-limită de depunere a ofertelor.
+          III.1.6.b) Garantie de buna executie:
+          Cuantumul garanţiei de bună execuţie este de 10 % din valoarea fără TVA a contractului încheiat. Garanţia de bună execuţie se
+          constituie prin virament bancar sau printr-un instrument de garantare emis în condiţiile legii de o societate bancară sau de o
+          societate de asigurări încondiţiile art. 40 alin. (1) din HG nr. 395/2016.
+
+
+          III.1.7) Principalele condiții de finanțare și modalități de plată și/sau trimitere la dispozițiile relevante care
+          le reglementează:
+          -
+
+
+          III.1.8) Forma juridica pe care o va lua grupul de operatori economici caruia i se atribuie contractul:
+                   Asociere conform art. 53. din Legea privind achizitiile publice nr 98/2016
+
+
+          III.1.9) Legislatia aplicabila:
+          a) Legea privind achizitiile nr 98/2016
+          b) Legea privind remediile si caile de atac in materie de atribuire a contractelor de achizitie publica, a contractelor sectoriale si a
+          contractelor de concesiune de lucrari si concesiune de servicii, precum si pentru organizarea si functionarea Consiliului National de
+          Solutionare a Contestatiilor nr 101/2016;
+          c) www.anap.gov.ro
+          d) Hotărârea nr. 395/2016 pentru aprobarea Normelor metodologice de aplicare a prevederilor referitoare la atribuirea contractului
+          de achiziție publică/acordului-cadru din Legea nr. 98/2016 privind achizițiile publice
+
+
+    III.2) CONDITII REFERITOARE LA CONTRACT:
+
+          III.2.2) Executarea contractului este supusa altor conditii speciale:
+          Nu
+
+
+          III.2.3) Informatii privind personalul responsabil cu executarea contractului:
+          Obligatie de a preciza numele si calificarile profesionale ale angajatilor desemnati pentru executarea contractului: Nu
+          Precizati etapa in care este aplicabila cerinta : Nu este obligatorie
+
+
+Sectiunea IV Procedura
+
+    IV.1 Descriere
+
+          IV.1.1 Tipul procedurii si modalitatea de desfasurare:
+          IV.1.1.a) Modalitatea de desfasurare a procedurii de atribuire:
+          Online
+          IV.1.1.b) Tipul Procedurii
+          Procedura simplificata
+          Intr-o singura etapa
+
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                   Pagina 18
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+
+          IV.1.3 Informatii privind un acord-cadru sau un sistem dinamic de achizitii:
+          Pot fi depuse oferte pentru: Contract de achizitii publice
+
+
+          IV.1.6 Informatii despre licitatia electronica
+          Se va organiza o licitatie electronica: Nu
+
+
+          IV.1.8 Informatii despre Acordul privind achizitiile publice (AAP)
+          Achizitia intra sub incidenta acordului privind contractele de achizitii publice: Nu
+
+
+    IV.2 Informatii administrative
+
+          IV.2.4 Limbile in care pot fi depuse ofertele sau cererile de participare
+          Romana
+          Moneda in care se transmite oferta financiara: : RON
+
+
+          IV.2.6 Perioada minima pe parcursul careia ofertantul trebuie sa isi mentina oferta
+          3 luni (de la termenul limita de primire a ofertelor)
+    IV.4 Prezentarea ofertei
+
+          IV.4.1 Modul de prezentare al propunerii tehnice
+          Propunerea tehnică reprezintă documentul de prezentare a tuturor lucrărilor necesare îndeplinirii contractului. Propunerea tehnică
+          va respecta cerințele prevăzute în caietul de sarcini și în documentația de atribuire. Cerințele prevăzute sunt cerințe minime
+          obligatorii. Lipsa propunerii tehnice la deschiderea ofertelor are ca efect descalificarea ofertantului. Propunerea tehnică elaborată de
+          ofertant va respecta în totalitate cerințele prevăzute în fișa de date a achiziției și în caietul de sarcini și va include următoarele
+          secțiuni, detaliate si stipulate in caietul de sarcini: 1. Metodologia de lucru propusă pentru realizarea contractului. 2. Personalul
+          disponibil și propus pentru executarea contractului, ținând cont de toate lucrările care trebuiesc executate. 3. Respectarea si
+          indeplinirea tuturor propunerilor de interventie, operațiunile care intră în sarcina executantului, precum si alte obligații ale
+          executantului, detaliate in caietul de sarcini. 4. Durata contractului și termenul de execuție: executarea lucrărilor începe la data
+          semnării contractului de către ambele părţi și a predării amplasamentului. Durata contractului se întinde până cel târziu la data de
+          28 decembrie 2026, termen până la care executantul trebuie să finalizeze lucrările și operațiunilor necesare recepției prevăzute
+          contractual. 5. Gestionarea deşeurilor: la data efectuării recepţiei la terminarea lucrărilor, şantierul trebuie să fie curat, eliberat de
+          resturile de materiale. Executantul este responsabil, pe cheltuiala proprie, de colectarea și evacuarea deșeurilor în cuvele sau
+          punctele de colectare indicate de beneficiar și, atunci când este necesar, de transportul acestora către puncte de colectare
+          autorizate. NOTĂ: Obligațiile referitoare la condițiile de muncă și de protecție a muncii la nivel național, care trebuie respectate pe
+          parcursul îndeplinirii contractului de lucrări sunt conform Legii securității și sănătății în muncă, precum și a altor acte normative
+          referitoare la acestea, în vigoare la nivel național. Instituțiile competente de la care operatorii economici pot obține informații
+          referitoare la reglementările referitoare la condițiile de muncă și protecția muncii sunt: Ministerul Muncii și Justiției Sociale. Adresa
+          web: http://www.mmuncii.gov.ro/, Ministerul Sănătății Adresa web: http://www.ms.gov.ro/, Inspecția Muncii Adresa web:
+          http://www.inspectiamuncii.ro/ iar cele referitoare la protecția mediului la Ministerul Mediului Adresa web:
+          http://www.mmediu.gov.ro/. În cazul unei asocieri, declarațiile solicitate vor fi prezentate în numele asocierii de către liderul
+          asocierii.
+
+
+          IV.4.2 Modul de prezentare al propunerii financiare
+          Ofertantul va prezenta propunerea financiară în corelație cu elementele Caietului de sarcini. Se va completa Formularul de ofertă
+          disponibil în secțiunea FORMULARE. Se va completa Deviz lucrări atașat documentației de atribuire. Prețurile din ofertă vor include
+          toate taxele legale și orice alte cheltuieli care vor fi angajate de ofertant în vederea îndeplinirii sarcinilor prevăzute în caietul de
+          sarcini. Valoarea totală a propunerii financiare se criptează în SEAP. Toate documentele de fundamentare a valorii se depun prin
+          mijloace electronice, fiind încărcate într-o secțiune dedicată a SEAP, iar conținutul acestora este vizibil comisiei de evaluare după
+          decriptarea propunerii financiare. Ofertantul va include în cadrul propunerii financiare, toate și orice costuri legate de: - execuția
+          tuturor lucrărilor prevăzute în listele de cantități din cadrul documentației de atribuire - protejarea mediului, conform normelor
+          legale, precum și cele legate de refacerea cadrului natural după finalizarea lucrărilor - procurarea, transportul, depozitarea și
+          punerea în operă a materialelor și echipamentelor necesare, conform cerițelor din caietul de sarcini. Propunerea financiară trebuie
+          să fie prezentată în lei, trebuie să se încadreze în limita fondurilor care pot fi disponibilizate pentru îndeplinirea contractului de
+          lucrări și va cuprinde următoarele: 1. Formularul de ofertă, lipsa formularului de ofertă reprezintă lipsa ofertei. 2. Devizul general. 3.
+          Centralizatorul cheltuielilor pe obiectiv (F1). 4. Lista cu cantitățile de lucrări pe categorii de lucrări (F3). 5. Lista cuprinzând
+          consumurile de resurse materiale (C6) 7. Lista cuprinzând consumurile cu mana de lucru (C7) 8. Lista cuprinzând consumurile de ore
+          de functionare a utilajelor de constructii (C8).
+
+
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                               Pagina 19
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+
+          IV.4.3 Modul de prezentare al ofertei
+          Procedura de atribuire se va aplica integral prin mijloace electronice. Toate documentele se transmit în conformitate cu solicitările
+          autorității contractante, prin SEAP în format electronic, în mod obligatoriu semnate cu semnatură electronică extinsă, bazată pe un
+          certificat calificat, eliberat de un furnizor de servicii de certificare acreditat.
+
+
+Sectiunea VI Informatii suplimentare
+
+    VI.1 Aceasta achizitie este periodica
+
+    Nu
+    Programul estimat de publicare a anunturilor viitoare : -
+
+
+    VI.2 Informatii privind fluxurile de lucru electronice
+
+    Se va utiliza sistemul de comenzi electronice: Nu
+    Se va accepta facturarea electronica: Da
+    Se vor utiliza platile electronice: Nu
+
+
+    VI.3 Informatii suplimentare
+
+              VI.3 Informatii suplimentare
+    1. Solicitările de clarificare în legătură cu documentația de atribuire se vor transmite doar prin intermediul SEAP (http://elicitatie.ro/), prin
+    accesarea secțiunii dedicate "Întrebări” din detaliul procedurii de atribuire aflate în desfășurare. 2. Dacă ofertele clasate pe primul loc au
+    punctaje egale, autoritatea contractantă va încheia contractul cu ofertantul a cărui ofertă are cel mai mic preț. Dacă și prețurile sunt egale,
+    autoritatea contractantă va solicita clarificări prin intermediul SEAP, în vederea încărcării electronice de către operatorii economici de
+    documente care conțin noi prețuri, în vederea departajării ofertelor. 3. Pentru informațiile privind asociații, subcontractanții, terți
+    susținători se va completa DUAE. 4. În cazul unei asocieri, la momentul depunerii ofertei, se va prezenta un acordsau o scrisoare
+    preliminară de asociere în care să se menționeze că toți asociații își asumă răspunderea colectivă și solidară pentru îndeplinirea
+    contractului, că liderul asocierii este împuternicit să se oblige și să primească instrucțiuni în numele tuturor asociaților și este răspunzător
+    în nume propriu și în numele Asocierii pentru îndeplinirea contractului - Formularul nr. 13 - Model acord de asociere. În cazul în care
+    oferta depusă în asociere va fi declarată câștigătoare, asocierea va respecta prevederile Codului fiscal pe toată perioada de implementare
+    a contractului. 5. În cazul în care ofertantul intenționează să subcontracteze o parte/părți din contract, DUAE include și informații privind
+    partea din contract care urmează a fi eventual subcontractată și va avea anexat acordul de subcontractare.
+    Subcontractanții pe a căror capacități se bazează ofertantul trebuie să completeze, la rândul lor, DUAE separat, incluzând toate
+    informațiile menționate la art. 55 alin. (1) lit. a), precum și cele de la alin. (1) lit. b) din Legea nr.98/2016 privind achizițiile publice cu
+    modificările și completările ulterioare, din perspectiva capacităților subcontractanților pe care se bazează ofertantul în cadrul procedurii
+    de atribuire respective. În cazul subcontractanților pe a căror capacități ofertantul nu se bazează, DUAE va conține numai informațiile
+    menționate la art. 55 alin. (1) lit. a) din Legea nr. 98/2016 privind achizițiile publice cu modificările și completările ulterioare. 6. Pentru
+    informațiile privind terții susținători, se va completa DUAE. La momentul depunerii ofertei, se va prezenta angajamentul ferm de susținere
+    din partea terțului susținător - Angajament privind susținerea tehnică-experiența similară, la care se vor anexa documentele transmise
+    acestuia de către terțul/terții susținător(i), din care să rezulte modul efectiv prin care terțul/terții susținător(i) va/vor asigura îndeplinirea
+    propriului angajament de susținere, în conformitate cu prevederile art. 182 alin. (4) din Legea nr. 98/2016 privind achizițiile publice cu
+    modificările și completările ulterioare. 7. Pentru vizualizarea documentației de atribuire încărcate în SEAP, operatorii economici trebuie să
+    aibă un program necesar vizualizării fișierelor semnate electronic (acest program fiind disponibil gratuit pe site-urile furnizorilor de
+    semnătură electronică). În vederea completării DUAE de către operatorii economici interesați aceștia vor accesa următoarele linkuri:
+    https://ec.europa.eu/growth/tools-databases/espd/filter si https://ec.europa.eu/tools/espd.
+
+
+    VI.4 Proceduri de contestare
+
+          VI.4.1 Organismul de solutionare a contestatiilor
+          Consiliul National de Solutionare a Contestatiilor
+          Adresa: Str. Stavropoleos nr. 6, sector 3; Localitate: Bucuresti; Cod Postal: 030084; Tara: Romania; Codul NUTS: RO321 Bucuresti;
+          Adresa de e-mail: office@cnsc.ro; Nr de telefon: +40 213104641; Adresa web a sediului principal al autoritatii/entitatii
+          contractante(URL) http://www.cnsc.ro;
+
+
+          VI.4.3 Procedura de contestare
+          Precizari privind termenul (termenele) pentru procedurile de contestare: -
+
+
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                                                 Pagina 20
+                                                                                       Sistemul Electronic de Achizitii Publice
+
+
+          VI.4.4 Serviciul de la care se pot obtine informatii privind procedura de contestare
+          -
+
+
+
+
+Sistemul Electronic de Achizitii Publice, 25.11.2026 17:34                                                           Pagina 21
+

@@ -100,3 +100,9 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 - 🟡 SNR Radiocom – Stația Ortișoara (Timiș, ~560 km): hidroizolație terase ~300 mp, 102.850 lei, termen 23.12.2026, SEAP – în afara razei, de decis cu clientul.
 - 🟡 AJOFM Buzău – amenajări interioare str. Păcii 29, 103.305,80 lei, termen 02.12.2026 – nu e acoperiș.
 - ⚪ Municipiul Alexandria ADV1559515 – adăpost ALA (uși etanșe, tencuieli), verificat F3 – nu e acoperiș.
+
+## 30.11.2026 – raport zilnic (240 anunțuri, 42 noi) – nicio licitație nouă potrivită pentru ofertă
+- 🟡 `SCN1182659_Muzeul_Satului_invelitori` – Muzeul Național al Satului „Dimitrie Gusti” București, 4 loturi de refacere învelitori tradiționale (Lot 1 Șura Drăguș 58.537,94 lei – 215 mp paie de secară; Lot 2 Șura Paros/Clopotiva 42.237,42 lei; Lot 3 Stâna Sebeș-Șugag 98.223,41 lei; Lot 4 Cabana forestieră Valea Doftanei 68.947,07 lei – 195 mp șindrilă brad), SEAP, termen 14.12.2026 15:00, execuție până la 28.12.2026. Calitate-preț: preț 30%, 5 meșteri atestați în tehnici tradiționale 30%, 10 contracte de restaurare monumente 40% → NEOFERTAT (BILZI nu are meșteri/contracte de restaurare; doar în asociere). Descărcat: caiete de sarcini + devize F3 (scanate), fișa de date, formulare.
+- ⚪ `SCN1182686_Apa_Brasov_Prejmer` – Compania Apa Brașov, SE Prejmer, 396.017,50 lei, termen 18.01.2027: antemăsurătoarea (8 pag., scanată) nu are acoperiș (tencuieli, termopane, epoxidic, sanitare).
+- ⚪ ADV1559927 Penitenciarul Jilava (camere vizită, interior), MC1040297 SJU Bacău (consultare de piață, garderobă).
+- Termene apropiate pentru oferte deja făcute: SCN1182052 CFR Sibiu baracă – 02.12 15:00 (SEAP, vizită obligatorie); ADV1559372 Școala Centrală Câmpina – 02.12 16:00 (e-mail); CN1098200 CFR Sibiu clădire administrativă – 14.12 15:00 (SEAP, vizită obligatorie).

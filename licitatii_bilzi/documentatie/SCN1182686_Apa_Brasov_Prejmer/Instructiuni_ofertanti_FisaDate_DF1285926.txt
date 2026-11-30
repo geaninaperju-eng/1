@@ -1,0 +1,650 @@
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+
+                                           Instructiuni pentru ofertanti/candidati
+                                                        (Fisa de date)
+                                                    Tip anunt: Anunt de participare simplificat
+                                                      Tip Legislatie: Legea nr. 99/23.05.2016
+
+
+
+          S-a organizat o consultare de piata: Nu
+
+
+Sectiunea I Autoritatea contractanta
+
+    I.1) Denumire si adrese
+    Compania APA Brasov
+    Cod de identificare fiscala: RO1096128; Adresa: Strada: Vlad Tepes, nr. 13, Sector: -, Judet: Brasov; Localitate: Brasov; Cod Postal: 500092;
+    Tara: Romania; Codul NUTS: RO122 Brasov; Adresa de e-mail: sap@apabrasov.ro; Nr de telefon: +40 268407723; Fax: +40 268471427;
+    Persoana de contact: Daniela Balaban; Adresa web a sediului principal al autoritatii/entitatii contractante(URL) http://www.apabrasov.ro;
+    Adresa web a profilului cumparatorului: https://www.e-licitatie.ro;
+
+
+    I.2) Achizitie comuna
+    Contractul implica o achizitie comuna: Nu
+    Contractul este atribuit de un organism central de achizitie: Nu
+    Rolul organismului central pe achizitie: -
+
+
+    I.3) Comunicare
+    Documentele de achizitii publice sunt disponibile pentru acces direct, nerestrictionat, complet si gratuit la (Website): https://www.e-
+    licitatie.ro
+    Numar zile pana la care se pot solicita clarificari inainte de data limita de depunere a ofertelor/candidaturilor 11
+    Informatii suplimentare pot fi obtinute de la:
+    Ofertele, candidaturile sau cererile de participare trebuie depuse la:
+
+
+    I.6) Activitate principala
+    Apă
+
+
+Sectiunea II Obiectul contractului
+    II.1 Obiectul achizitiei
+          II.1.1 Titlu:
+          Reabilitarea cladirilor degradate- cladire Adminsitrativa si deshidratare Statie de Epurare Prejmer
+          Numar de referinta atribuit dosarului de autoritatea contractanta: 1096128_2026_PAAPD1586752
+
+
+          II.1.2 Cod CPV Principal:
+          45262690-4 Renovare a cladirilor degradate (Rev.2)
+
+
+          II.1.3 Tip de contract:
+          Lucrari
+          Executare
+
+
+          II.1.4 Descrierea succinta a contractului sau a achizitiei/achizitiilor
+                   Reabilitarea cladirilor degradate -cladire Adminsitrativa si deshidratare Statei de Epurare Prejmer
+
+
+          Orice solicitare de clarificari trebuie transmisa in SEAP
+          Numar zile pana la care se pot solicita clarificari inainte de data limita de depunere a ofertelor: 11.
+          Entitatea Contractanta va raspunde in mod clar si complet tuturor solicitarilor de clarificari/informatii suplimentare in a 4-a zi inainte
+          de data limita stabilita pentru depunerea ofertelor.
+
+
+          II.1.5) Valoarea totala estimata:
+          Valoarea estimata fara TVA : 396017,5 ; Moneda: RON
+
+
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                 Pagina 1
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+
+          Alte valori:
+          Valoarea garantiei de participare: 3900 RON (0,98%)
+
+
+          II.1.6) Impartire in loturi:
+          Nu
+
+
+    II.2 Descriere
+          II.2.3 Locul de executare
+          Cod NUTS: RO122 Braşov
+          Locul principal de executare:
+          Statia de epurare Prejmer,sat Lunca Calnicului ,str. Tineretului nr.7, jud. Brasov
+
+
+          II.2.4 Descrierea achizitiei publice
+          (natura si cantitatea lucrarilor, produselor sau serviciilor sau o mentiune privind nevoile si cerintele)
+          Lucrari de reabilitare pentru doua cladiri din Statia Epurare Premer, sat Lunca Calnicului, refacerea tencuielilor exterioare deteriorate,
+          inlocuirea geamuirlor si usilor din termopan,remedierea infiltratilor de apa, refacerea pardoseli deteriorate, igienizarea si protectia
+          peretilor.
+
+
+          II.2.5 Criterii de atribuire
+          Pretul cel mai scazut
+
+
+
+          II.2.7 Durata contractului, concesiunii, a acordului-cadru sau a sistemului dinamic de achizitii
+          Durata in luni: 42; Durata in zile : -
+          Contractul se reinnoieste : Nu
+
+
+          II.2.10 Informatii privind variantele
+          Vor fi acceptate variante: Nu
+
+
+          II.2.11 Informatii privind optiunile
+          Optiuni: Nu
+
+
+          II.2.12 Informatii privind cataloagele electronice
+          Ofertele trebuie sa fie prezentate sub forma de cataloage electronice sau sa includa un catalog electronic: Nu
+
+
+          II.2.13 Informatii despre fondurile Uniunii Europene
+          Achizitia se refera la un proiect si/sau program finantat din fonduri ale Uniunii Europene: Nu
+
+
+          II.2.14 Informatii suplimentare
+          -
+
+
+          Procedura reprezinta o reluare a unei proceduri sau lot din trecut?
+          Nu
+
+
+          Este necesar a se completa formularul cu utilaje disponibile pentru contract?
+          Achizitia se refera la un proiect in care se solicita operatorilor economici sa declare utilajele pe care le vor utiliza in derularea
+          contractului (Conform HG NR. 342/2022): Nu
+
+
+          Incadrarea achizitiei in categoriile de produse si servicii la care se pot aplica criterii de atribuire ecologice
+
+          Autoritatea contractanta certifica in mod explicit ca a verificat categoriile prevazute in HG 427 din 24 aprilie 2025 pentru aprobarea
+          Programului national de achizitii ecologice 2025-2030 si achizitia pe care o deruleaza nu se poate incadra la nici una dintre acestea
+
+
+          Achizitie strategica
+          Procedura de achizitii are scopul de a reduce impactul achizitiei asupra mediului, de a indeplini obiectivele sociale si/sau de a
+          cumpara o lucrare, un bun sau un serviciu inovator. (BT-06) Nu
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                    Pagina 2
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+
+          Achizitie ecologica
+          Contractul implica un proces de achizitii de bunuri, servicii si lucrari cu un impact de mediu redus pe toata durata de viata a
+          acestora. (BT-774) Nu
+          Achizitie sociala
+          Contractul urmareste un obiectiv social promovat de lucrarile, de bunurile sau de serviciile respective (de exemplu, conditii de
+          munca echitabile). (BT-775) Nu
+          Achizitie in domeniul inovarii
+          Contractul implica achizitionare de lucrari, bunuri sau servicii inovatoare. (BT-776) Nu
+          Accesibilitate
+          Sunt utilizate in specificatiile tehnice a criteriilor de accesibilitate pentru persoanele cu handicap (BT-754) Nu
+    II.3 Ajustarea pretului contractului
+          Nu
+
+
+Sectiunea III Informatii juridice, economice, financiare si tehnice
+
+
+    III.1) CONDITII DE PARTICIPARE:
+
+          III.1.1 a) Situatia personala a candidatului sau ofertantului
+          Motive de excludere aplicabile în temeiul legislației selectate pentru procedură:
+          1. Corupție
+          2. Frauda
+          3. Participarea la o organizație criminală
+          4. Infracțiuni teroriste sau infracțiuni legate de activități teroriste
+          5. Munca copiilor și alte forme de trafic de persoane
+          6. Combaterea spălării banilor sau a finanțării terorismului
+          7. Încălcarea obligației de plată a impozitelor
+          8. Încălcarea obligației de plată a contribuțiilor la asigurările sociale
+          Motive de excludere indicate de autoritatea contractantă:
+          Cerinta 1:
+          Motiv excludere:
+          Încălcarea obligațiilor în domeniile legislației de mediu
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 2:
+          Motiv excludere:
+          Încălcarea obligațiilor în domeniile legislației sociale
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 3:
+          Motiv excludere:
+          Încălcarea obligațiilor în domeniile legislației muncii
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 4:
+          Motiv excludere:
+          Faliment
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 5:
+          Motiv excludere:
+          Insolvență
+          Descriere:
+          Completare DUAE
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                  Pagina 3
+                                                                                                         Sistemul Electronic de Achizitii Publice
+
+
+
+          Cerinta 6:
+          Motiv excludere:
+          Concordat
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 7:
+          Motiv excludere:
+          Situații similare, în temeiul legislației naționale, cum ar fi falimentul
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 8:
+          Motiv excludere:
+          Active administrate de lichidator
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 9:
+          Motiv excludere:
+          Activitățile economice sunt suspendate
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 10:
+          Motiv excludere:
+          Abaterea profesională gravă
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 11:
+          Motiv excludere:
+          Acorduri cu alți operatori economici care vizează denaturarea concurenței
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 12:
+          Motiv excludere:
+          Conflict de interese care decurge din participarea la procedura de achiziții publice
+          Descriere:
+          Completare DUAE.
+          Ofertantii, tertii sustinatori si subcontractantii propusi nu trebuie sa se regaseasca în situatiile prevazute la art. 73 din Legea nr.
+          99/2016.
+          Persoanele cu funcție de decizie din cadrul autorității/entității contractante cu privire la organizarea, derularea și finalizarea
+          procedurii de atribuire sunt:
+
+
+          Balan Ilie – Director General Provizoriu
+          Sofian Sergiu – Director Economic
+          Ivan Calin – Director Exploatare
+          Sopterean Doru – Director Programe Externe
+          Dogaru Ciprian – Sef Serv. Juridic, Patrimoniu, Urmarire Debitori
+          Olariu Alina Gabriela - Sef Serv. Financiar
+          Marcu Preda Denisa Elena – Sef Serv. Contabilitate
+          Proca Catalin – Sef Serviciu Achizitii Publice
+          Zota Ioana -Inginer Serv. Achizitii Publice
+          Turcanu Livia- Sef Serv.Tehnic Investitii
+          David Gabor -Sing.Serv Tehnic Investitii
+          Farcas Ioana - Ec. Serv Achizitii Publice
+          Vlad Baban -Inginer Serv. Tehnic Investitii
+          Terzea Balascuta Manuela - ing.St Epurare
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                              Pagina 4
+                                                                                                            Sistemul Electronic de Achizitii Publice
+
+          Alina Nastase - ing. Serv Tehnic Investitii
+
+
+          Cerinta 13:
+          Motiv excludere:
+          Implicare directă sau indirectă în pregătirea acestei proceduri de achiziții publice
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 14:
+          Motiv excludere:
+          Încetare anticipată, daune-interese sau alte sancțiuni comparabile
+          Descriere:
+          Completare DUAE
+
+
+          Cerinta 15:
+          Motiv excludere:
+          Au fost găsiți vinovați de fals în declarații, au divulgat informații, nu au putut furniza documentele necesare și au obținut informații
+          confidențiale ale acestei proceduri
+          Descriere:
+          Completare DUAE
+
+
+
+          III.1.1 b) Capacitatea de exercitare a activitatii profesionale
+          Cerinta 1:
+          Înscrierea în registrul comerțului
+          Criteriu selectie:
+          Înregistrare într-un registru comercial
+          Descriere:
+          Operatorii economici ce depun oferta trebuie sa dovedeasca o forma de inregistrare in conditiile legii din tara de rezidenta, din care
+          sa reiasa ca operatorul economic este legal constituit, ca nu se afla in niciuna dintre situatiile de anulare a constituirii precum si
+          faptul ca are capacitatea profesionala de a realiza activitatile care fac obiectul contractului.
+          Modalitatea de îndeplinire: Inainte de a fi declarat castigator, la solicitarea entitatii contractante, ofertantul clasat pe primul loc dupa
+          aplicarea criteriului de atribuire asupra ofertelor admisibile, va prezenta documentele justificative care probeaza indeplinirea celor
+          asumate prin completarea DUAE, dupa cum urmeaza:
+          1. Persoane juridice romane: Certificat constatator emis de Oficiul Registrului Comertului . Informatiile cuprinse in Certificatul
+          constatator trebuie sa fie reale/valide la data prezentarii acestuia. Obiectul contractului trebuie sa aiba corespondent in codul CAEN
+          din Certificatul constatator emis de ORC.
+          2. Persoane juridice straine: Documente echivalente emise in tara de rezidenta a operatorului economic, din care sa rezulte cel putin
+          informatiile legate de reprezentantii legali, domeniul/ domeniile de activitate - Prezentarea Certificatului de Rezidenta Fiscala
+          (evitarea dublei impuneri) sau o declaratie valabile pentru anul calendaristic in curs
+          Nota 1: Autoritatea contractanta trebuie sa se asigure asupra faptului ca operatorii economici participanti la procedura au dreptul
+          de a desfasura activitati economice conform legislatiei in vigoare. Temeiul legal al cerintei, rezida in prevederile art. 186 alin. (1) din
+          Legea nr. 99/2016, in baza careia: ”Autoritatea contractanta are dreptul de a solicita oricarui operator economic sa prezinte
+          documente relevante care sa dovedeasca forma de inregistrare si, dupa caz, de atestare ori apartenenta din punct de vedere
+          profesional, in conformitate cu cerintele legale din tara in care este stabilit operatorul economic”.
+          Nota 2: La solicitarea entitatii contractante, ofertantul situat pe primul loc in clasamentul intermediar, intocmit dupa aplicarea
+          criteriului de atribuire asupra ofertelor admisibile la finalizarea evaluarii ofertelor, prezinta documentele suport indicate in fisa de
+          date in vederea probarii celor asumate prin DUAE. Pentru persoanele juridice române documentele se prezinta scanate dupa
+          original/ copie legalizata/ copie conforma cu originalul, iar pentru persoanele juridice straine, documentele se prezinta scanate dupa
+          original/ copie legalizata/ copie conforma cu originalul si vor fi însotite de traducerea autorizata in limba romana. Informatiile din
+          certificatele constatatoare trebuie sa fie reale/actuale la data prezentarii acestora, semnate cu o semnatura electronica extinsa,
+          bazata pe un certificat calificat eliberat de un furnizor de servicii de certificare acreditat.
+
+
+
+          III.1.2) Capacitatea economica si financiara
+
+          III.1.3.a) Capacitatea tehnica si/sau profesionala
+
+          III.1.3.b) Standarde de asigurare a calitatii si de protectie a mediului
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                  Pagina 5
+                                                                                                          Sistemul Electronic de Achizitii Publice
+
+
+          III.1.4) Reguli si criterii obiective de participare:
+
+          III.1.5) Informatii privind contractele rezervate:
+          Nu
+
+
+          III.1.6) Depozite valorice si garantii solicitate:
+          III.1.6.a) Garantie de participare:
+          Garanţie de participare, valabilă 6 luni de la data şi ora limită de depunere a ofertelor: 3900 lei.
+          In acesta sens, se vor completa Formularele - Garantie de participare la procedura de atribuire a contractului de achizitie sectoriala
+          care se regasesc in Modele formulare postate de entitatea contractanta in SEAP.
+          In cazul depunerii de oferte in asociere, garantia de participare trebuie constituita in numele asocierii.
+          Garantia de participare emisa in alta limba decat romana va fi insotita de traducerea autorizata in limba romana.
+
+
+          Precizari in Anexa 1- Garantia de participare
+          III.1.6.b) Garantie de buna executie:
+          Se constitituie conform art. 164 din Legea nr. 99/2016, într-un cuantum de 10% din valoarea contractului, fără TVA.
+
+
+          Precizari in Anexa 2- Garantia de buna executie
+
+
+          III.1.7) Principalele condiții de finanțare și modalități de plată și/sau trimitere la dispozițiile relevante care
+          le reglementează:
+                   Alte fonduri.
+          Plata contravalorii lucrarilor executate se face, prin virament bancar, în baza facturii, emisă de către Contractant pentru suma la care
+          este îndreptățit conform prevederilor contractuale, direct în contul Contractantului indicat pe factură.Termenul de plată este de 30
+          de zile de la data confirmării facturii de catre beneficiar. Factura se va emite numai după acceptarea situațiilor de lucrări de către
+          acesta.
+
+
+          III.1.8) Forma juridica pe care o va lua grupul de operatori economici caruia i se atribuie contractul:
+                   Asociere conform art. 66. din Legea privind achizitiile sectoriale nr 99/2016
+
+
+          III.1.9) Legislatia aplicabila:
+          a) Legea privind achizitiile sectoriale nr 99/2016
+          b) Legea privind remediile si caile de atac in materie de atribuire a contractelor de achizitie publica, a contractelor sectoriale si a
+          contractelor de concesiune de lucrari si concesiune de servicii, precum si pentru organizarea si functionarea Consiliului National de
+          Solutionare a Contestatiilor nr 101/2016;
+          c) www.anap.gov.ro
+          - H.G. nr. 394/2016 pentru aprobarea Normelor metodologice de aplicare a prevederilor referitoare la atribuirea contractului
+          sectorial/acordului-cadru din Legea nr.99/2016 privind achizitiile sectoriale;
+          - Informatiile privind legislatia aplicabila pot fi extinse cu legislatia incidenta obiectului contractului.
+          - După caz, alte acte normative (vezi www.anap.gov.ro ).
+          - Pentru situaţiile neacoperite de prezenta documentaţie de atribuire se aplică legislaţia în vigoare a României.
+
+
+    III.2) CONDITII REFERITOARE LA CONTRACT:
+
+          III.2.2) Executarea contractului este supusa altor conditii speciale:
+          Nu
+
+
+          III.2.3) Informatii privind personalul responsabil cu executarea contractului:
+          Obligatie de a preciza numele si calificarile profesionale ale angajatilor desemnati pentru executarea contractului: Nu
+          Precizati etapa in care este aplicabila cerinta : -
+
+
+Sectiunea IV Procedura
+
+    IV.1 Descriere
+
+          IV.1.1 Tipul procedurii si modalitatea de desfasurare:
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                               Pagina 6
+                                                                                                              Sistemul Electronic de Achizitii Publice
+
+
+          IV.1.1.a) Modalitatea de desfasurare a procedurii de atribuire:
+          Online
+          IV.1.1.b) Tipul Procedurii
+          Procedura simplificata
+          Intr-o singura etapa
+
+
+          IV.1.3 Informatii privind un acord-cadru sau un sistem dinamic de achizitii:
+          Pot fi depuse oferte pentru: Contract de achizitii publice
+
+
+          IV.1.6 Informatii despre licitatia electronica
+          Se va organiza o licitatie electronica: Nu
+
+
+          IV.1.8 Informatii despre Acordul privind achizitiile publice (AAP)
+          Achizitia intra sub incidenta acordului privind contractele de achizitii publice: Nu
+
+
+    IV.2 Informatii administrative
+
+          IV.2.4 Limbile in care pot fi depuse ofertele sau cererile de participare
+          Romana
+          Moneda in care se transmite oferta financiara: : RON
+
+
+          IV.2.6 Perioada minima pe parcursul careia ofertantul trebuie sa isi mentina oferta
+          6 luni (de la termenul limita de primire a ofertelor)
+    IV.4 Prezentarea ofertei
+
+          IV.4.1 Modul de prezentare al propunerii tehnice
+          Oferta tehnică va fi prezentată conform cerinţelor SEAP pentru procedura simplificata on line şi semnată cu semnătură electronică
+          extinsa, bazata pe un certificat calificat, eliberat de un furnizor de servicii de certificare acreditat conform prevederilor art. 67 alin. (4)
+          din HG nr.394/2016. Oferta tehnică trebuie să ateste conformitatea cu cerinţele caietului de sarcini, inclusiv in ceea ce priveste
+          cantitatile.
+          MODUL DE PREZENTARE A PROPUNERII TEHNICE:
+          Propunerea tehnică va cuprinde cel puțin următoarele documente/informații:
+          1. Opis
+          Se va prezenta un opis detaliat al propunerii tehnice.
+          2. Propunerea tehnică trebuie sa demonstreze ca Ofertantul a înțeles corect cerințele din
+          Documentația de Atribuire si trebuie sa includă informații si detalii suficiente pentru a permite evaluarea ofertei.
+          In acest sens ofertantul va întocmi un memoriu tehnic in care va descrie, ordinea operațiunilor executate, tehnologia si metodele
+          folosite, pentru fiecare obiectiv in parte.
+          3. Fise tehnice
+          Se vor prezenta fișele tehnice pentru ușă si ferestre solicitate prin caietul de sarcini.
+          Se vor prezenta fișele tehnice pentru răsină si vopsea epoxidică, pentru mortare de reparatii, pentru vopsea siliconică.
+          Toate documentele trebuie sa fie prezentate in limba romană.
+          4. Planul de asigurare a calității
+          – aplicat pe lucrare cu descrierea tuturor procedurilor care vor fi utilizate de Ofertant pentru asigurarea/controlul calității activităților
+          desfășurate pe parcursul implementării lucrărilor.
+          Acestea vor fi completate cu specificatiile tehnice aferente in limba romană si vor conține informatii despre garanția oferită de
+          producator, suficiente astfel incit sa poate fi verificate caracteristicile tehnice solicitate prin caietul de sarcini.
+          5. Listele cu cantitățile de lucrări fără prețuri (Deviz ofertă)
+          -Listele cu cantitățiile de lucrări fară prețuri.
+          Se va include in oferta tehnică Devizul ofertă „Reabilitare cladiri degradate la cladire adminstrativa si cladire deshidratare statia de
+          Epurare Prejmer “ , fără prețuri.
+          6 Graficul de execuție a lucrărilor.
+          -Graficul general propus de realizarea a lucrărilor – care va prezenta toate informațiile necesare înțelegerii modului în care
+          Ofertantul intenționează să deruleze execuția lucrărilor, incluzând aspecte privind: activitățile principale și subactivitățile acestora,
+          succesiunea și duratele activităților, perioadele de desfășurare a activităților și punctele de reper relevante.
+          7. Modelul de contract completat cu toate datele de identificare ale ofertantului.
+          In contract se va specifica garanția acordată lucrarilor, care va fi de minim 36 luni.
+
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                     Pagina 7
+                                                                                                               Sistemul Electronic de Achizitii Publice
+
+          Ofertantii si subcontractantii propusi vor prezenta o Declaratie prin care vor indica ca la elaborarea ofertei au tinut cont de
+          obligatiile relevante din domeniile mediului, social, al relatiilor de munca si protectia muncii prin completarea Formularului nr.6-
+          Declaratie de conformitate cu cerintele si principiile ESG (mediu, social, guvernanta) care se regaseste in fisierul Modele Formulare.
+          In vederea completarii formularului,-Codul Etic al Companiei Apa Brasov se poate consulta pe site-ul companiei, www.apabrasov.ro
+
+
+          Toate documentele trebuie sa fie prezentate in limba romana.
+           Propunerea tehnică va cuprinde descrierea modului în care urmează a fi îndeplinit contractul, în conformitate cu cerinţele precizate
+          şi cu asigurarea conformării la prevederile reglementărilor aplicabile în domeniu, Neprezentarea propunerii tehnice in cadrul ofertei
+          depuse in SEAP pana cel mai tarziu la data si ora-limita de depunere a ofertelor, conduce la respingerea ofertei.
+
+
+          IV.4.2 Modul de prezentare al propunerii financiare
+          Oferta financiară va fi prezentată conform cerinţelor SEAP pentru procedura simplificata on line şi semnată cu semnătură electronică
+          extinsa, bazata pe un certificat calificat, eliberat de un furnizor de servicii de certificare acreditat conform prevederilor art. 67 alin. (4)
+          din HG nr.394/2016. Se va completa Formularul de ofertă (conform formularului pus la dispoziție de entitatea contractantă -
+          Formular 7) impreuna cu Devizul oferta si va fi depus în SEAP până la data și ora limită de depunere a ofertelor.Ofertantul va
+          intocmi oferta financiara tinand cont de cantitatile pe categoriile de lucrari estimate de catre autoritatea contractanta si luand in
+          considerare toate operatiunile care intervin in procesul tehnologic de executie a lucrarilor, ofertantii vor folosi 2 zecimale. Valoarea
+          totala a ofertei se va rotunji la doua zecimale.Ofertantii au obligatia de a nu modifica decrierea lucrarilor, unitatile de masura.
+
+
+          Neprezentarea propunerii financiare in cadrul ofertei depuse in SEAP pana cel mai tarziu la data si ora-limita de depunere a
+          ofertelor, conduce la respingerea ofertei.
+          In preturile ofertate vor fi incluse toate cheltuielile directe, cheltuielile legate de transport, aprovizionare, manipulare, cheltuieli
+          indirecte, eventuale taxe considerate a fi obligatii legale ale contractantilor, profitul si altele asemenea.
+
+
+          IV.4.3 Modul de prezentare al ofertei
+          Conform cerinţelor SEAP pentru procedura simplificata on line.
+           Adresa la care se depune oferta si documentele de inscriere: SEAP (www.e-licitatie.ro).
+          Documentele solicitate numerotate, semnate si stampilate (acolo unde este cazul) si apoi scanate se vor depune in SEAP si vor purta
+          semnatura electronica, conform prevederilor art. 67 alin. (4) din HG nr.394/2016. In cazul in care oferta si documentele care o
+          insotesc nu sunt semnate cu semnatura electronica extinsa, bazata pe un certificat calificat, eliberat de un furnizor de servicii de
+          certificare acreditat, oferta va fi considerata inacceptabila conform art.143 alin.(2) lit.j din HG nr.394/2016.
+
+
+Sectiunea VI Informatii suplimentare
+
+    VI.1 Aceasta achizitie este periodica
+
+    Nu
+    Programul estimat de publicare a anunturilor viitoare : -
+
+
+    VI.2 Informatii privind fluxurile de lucru electronice
+
+    Se va utiliza sistemul de comenzi electronice: Nu
+    Se va accepta facturarea electronica: Da
+    Se vor utiliza platile electronice: Nu
+
+
+    VI.3 Informatii suplimentare
+
+              PRECIZĂRI SUPLIMENTARE aferente SECȚIUNII III din Fișa de date
+    Ofertanții, terții susținători și subcontractanții nu trebuie să se regăsească în situațiile prevăzute la art.177, 178, 180 din Legea nr. 99/2016.
+    Modalitatea de îndeplinire:
+    Se va completa DUAE în conformitate cu art. 202 alin. (1) din Legea 99/2016.
+    Documentele justificative care probează îndeplinirea celor asumate prin completarea DUAE urmează a fi prezentate, la solicitarea
+    autorității/entității contractante doar ofertantului clasat pe primul loc în clasamentul intermediar întocmit la finalizarea evaluării ofertelor
+    sunt:
+    - certificate constatatoare privind plata impozitelor, taxelor sau a contributiilor la bugetul general consolidat (buget local, buget de stat
+    etc.) valabile la momentul prezentării. Operatorul economic prezintă pentru sediul principal documente din care să reiasă neîncadrarea în
+    prevederile art. 178 alin. (1) din Legea nr. 99/2016, iar pentru sediile secundare/punctele de lucru, o declaraţie pe propria răspundere
+    privind îndeplinirea obligaţiilor de plată a impozitelor, taxelor sau contribuţiilor la bugetul general consolidat datorate;
+    - cazierul judiciar al operatorului economic și al membrilor organului de administrare, de conducere sau de supraveghere al respectivului
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                     Pagina 8
+                                                                                                           Sistemul Electronic de Achizitii Publice
+
+    operator economic, sau a celor ce au putere de reprezentare, de decizie sau de control în cadrul acestuia, așa cum rezultă din certificatul
+    constatator emis de ONRC / actul constitutiv;
+    - după caz, documente prin care se demonstrează faptul că operatorul economic poate beneficia de derogările prevăzute la art.179
+    alin(2), art.180 alin(2), art.184 din Legea nr.99/2016 privind achizițiile publice;
+    - alte documente edificatoare, după caz.
+    În cazul în care în țara de origine sau țara în care este stabilit ofertantul/terțul susținător/subcontractantul nu se emit documente de
+    natura celor prevăzute mai sus sau respectivele documente nu vizează toate situațiile prevăzute la art. 177, 178, 180, autoritatea/entitatea
+    contractantă are obligația de a accepta o declarație pe proprie răspundere sau, dacă în țara respectivă nu există prevederi legale
+    referitoare la declarația pe propria răspundere, o declarație autentică dată în fața unui notar, a unei autorități administrative sau judiciare
+    sau a unei asociații profesionale care are competențe în acest sens.
+
+
+    Ofertantii pot vizita amplasamentul situat in jud Brasov, comuna Prejmer, sat Lunca Calnicului str. Tineretului nr.7, -persoana de contact d
+    na. Manuela Balascuta - telefon 0755.961061 program vizita de luni pana joi cu anuntare prealabila.
+    Toate solicitarile de clarificari ale operatorilor economici, referitoare la documentatia de atribuire, vor fi transmise Entitatii Contractante
+    numai prin intermediul SEAP.
+    Operatorul economic va preciza in oferta depusa care din informatiile cuprinse in Propunerea Tehnica si in propunerea financiara, cu
+    exceptia pretului, sunt considerate a fi confidentiale, clasificate, protejate de un drept de proprietate intelectuala, in baza legislatiei
+    aplicabile, in masura in care, in mod obiectiv, dezvaluirea acestor informatii ar prejudicia interesele legitime ale operatorului economic, in
+    special in ceea ce priveste secretul comercial si proprietatea intelectuala.
+    Toate informatiile tehnice incluse in Oferta nu vor fi considerate confidentiale, cu exceptia acelor informatii incluse in Propunerea Tehnica
+    si care sunt in mod clar indicate si dovedite de catre Ofertant ca fiind confidentiale, clasificate sau protejate de un drept de proprietate
+    intelectuala.
+    Toate certificatele si documentele emise in alta limba decat romana vor fi insotite de traducerea autorizata a acestora in limba romana.
+    Inainte de atribuirea contractului sectorial, Entitatea Contractanta are obligatia de a solicita ofertantului clasat pe primul loc dupa
+    aplicarea criteriului de atribuire sa prezinte documente justificative actualizate prin care sa demonstreze indeplinirea tuturor criteriilor de
+    calificare, in conformitate cu informatiile cuprinse in DUAE.
+    Solicitarile de clarificari ale potentialilor ofertanti referitoare la documentatia de atribuire vor fi transmise entitatii contractante prin
+    intermediul SEAP, prin accesarea sectiunii dedicate ”Intrebari” din cadrul procedurii de atribuire, iar raspunsurile la acestea vor fi publicate
+    in SEAP, la Sectiunea ”Documentatie si Clarificari” din cadrul anuntului de participare. Pentru comunicarile ulterioare depunerii ofertelor,
+    Comisia de evaluare va transmite solicitarile de clarificare privind ofertele depuse, in SEAP la Sectiunea “Intrebari”iar operatorii economici
+    vor transmite raspunsurile la clarificari si eventualele documente solicitate pe parcursul evaluarii ofertelor prin intermediul SEAP
+    (Sectiunea “Intrebari”), integral in sectiunea corespunzatoare respectivei solicitari, sub forma unuia sau a mai multor documente/fisiere
+    distincte semnate cu semnatura electronica.extinsa , bazata pe un certificat calificat, eliberat de un furnizor de servicii de certificare
+    acreditat in conditiile legii.
+    Oferta castigatoare este oferta clasata pe primul loc conform criteriului de atribuire.
+    În cazul în care două sau mai multe oferte sunt situate pe primul loc avand acelasi preţ, entitatea contractantă va solicita acestor ofertanţi
+    o noua propunere financiara prin intermediul SEAP, iar contractul va fi atribuit ofertantului a carui noua propunere financiara are pretul
+    cel mai scazut.
+     Formularul de oferta financiara se prezinta in SEAP conform art.67 din HG nr.394/2016, formularul se regaseste in Sectiunea Formulare.
+    Cerintele tehnice definite la nivelul anuntului de participare, caietului de sarcini sau altor documente complementare, prin trimiterea
+    standardelor, la un anumit producator, la marci, brevete, tipuri, la o origine sau la o productie/metoda specifica de
+    fabricatie/prestare/executie, vor fi intelese ca fiind insotite de mentiunea ”sau echivalent”.
+    Entitatea contractanta face urmatoarea precizare: Toate fisierele semnate electronic incarcate in SEAP pot fi deschise cu aplicatia
+    shellSAFE Verify. Aceasta aplicatie deschide si verifica orice tip de document semnat electronic, indiferent de furnizorul certificatului
+    aplicatiei cu care au fost semnate documentele.Aplicatia shellSAFE Verify este gratuita si poate fi descarcata de pe site-ul certSIGN.
+
+
+    VI.4 Proceduri de contestare
+
+          VI.4.1 Organismul de solutionare a contestatiilor
+          Consiliul National de Solutionare a Contestatiilor
+          Adresa: Str. Stavropoleos nr. 6, sector 3; Localitate: București; Cod Postal: 030084; Tara: Romania; Codul NUTS: RO321 Bucuresti;
+          Adresa de e-mail: office@cnsc.ro; Nr de telefon: +40 213104641; Adresa web a sediului principal al autoritatii/entitatii
+          contractante(URL) http://www.cnsc.ro;
+
+
+          VI.4.3 Procedura de contestare
+          Precizari privind termenul (termenele) pentru procedurile de contestare:
+          Termenul pentru exercitare a cailor de atac- conform prevederilor Legii nr.101/2016
+
+
+          VI.4.4 Serviciul de la care se pot obtine informatii privind procedura de contestare
+          Serviciul Juridic, Patrimoniu, Urmarire Debitori
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                                Pagina 9
+                                                                                                     Sistemul Electronic de Achizitii Publice
+
+          Adresa: Str. Vlad Tepes Nr. 13; Localitate: Brasov; Cod Postal: 500092; Tara: Romania; Codul NUTS: RO122 Brasov; Adresa de e-mail:
+          juridic@apabrasov.ro; Nr de telefon: +40268408632; Adresa web a sediului principal al autoritatii/entitatii contractante(URL)
+          https://www.apabrasov.ro;
+
+
+
+
+Sistemul Electronic de Achizitii Publice, 24.11.2026 12:12                                                                         Pagina 10
+
