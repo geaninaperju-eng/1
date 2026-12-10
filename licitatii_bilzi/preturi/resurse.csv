@@ -172,3 +172,9 @@ K10;Punte de aderență pentru suport din beton (tip Ceresit CT 19 / Baumit Beto
 K11;Vopsea hidroizolantă elastomerică acrilico-poliuretanică pentru terase (găleți 10–20 l);l;Material;23;Hornbach.ro 25.11.2026: Vitex Vitacryl 750 ml 26,90 lei cu TVA (35,87 lei/l la ambalaj mic); la găleți de 10–20 l și 800 l comandă ≈ 23 lei/l fără TVA – ESTIMARE, de cerut ofertă furnizorului
 K12;Platformă / schelă mobilă de interior (închiriere, pe zi);zi;Utilaj;60;Estimare – de verificat
 K13;Transport la beneficiar Focșani (autoutilitară 3,5–7,5 t, Buzău–Focșani dus-întors ~180 km, cu descărcare);cursă;Transport;750;T01 3 lei/t·km × ~3,5 t × 90 km ≈ 950 → tarif cursă BILZI estimat 750 lei – de verificat
+D01;Tablă prefălțuită BILKA Retro Plus mat 0,50 mm, gri (RAL 7024/7016), la lungimea apei;mp;Material;41.69;Listă BILKA 05. Retro – RETRO PLUS mat 0,50 mm 7,82 €/mp × 5,3313 lei/EUR (preturi_bilka.csv)
+D02;Nacelă / platformă autoridicătoare 18–20 m cu operator (închiriere, pe zi);zi;Utilaj;950;Estimare (nacele 18–22 m București cu operator ≈ 800–1.200 lei/zi fără TVA) – de verificat
+D03;Element de ancorare contra smulgerii (colțar/bandă perforată zincată + 6 șuruburi pentru lemn);buc;Material;6.5;Estimare (colțar zincat 90×90 ≈ 2,5 lei + 6 șuruburi 5×50 ≈ 0,6 lei/buc) – de verificat
+D04;Prelată PE armată 150 g/mp, 4×6 m, cu capse (protecție provizorie);buc;Material;65;Estimare (prelată 4×6 m 150 g/mp ≈ 70–90 lei cu TVA) – de verificat
+D05;Tobogan / jgheab de evacuare moloz (set 15 m, închiriere pe zi);zi;Utilaj;45;Estimare (tobogane moloz închiriere ≈ 35–60 lei/zi) – de verificat
+D06;Clemă de prindere ascunsă pentru tablă prefălțuită + 2 șuruburi;buc;Material;0.95;Estimare (cleme fixe/mobile pentru fălțuit ≈ 0,8–1,1 lei/buc fără TVA) – de verificat

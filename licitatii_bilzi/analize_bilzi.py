@@ -394,3 +394,34 @@ TERMOCENTRALE = {(CAP_TC, k): v for k, v in {
     "7": [("R15", 1.0), ("O03", 4.0)],
     "8": [("T01", 500.0), ("R11", 920.0), ("R10", 40.0)],
 }.items()}
+
+# D.G.E.P. București – acoperiș corp B (ADV1561120), 700 mp tablă prefălțuită pe astereală, cu sistem pluvial nou.
+# Cantitățile globale (poz. 5, 6, 7, 9, 10) sunt estimate de BILZI pentru o șarpantă cu 4 ape pe un corp de cca. 40 × 15 m.
+CAP_DGEP = "Deviz – învelitoare 700 mp (lista preliminară a cantităților din caietul de sarcini)"
+DEPABD = {(CAP_DGEP, k): v for k, v in {
+    # demontare tablă fălțuită + carton bituminos, sortare tablă recuperabilă pentru predare
+    "1": [("O02", 0.12), ("O03", 0.22), ("R14", 0.01)],
+    # astereală 24 mm: 0,024 mc/mp × 1,10 pierderi; cuie, tratament; desfacerea celei vechi
+    "2": [("M02", 0.0265), ("M05", 0.15), ("M06", 0.25), ("O01", 0.55), ("O03", 0.25), ("U01", 0.04)],
+    # tablă prefălțuită: 8% pierderi la îmbinări și tăieri, 5 cleme/mp, fălțuire
+    "3": [("D01", 1.08), ("D06", 5.0), ("O02", 0.42), ("O03", 0.10), ("U02", 0.05)],
+    # membrană anticondens 12% suprapuneri, capse/cuie
+    "4": [("M08", 1.12), ("M05", 0.01), ("O02", 0.05), ("O03", 0.03)],
+    # coame 80 ml (coamă mare 2 m: 42 buc + 8 capace + 16 role bandă), streașini 110 ml (55 borduri 2 m), dolii și
+    # racorduri 20 ml (10 dolii + 10 foi de tablă plană fasonată), parazăpezi 110 ml (55 buc)
+    "5": [("N02", 42), ("N03", 8), ("N09", 16), ("N04", 56), ("N05", 10), ("N06", 10), ("N08", 10), ("N07", 55),
+          ("M09", 1400), ("N10", 20), ("O02", 150), ("O03", 40), ("U02", 12)],
+    # jgheab 110 ml + 185 cârlige, 8 burlane × 15 m, demontarea sistemului vechi, nacelă 2 zile
+    "6": [("M21", 112), ("M22", 185), ("N11", 28), ("N12", 4), ("M24", 4), ("M25", 8), ("M27", 16), ("M28", 8),
+          ("M23", 122), ("M29", 64), ("M26", 8), ("N10", 6), ("O02", 85), ("O03", 40), ("D02", 2.0)],
+    # 150 ancoraje + completări de lemn 0,3 mc + buloane/scoabe
+    "7": [("D03", 150), ("R16", 0.30), ("M04", 15), ("O01", 34), ("O03", 10), ("U02", 6)],
+    # pazie din scândură 30 cm, lazură, prindere
+    "8": [("R16", 0.009), ("M52", 0.15), ("M05", 0.10), ("O01", 1.30), ("O03", 0.40)],
+    # organizare: linii de ancorare/plase/semnalizare, 20 prelate, nacelă 1 zi, macara 6 ore, 2 curse camion,
+    # deplasare echipă (12 persoane × 9 nopți cazare în București; microbuz 4 drumuri dus-întors + local)
+    "9": [("R17", 1.0), ("D04", 20), ("D02", 1.0), ("U04", 6.0), ("F07", 2.0), ("R10", 108), ("R11", 1100),
+          ("O03", 24), ("O02", 8)],
+    # deșeuri: carton bituminos ~1 t, astereală ~2,5 t, altele – 2 containere 7 mc; tobogan 8 zile
+    "10": [("T02", 2.0), ("D05", 8.0), ("O03", 40)],
+}.items()}

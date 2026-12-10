@@ -1352,6 +1352,129 @@ LICITATII.update({
 })
 
 
+LICITATII.update({
+    "depabd": {
+        "fisier": "ADV1561120_DGEP_Bucuresti_acoperis_corp_B",
+        "valabilitate": "30 (treizeci)",
+        "titlu": "Lucrări de reparații la acoperișul corpului B al imobilului administrat de Direcția Generală pentru "
+                 "Evidența Persoanelor",
+        "autoritate": "MINISTERUL AFACERILOR INTERNE – DIRECȚIA GENERALĂ PENTRU EVIDENȚA PERSOANELOR",
+        "autoritate_scurt": "D.G.E.P. București (MAI)",
+        "email_depunere": "achizitii.depabd@mai.gov.ro",
+        "nr_anunt": "ADV1561120",
+        "data_anunt": "09.12.2026",
+        "termen": "11.12.2026",
+        "ora": "11:00",
+        "cpv": "45261900-3 – Lucrări de reparare și de întreținere de acoperișuri",
+        "valoare": 264000.00,
+        "amplasament": "Imobilul D.G.E.P., str. Obcina Mare nr. 2, sector 6, municipiul București – Corpul B (clădire "
+                       "Corp A/B, nr. cadastru intern 65-01-01, edificată în 1965, regim de înălțime Dp+P+3E, acoperiș "
+                       "tip șarpantă)",
+        "procedura": "cumpărare directă",
+        "durata": "maximum 10 (zece) zile calendaristice de la ordinul de începere și predarea amplasamentului",
+        "garantie": "60",
+        "catalog": False,
+        "decizie": Y("Chestor de poliție Ion-Dănuț Crăciun (p. Director general), Comisar-șef de poliție Nicoleta-Daniela "
+                     "Ene (Director general adjunct), Comisar-șef de poliție Eduard-Ionuț Soare (Șef Serviciu Logistic), "
+                     "Pârvu Mioara (achiziții) – din caietul de sarcini nr. 4953405/08.12.2026 și din anunț; restul "
+                     "persoanelor se cer la achizitii.depabd@mai.gov.ro"),
+        "experienta": False, "acces": True, "vizita": False,
+        "anexa_detaliata": True,
+        "anexa_titlu": "FORMULAR F1 – CENTRALIZATORUL CHELTUIELILOR (ANEXĂ LA FORMULARUL DE OFERTĂ)",
+        "extra": [("decl_asumare_caiet", "Declarație privind asumarea cerințelor din caietul de sarcini"),
+                  ("decl_garantie", "Declarație privind perioada de garanție a lucrărilor (60 de luni)")],
+        "opis_extra": ["Fișe tehnice / declarații de performanță: tablă prefălțuită BILKA Retro Plus 0,50 mm, membrană "
+                       "anticondens, sistem pluvial BILKA (anexate)"],
+        "personal": [
+            ["Șef de echipă / conducător tehnic al lucrării", "1", "Execuție, calitate, SSM, protecția zilnică a zonelor "
+             "decopertate, legătura cu Serviciul Logistic"],
+            ["Dulgheri", Y("2"), "Verificarea șarpantei, înlocuirea asterelei (150 mp), ancoraje contra smulgerii, pazie"],
+            ["Montatori învelitori / tinichigii", Y("5"), "Membrană, tablă prefălțuită, coame, șorțuri, racorduri, "
+             "sistem pluvial"],
+            ["Muncitori necalificați", Y("4"), "Demontare, coborâre controlată, deșeuri, prelate, manipulare materiale"],
+        ],
+        "utilaje": [
+            "autocamion pentru materiale (Buzău – București) și autoutilitară pentru echipă și scule;",
+            "nacelă / platformă autoridicătoare 18–20 m cu operator pentru streașini, jgheaburi și burlane (fațadă P+3E);",
+            "macara / automacara pentru ridicarea paleților de tablă pe acoperiș; tobogan închis pentru coborârea "
+            "deșeurilor în container (fără aruncare de la înălțime);",
+            "fierăstraie circulare, mașini de înșurubat, foarfeci și clești de fălțuit, abkant portabil pentru "
+            "accesorii, mașină de fălțuit;",
+            "prelate armate pentru închiderea zilnică a zonelor decopertate; linii de ancorare, hamuri, plase de "
+            "protecție și semnalizare;",
+        ],
+        "distanta": "cca. 115 km (Buzău – București)",
+        "saptamani": 2,
+        "durata_scurt": "10 zile calendaristice (2 săptămâni)",
+        "lucrari": [
+            "demontarea integrală a învelitorii existente din tablă zincată fălțuită (cca. 700 mp), inclusiv stratul de "
+            "carton bituminos, coamele, șorțurile, racordurile și elementele de prindere; coborârea controlată a "
+            "materialelor, inventarierea și predarea materialelor recuperabile beneficiarului;",
+            "verificarea șarpantei și a asterelei după decopertare, înlocuirea porțiunilor de astereală deteriorată cu "
+            "scânduri de rășinoase de 24 mm, tratate (cca. 150 mp), și remedierea fixărilor șarpantei cu piese contra "
+            "smulgerii la căpriori, pe elementele pe care se sprijină și la popi;",
+            "membrană de protecție anticondens, impermeabilă la apă și permeabilă la vapori, pe întreaga suprafață "
+            "(700 mp), cu suprapunerile și racordurile prescrise de producător;",
+            "învelitoare nouă din tablă de oțel zincată și prevopsită, prefălțuită, gri, 0,50 mm (BILKA Retro Plus sau "
+            "echivalent), cu cleme ascunse, coame, dolii, șorțuri de streașină, profile de închidere, racorduri, "
+            "garnituri și parazăpezi;",
+            "înlocuirea integrală a sistemului pluvial cu jgheaburi, burlane, racorduri, coturi, colțare, capace, "
+            "cârlige și brățări din tablă zincată prevopsită gri, dimensionat după suprafața acoperișului;",
+            "refacerea paziei afectate la corpul A (cca. 6 ml); protecția provizorie zilnică a zonelor decopertate; "
+            "colectarea, transportul și predarea deșeurilor la operatori autorizați, cu documente justificative.",
+        ],
+        "etape": [
+            "Ziua 1 – Ordinul de începere, predarea amplasamentului, organizarea de șantier, delimitarea zonelor de risc, "
+            "aprovizionarea și ridicarea materialelor pe acoperiș.",
+            "Zilele 2–6 – Pe tronsoane (cca. 140–175 mp/zi): demontarea învelitoarei și a cartonului bituminos, "
+            "verificarea șarpantei, înlocuirea asterelei, ancorajele, membrana și învelitoarea prefălțuită – fiecare "
+            "tronson închis în aceeași zi; prelate pe timp de noapte sau ploaie.",
+            "Zilele 6–8 – Coame, dolii, șorțuri, racorduri la coșuri și pereți, parazăpezi; pazia de la corpul A.",
+            "Zilele 7–9 – Demontarea și montarea sistemului pluvial cu nacela; verificarea scurgerii.",
+            "Ziua 10 – Verificarea etanșeității, remedieri, evacuarea deșeurilor, curățenia, recepția la terminarea "
+            "lucrărilor.",
+        ],
+        "materiale": [
+            "tablă prefălțuită ", Y("BILKA Retro Plus mat 0,50 mm, oțel zincat prevopsit, gri (RAL 7024 / 7016 – "
+            "nuanța se confirmă cu beneficiarul)"), "; accesorii BILKA din aceeași tablă (coame, dolii, borduri de "
+            "streașină și fronton, opritori de zăpadă); membrană anticondens min. 120 g/mp, permeabilă la vapori; "
+            "scândură de rășinoase 24 mm tratată fungicid/insecticid; colțare și benzi perforate zincate pentru "
+            "ancorarea căpriorilor; sistem pluvial BILKA jgheab 125 / burlan 90 gri; șuruburi autoforante cu "
+            "garnitură EPDM, mastic poliuretanic, bandă de coamă.",
+        ],
+        "f3": [
+            ("Deviz – învelitoare 700 mp (lista preliminară a cantităților din caietul de sarcini)", [
+                ("1", "Demontare învelitoare din tablă zincată fălțuită și carton bituminos, inclusiv elemente de "
+                      "prindere, coame, șorțuri și racorduri; coborâre controlată", "mp", 700),
+                ("2", "Desfacere și înlocuire astereală deteriorată cu scânduri de rășinoase 24 mm, tratate", "mp", 150),
+                ("3", "Furnizare și montare învelitoare din tablă zincată prevopsită prefălțuită, gri, 0,50 mm, cu "
+                      "cleme ascunse", "mp", 700),
+                ("4", "Furnizare și montare membrană de protecție anticondens, impermeabilă la apă, permeabilă la "
+                      "vapori", "mp", 700),
+                ("5", "Coame, dolii, șorțuri de streașină, profile de închidere, racorduri, parazăpezi, accesorii și "
+                      "fixări (cca. 80 ml coame, 110 ml streașini, 20 ml dolii/racorduri)", "ans.", 1),
+                ("6", "Sistem pluvial nou din tablă zincată prevopsită gri: demontare sistem existent, jgheab 125 mm "
+                      "(cca. 110 ml), burlane 90 mm (cca. 8 × 15 m), racorduri, coturi, colțare, capace, cârlige, "
+                      "brățări", "ans.", 1),
+                ("7", "Remediere fixări șarpantă – piese de fixare contra smulgerii la căpriori, pe elementele de "
+                      "sprijin și la popi, completări de lemn", "ans.", 1),
+                ("8", "Refacere pazie corp A", "ml", 6),
+                ("9", "Organizare de șantier, acces la înălțime (nacelă, macara) și protecții provizorii (prelate, "
+                      "linii de ancorare), transportul materialelor și deplasarea echipei", "ans.", 1),
+                ("10", "Manipulare, transport și predare deșeuri la operatori autorizați (container, tobogan), "
+                       "curățenia finală", "ans.", 1),
+            ]),
+        ],
+        "note_f3": "Sursa: Caietul de sarcini nr. 4953405/08.12.2026 al D.G.E.P. (MAI) și Devizul estimativ din "
+                   "07.12.2026 (valoare estimată 264.000 lei fără TVA): 700 mp învelitoare, 150 mp astereală; pozițiile "
+                   "5–10 sunt globale în caiet – cantitățile din denumire sunt estimarea BILZI (de confirmat la "
+                   "vizita recomandată, programare la Serviciul Logistic, tel. 021 413 55 59). Cumpărare directă, "
+                   "prețul cel mai scăzut; fără cerințe de experiență, cifră de afaceri sau ISO. Garanție 60 luni, GBE "
+                   "5%, plata la 10 zile. Oferta pe e-mail la achizitii.depabd@mai.gov.ro până la 11.12.2026 ora 11:00.",
+    },
+})
+
+
 # ---------------------------------------------------------------- utilitare docx
 
 def lei(v):
@@ -1914,7 +2037,7 @@ def genereaza_docx(cheie):
                  "Lista nominală a personalului și a autovehiculelor pentru acces în cazarmă"]
         sectiuni += [decl_164_165_167, experienta, lista_personal]
     elif cheie in ("romeo", "loto", "cfr_galati", "cfr_mangalia", "cfr_sibiu", "salubris", "bjt_tulcea",
-                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale"):
+                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd"):
         opis += ["Declarație privind neîncadrarea în art. 164, 165 și 167 din Legea nr. 98/2016",
                  "Lista lucrărilor similare executate, cu documente constatatoare (informativ)"]
         sectiuni += [decl_164_165_167, experienta]
@@ -2211,6 +2334,11 @@ if __name__ == "__main__":
     LICITATII["termocentrale"]["depunere"] = ("e-mail achizitii@cetpalas.ro, oferta în format PDF (Formularele 1, 2, 3, 4, T + "
                                               "deviz), până la 27.11.2026 ora 23:30")
     LICITATII["termocentrale"]["grafic"] = [[0.30, 0.45, 0.25]]
+    LICITATII["depabd"]["analize"] = analize_bilzi.DEPABD
+    LICITATII["depabd"]["depunere"] = ("e-mail achizitii.depabd@mai.gov.ro (propunere tehnică + financiară cu formularul F1, "
+                                       "PDF semnat), până la 11.12.2026 ora 11:00; vizită recomandată (programare la "
+                                       "Serviciul Logistic, tel. 021 413 55 59, cu datele de identificare ale persoanelor)")
+    LICITATII["depabd"]["grafic"] = [[0.55, 0.45]]
     resurse = ofin.citeste_resurse()
     OUT.mkdir(exist_ok=True)
     chei = sys.argv[1:] or list(LICITATII)
