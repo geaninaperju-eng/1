@@ -178,3 +178,18 @@ D03;Element de ancorare contra smulgerii (colțar/bandă perforată zincată + 6
 D04;Prelată PE armată 150 g/mp, 4×6 m, cu capse (protecție provizorie);buc;Material;65;Estimare (prelată 4×6 m 150 g/mp ≈ 70–90 lei cu TVA) – de verificat
 D05;Tobogan / jgheab de evacuare moloz (set 15 m, închiriere pe zi);zi;Utilaj;45;Estimare (tobogane moloz închiriere ≈ 35–60 lei/zi) – de verificat
 D06;Clemă de prindere ascunsă pentru tablă prefălțuită + 2 șuruburi;buc;Material;0.95;Estimare (cleme fixe/mobile pentru fălțuit ≈ 0,8–1,1 lei/buc fără TVA) – de verificat
+J01;Membrană bituminoasă SBS autoadezivă (strat inferior, tip Sika BituSeal / echivalent);mp;Material;24;Estimare (membrane SBS autoadezive sub-strat ≈ 22–28 lei/mp fără TVA; H12 termosudabilă 15,54 lei/mp + ~50% pentru autoadeziv) – de cerut ofertă Sika/distribuitor
+J02;Tablă de oțel 2 mm (foi 1250×2500) zincată, pentru învelitoare lisă (15,7 kg/mp);kg;Material;5.6;Ca K02 – Drive F3 2026 (preturi_drive.csv): tablă zincată OL32 5,42 lei/kg → 5,60 lei/kg – de verificat
+J03;Sistem jgheab titan-zinc 0,7 mm (jgheab 150 mm, cârlige, îmbinări, capace, colțare) – pe ml;ml;Material;125;Drive (preturi_drive.csv): jgheaburi titan-zinc 0,7 mm din devize de restaurare 240–250 lei/m material pentru desfășurată 670 mm → jgheab standard 150 mm cu accesorii ≈ 110–140 lei/ml – ESTIMARE, de cerut ofertă (Rheinzink/VMZinc)
+J04;Sistem burlan titan-zinc Ø100 (burlan, brățări, coturi, racorduri) – pe ml;ml;Material;105;Drive (preturi_drive.csv): burlane titan-zinc 0,7 mm 165–250 lei/m material (inclusiv accesorii ornamentale) → burlan Ø100 standard cu brățări ≈ 95–115 lei/ml – ESTIMARE, de cerut ofertă
+J05;Placă policarbonat compact transparent 8 mm, protecție UV (inclusiv profile de etanșare);mp;Material;265;Estimare (policarbonat compact 8 mm transparent ≈ 280–360 lei/mp cu TVA la plăci 2050×3050) – de verificat
+J06;Abraziv pentru sablare (granule de silicat/zgură, sac 25 kg);kg;Material;1.3;Estimare (abraziv sablare ≈ 1,2–1,8 lei/kg cu TVA) – de verificat
+J07;Instalație de sablare cu compresor diesel 5–7 mc/min (închiriere, pe oră);ore;Utilaj;65;Estimare (închiriere compresor + aparat sablare ≈ 450–600 lei/zi fără TVA) – de verificat
+J08;Grund anticoroziv + email alchidic pentru structuri metalice (sistem 2 straturi);kg;Material;30;Ca M44 (vopsea anticorozivă + email) – de verificat
+J09;Profile laminate din oțel (cornier L120×80×8, platbandă, țeavă) S235;kg;Material;6.2;Estimare (profile laminate S235 la depozit ≈ 5,5–7 lei/kg fără TVA; M43 8 lei/kg pentru cantități mici) – de verificat
+J10;Soluție ignifugă pentru lemn (clasa de reacție la foc B/C), aplicare 0,4 l/mp;l;Material;17;Estimare (ignifug lemn bidon 20 l ≈ 380–420 lei cu TVA) – de verificat
+J11;Plasă de protecție pentru schelă (verde, 50 g/mp);mp;Material;2.8;Estimare (plasă schelă 3×50 m ≈ 400–500 lei cu TVA) – de verificat
+J12;Rigolă metalică (oțel zincat) 400 mm cu grătar/plasă încorporată;ml;Material;340;Estimare (Drive: rigolă ACO V150 179,52 lei/m; rigolă oțel zincat 400 mm cu grătar ≈ 300–380 lei/ml) – de verificat
+J13;Mastic bituminos elastic pentru reparații membrane (găleată 20 kg);kg;Material;12;Estimare (mastic bituminos 20 kg ≈ 260–300 lei cu TVA) – de verificat
+J14;Șuruburi, piulițe și șaibe zincate (elemente de asamblare demontabile);kg;Material;16;Estimare (organe de asamblare zincate la kg ≈ 14–20 lei/kg fără TVA) – de verificat
+J15;Rotopercutor / ciocan demolator (perforări în zidărie/beton);ore;Utilaj;10;Estimare – de verificat

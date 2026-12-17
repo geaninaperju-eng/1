@@ -1474,6 +1474,193 @@ LICITATII.update({
     },
 })
 
+LICITATII.update({
+    "cfr_rad": {
+        "fisier": "SCN1183043_CFR_Calatori_Bucuresti_acoperis_hala_RAD",
+        "valabilitate": "120 (o sută douăzeci)",
+        "titlu": "Reabilitare acoperiș hala RAD + anexele sale la Depoul București Călători",
+        "autoritate": "SNTFC „CFR CĂLĂTORI” S.A. – Sucursala Regională de Transport Feroviar de Călători București",
+        "autoritate_scurt": "S.R.T.F.C. București",
+        "email_depunere": "depunere online în SEAP (procedura simplificată SCN1183043)",
+        "nr_anunt": "SCN1183043",
+        "data_anunt": "16.12.2026",
+        "termen": "04.01.2027",
+        "ora": "15:00",
+        "cpv": "45261900-3 – Lucrări de reparare și de întreținere de acoperișuri",
+        "valoare": 881247.74,
+        "amplasament": "Depoul București Călători – hala RAD (corp nou din beton armat și corp vechi cu structură "
+                       "metalică) și anexele: birou maistru/analiză/magazie/atelier electric (C3), punct trafo (C4), "
+                       "corpurile C5 și C6 – conform Proiectului tehnic nr. 509/2025",
+        "procedura": "procedură simplificată (Legea nr. 99/2016)",
+        "sectorial": True,
+        "durata": "120 (o sută douăzeci) de zile calendaristice de la data prevăzută în ordinul de începere",
+        "garantie": Y("36"),
+        "catalog": False,
+        "decizie": Y("Ciprian Ștefan Franculescu – Director; Iuliana Talpiga – Șef Serviciu O.T.D. și IT; Magdalena "
+                     "Manaila – Șef Serviciu Aprovizionare, Achiziții și Administrativ; Cornel Niculescu – întocmit "
+                     "documentația (din Documentația de atribuire nr. BC5/7/3235/03.12.2026); restul persoanelor se "
+                     "cer entității contractante"),
+        "experienta": False, "acces": True, "vizita": True,
+        "anexa_detaliata": True,
+        "anexa_titlu": "ANEXĂ LA FORMULARUL DE PROPUNERE FINANCIARĂ – CENTRALIZATOR DE PREȚURI PE POZIȚII",
+        "extra": [("decl_asumare_caiet", "Declarație privind asumarea cerințelor din Proiectul tehnic nr. 509/2025"),
+                  ("consimtamant", "Declarație privind acordul prelucrării datelor cu caracter personal (GDPR)")],
+        "opis_extra": ["Formularul de propunere tehnică (tabel cerință – mod de îndeplinire, Cap. 1, 1.1, 1.2 și F3)",
+                       "Convențiile SSM (Anexa 4), AII (Anexa 5) și mediu (Anexa 6) – semnate (se semnează la contract)",
+                       "Fișe tehnice: membrane SBS (Sika BituSeal T-660 MG sau echivalent), XPS 100 mm, policarbonat "
+                       "compact 8 mm, sistem pluvial titan-zinc"],
+        "personal": [
+            ["Șef de șantier / responsabil tehnic cu execuția (RTE – contractat)", "1",
+             "Conducerea lucrării, calitate, legătura cu dirigintele de șantier, procese-verbale de lucrări ascunse"],
+            ["Responsabil SSM / PSI", "1", "Instruire, permise de lucru la înălțime și cu foc deschis în depou"],
+            ["Montatori învelitori / tinichigii / hidroizolatori", Y("5"),
+             "Membrane SBS, tablă, șorțuri, glafuri, jgheaburi și burlane titan-zinc"],
+            ["Lăcătuși / sudori", Y("3"), "Pane-distanțieri L120×80×8, confecții metalice, scara pisică"],
+            ["Dulgheri", Y("2"), "Astereală ignifugată corp vechi (931 mp)"],
+            ["Sablatori / vopsitori", Y("2"), "Sablare, grunduire și vopsire structură metalică (623 mp)"],
+            ["Muncitori necalificați", Y("4"), "Demontări, manipulare, deșeuri, curățenie"],
+        ],
+        "utilaje": [
+            "automacara 20 t cu operator (10 zile, conform F3) pentru ridicarea tablei, a profilelor și a paleților;",
+            "schelă metalică tubulară cu plasă de protecție (400 mp) și linii de ancorare pe acoperiș;",
+            "instalație de sablare cu compresor, pistoale airless pentru vopsire, aparate de sudură, flexuri;",
+            "arzătoare cu propan pentru membrane, abkant și mașini de fălțuit pentru tinichigerie;",
+            "autocamion pentru materiale (Buzău – București) și autoutilitară pentru echipă și scule; containere "
+            "pentru deșeuri.",
+        ],
+        "distanta": "cca. 115 km (Buzău – București)",
+        "saptamani": 17,
+        "durata_scurt": "120 zile calendaristice (17 săptămâni)",
+        "lucrari": [
+            "C1 – corp nou (beton armat): demontarea tablei cutate (665 mp), amorsă și hidroizolație din membrane SBS "
+            "în două straturi (autoadeziv + strat cu ardezie, Sika BituSeal T-660 MG sau echivalent), policarbonat "
+            "compact 8 mm la ferestre (107,52 mp), glafuri din tablă vopsită, reparații de tencuieli, jgheaburi și "
+            "burlane din titan-zinc, repararea scării pisică;",
+            "C2 – corp vechi (structură metalică): demontarea tablei lise și a asterelei (931,62 mp), astereală nouă din "
+            "lemn ignifugat, învelitoare din tablă de 2 mm, șorțuri, jgheab ascuns, jgheaburi și burlane titan-zinc, "
+            "curățarea burlanelor recuperabile, policarbonat compact în locul sticlei armate (130,40 mp);",
+            "C3–C6 – anexe: desfacerea hidroizolației, șapă de pantă, barieră de vapori, termoizolație XPS 100 mm cu "
+            "pantă de 6%, hidroizolație SBS în două straturi, rigolă metalică, glafuri, jgheaburi și burlane titan-zinc, "
+            "tratament cu mastic la C6;",
+            "lucrări comune: schelă tubulară cu plasă (400 mp), automacara (10 zile), pane-distanțieri L120×80×8 "
+            "sudate (6.607,77 kg), sablarea, grunduirea și vopsirea structurii metalice (622,80 mp), confecții "
+            "metalice (3.303,89 kg), transportul materialelor (39,94 t).",
+        ],
+        "etape": [
+            "Etapa 0 – Vizitarea obligatorie a amplasamentului înainte de ofertare (persoana de contact Tudor Botezatu, "
+            "tel. 0372 711 378) și verificarea cantităților din F3.",
+            "Săptămânile 1–2 – Ordinul de începere, predarea amplasamentului, organizarea de șantier, permise de lucru "
+            "în depou, schela și liniile de ancorare; aprovizionarea.",
+            "Săptămânile 2–8 – Corpul vechi C2: demontări pe tronsoane, sablare și vopsire structură, pane-distanțieri, "
+            "confecții metalice, astereală ignifugată, tablă 2 mm, jgheab ascuns – fiecare tronson închis în aceeași zi.",
+            "Săptămânile 6–11 – Corpul nou C1: demontare tablă cutată, amorsă, membrane SBS, policarbonat, glafuri, "
+            "tencuieli, scara pisică.",
+            "Săptămânile 10–15 – Anexele C3–C6: desfaceri, șapă, barieră de vapori, XPS, membrane, rigole, burlane.",
+            "Săptămânile 14–17 – Jgheaburi și burlane titan-zinc, verificarea etanșeității, remedieri, evacuarea "
+            "deșeurilor, curățenie, recepția la terminarea lucrărilor.",
+        ],
+        "materiale": [
+            "membrane bituminoase SBS ", Y("Sika BituSeal T-660 MG (-20 °C) HR cu ardezie + strat inferior autoadeziv "
+            "(sau echivalent)"), "; amorsă bituminoasă; barieră de vapori cu inserție de aluminiu; polistiren "
+            "extrudat XPS 100 mm; tablă de oțel 2 mm zincată; scândură de rășinoase tratată ignifug; jgheaburi și "
+            "burlane din titan-zinc 0,7 mm; policarbonat compact transparent 8 mm cu protecție UV; profile laminate "
+            "S235 (L120×80×8); grund anticoroziv și email; tablă vopsită în câmp electrostatic pentru glafuri și "
+            "șorțuri; mortar M100T; rigolă metalică 400 mm cu grătar.",
+        ],
+        "f3": [
+            ("C1. Hala RAD – corp nou (corp din beton armat)", [
+                ("C1.1", "Reparații locale de tencuieli exterioare la fațadă, mortar M100T 1,5 cm (5% din fațadă)", "mp", 63.00),
+                ("C1.2", "Demontare tablă cutată existentă pe acoperiș", "mp", 665.00),
+                ("C1.3", "Aplicarea amorsei cu bitum pe suprafețe orizontale și verticale", "mp", 665.00),
+                ("C1.4", "Hidroizolație membrane bituminoase dublu strat protejată cu ardezie (strat inferior SBS "
+                         "autoadeziv + strat superior SBS armat poliester cu ardezie – Sika BituSeal T-660 MG sau "
+                         "echivalent)", "mp", 665.00),
+                ("C1.5", "Înlocuire foi de geam afectate cu policarbonat compact 8 mm (48 ferestre, 96 foi)", "mp", 107.52),
+                ("C1.6", "Glafuri exterioare din tablă vopsită în câmp electrostatic, lățime 25 cm", "ml", 48.00),
+                ("C1.7", "Reparații locale de tencuieli exterioare la glafuri și spaleți, mortar M100T 1,5 cm", "mp", 9.60),
+                ("C1.8", "Desfacere jgheaburi și burlane", "ml", 100.00),
+                ("C1.9", "Jgheaburi titan-zinc (sistem complet)", "ml", 46.80),
+                ("C1.10", "Burlane titan-zinc (sistem complet)", "ml", 53.20),
+                ("C1.11", "Reparare scară „pisică” existentă (inele de protecție, prinderi de structură)", "kg", 750.00),
+            ]),
+            ("C2. Hala RAD – corp vechi (structură metalică)", [
+                ("C2.1", "Demontare tablă lisă existentă pe acoperiș", "mp", 931.62),
+                ("C2.2", "Demontare astereală acoperiș", "mp", 931.62),
+                ("C2.3", "Procurare și montare astereală acoperiș din lemn ignifugat, inclusiv material mărunt", "mp", 931.62),
+                ("C2.4", "Procurare și montare tablă 2 mm, inclusiv material mărunt, organe de asamblare, accesorii, "
+                         "flashing", "mp", 931.62),
+                ("C2.5", "Închidere învelitoare cu șorțuri din tablă metalică (L = 200 mm)", "ml", 265.62),
+                ("C2.6", "Demontare burlane, jgheaburi, accesorii existente sistem de drenaj (40%)", "ml", 52.00),
+                ("C2.7", "Realizare sistem de drenaj ape pluviale cu jgheab ascuns", "ml", 156.35),
+                ("C2.8", "Jgheaburi titan-zinc (sistem complet)", "ml", 130.00),
+                ("C2.9", "Burlane titan-zinc (sistem complet)", "ml", 156.35),
+                ("C2.10", "Curățare burlane existente (60% recuperabile)", "ml", 93.60),
+                ("C2.11", "Înlocuire sticlă armată cu panouri policarbonat compact transparent 8 mm (40%)", "mp", 130.40),
+            ]),
+            ("C3. Anexă birou maistru, birou analiză, magazie materiale, atelier electric", [
+                ("C3.1", "Desfacere strat hidroizolant", "mp", 68.50),
+                ("C3.2", "Șapă de pantă de beton 50 mm", "mp", 45.87),
+                ("C3.3", "Aplicarea amorsei cu bitum pe suprafețe orizontale și verticale", "mp", 107.02),
+                ("C3.4", "Barieră de vapori suprafețe orizontale și verticale", "mp", 68.50),
+                ("C3.5", "Termoizolare cu polistiren extrudat XPS 100 mm și rectificarea pantei la 6% cu rigolă "
+                         "centrală", "mp", 68.50),
+                ("C3.6", "Hidroizolație membrane bituminoase dublu strat protejată cu ardezie (Sika BituSeal T-660 MG "
+                         "sau echivalent)", "mp", 107.02),
+                ("C3.7", "Rigolă metalică cu plasă încorporată 400 mm", "ml", 12.38),
+                ("C3.8", "Jgheaburi din tablă titan-zinc (sistem complet)", "ml", 6.90),
+                ("C3.9", "Burlane titan-zinc (sistem complet)", "ml", 4.62),
+            ]),
+            ("C4. Punct trafo", [
+                ("C4.1", "Aplicarea amorsei cu bitum pe suprafețe orizontale și verticale", "mp", 120.39),
+                ("C4.2", "Barieră de vapori suprafețe orizontale și verticale", "mp", 99.17),
+                ("C4.3", "Termoizolare cu polistiren extrudat XPS 100 mm și rectificarea pantei la 6% cu rigolă "
+                         "centrală", "mp", 99.17),
+                ("C4.4", "Hidroizolație membrane bituminoase dublu strat protejată cu ardezie (Sika BituSeal T-660 MG "
+                         "sau echivalent)", "mp", 120.39),
+                ("C4.5", "Perforare perete atic pentru trecere burlan", "mc", 1.15),
+                ("C4.6", "Burlane titan-zinc (sistem complet)", "ml", 10.46),
+                ("C4.7", "Procurare și montare elemente de asamblare demontabile (șuruburi, piulițe)", "kg", 50.00),
+                ("C4.8", "Glafuri exterioare din tablă vopsită în câmp electrostatic, lățime 25 cm", "ml", 42.44),
+            ]),
+            ("C5. Corp C5", [
+                ("C5.1", "Desfacere strat hidroizolant atic", "mp", 167.23),
+                ("C5.2", "Aplicarea amorsei cu bitum pe suprafețe orizontale și verticale", "mp", 183.43),
+                ("C5.3", "Termoizolare cu polistiren extrudat XPS 100 mm și rectificarea pantei la 6% cu rigolă "
+                         "centrală", "mp", 167.23),
+                ("C5.4", "Barieră de vapori suprafețe orizontale și verticale", "mp", 183.43),
+                ("C5.5", "Hidroizolație membrane bituminoase dublu strat protejată cu ardezie (Sika BituSeal T-660 MG "
+                         "sau echivalent)", "mp", 183.43),
+                ("C5.6", "Jgheaburi titan-zinc (sistem complet)", "ml", 11.06),
+                ("C5.7", "Burlane titan-zinc (sistem complet)", "ml", 10.80),
+            ]),
+            ("C6. Corp C6", [
+                ("C6.1", "Curățarea învelitorii existente și tratarea cu mastic pentru membrane bituminoase a fisurilor "
+                         "și exfolierilor", "mp", 54.57),
+                ("C6.2", "Jgheaburi titan-zinc (sistem complet)", "ml", 7.40),
+                ("C6.3", "Burlane titan-zinc (sistem complet)", "ml", 7.78),
+            ]),
+            ("Lucrări comune – schelă, utilaje, transport, structură metalică", [
+                ("G.1", "Schelă metalică tubulară (montare, demontare, transport, utilizare)", "mp", 400.00),
+                ("G.2", "Plasă de protecție schelă", "mp", 400.00),
+                ("G.3", "Macara", "zile", 10.00),
+                ("G.4", "Transportul materialelor – transport auto", "t", 39.94),
+                ("G.5", "Procurare și montare pane (distanțieri) L120×80×8 mm, sudate de panele existente", "kg", 6607.77),
+                ("G.6", "Sablarea structurii metalice", "mp", 622.80),
+                ("G.7", "Grunduirea și vopsirea structurii metalice", "mp", 622.80),
+                ("G.8", "Confecții metalice (reparații structură metalică, înlocuire/adăugare elemente, accesorii "
+                        "jgheab etc.)", "kg", 3303.89),
+            ]),
+        ],
+        "note_f3": "Sursa: Formularul F3 din Documentația de atribuire nr. BC5/7/3235/03.12.2026 – Proiectul tehnic "
+                   "nr. 509/2025 (S.R.T.F.C. București), anunț SCN1183043, valoare estimată 881.247,74 lei fără TVA. "
+                   "La C2.4 U.M. lipsește în F3 – s-a considerat mp (931,62 mp, ca la C2.1–C2.3); de clarificat în SEAP. "
+                   "Vizitarea amplasamentului este OBLIGATORIE (Tudor Botezatu, tel. 0372 711 378). Procedură "
+                   "simplificată, prețul cel mai scăzut; fără cerințe de experiență, cifră de afaceri sau ISO. Garanție "
+                   "de participare 8.812 lei (valabilă 4 luni), GBE 10%, plata la 60 de zile, durata 120 de zile. "
+                   "Planșele (Planse-semnat.rar, 37 MB) nu au putut fi deschise automat – de verificat.",
+    },
+})
+
 
 # ---------------------------------------------------------------- utilitare docx
 
@@ -2037,7 +2224,7 @@ def genereaza_docx(cheie):
                  "Lista nominală a personalului și a autovehiculelor pentru acces în cazarmă"]
         sectiuni += [decl_164_165_167, experienta, lista_personal]
     elif cheie in ("romeo", "loto", "cfr_galati", "cfr_mangalia", "cfr_sibiu", "salubris", "bjt_tulcea",
-                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd"):
+                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad"):
         opis += ["Declarație privind neîncadrarea în art. 164, 165 și 167 din Legea nr. 98/2016",
                  "Lista lucrărilor similare executate, cu documente constatatoare (informativ)"]
         sectiuni += [decl_164_165_167, experienta]
@@ -2339,6 +2526,20 @@ if __name__ == "__main__":
                                        "PDF semnat), până la 11.12.2026 ora 11:00; vizită recomandată (programare la "
                                        "Serviciul Logistic, tel. 021 413 55 59, cu datele de identificare ale persoanelor)")
     LICITATII["depabd"]["grafic"] = [[0.55, 0.45]]
+    LICITATII["cfr_rad"]["analize"] = analize_bilzi.CFR_RAD
+    LICITATII["cfr_rad"]["indirecte"] = 0.05
+    LICITATII["cfr_rad"]["depunere"] = ("online în SEAP (DUAE + propunere tehnică + propunere financiară + garanție de "
+                                        "participare 8.812 lei, valabilă 4 luni), până la 04.01.2027 ora 15:00; "
+                                        "vizitarea amplasamentului obligatorie (Tudor Botezatu, tel. 0372 711 378)")
+    LICITATII["cfr_rad"]["grafic"] = [
+        [0, 0, 0, 0, 0, .15, .20, .20, .20, .15, .10, 0, 0, 0, 0, 0, 0],      # C1
+        [0, .05, .10, .15, .15, .15, .15, .15, .10, 0, 0, 0, 0, 0, 0, 0, 0],  # C2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, .20, .25, .25, .20, .10, 0, 0, 0],        # C3
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, .20, .30, .30, .20, 0, 0, 0],          # C4
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, .20, .25, .25, .20, .10, 0],        # C5
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, .40, .40, .20],            # C6
+        [.10, .10, .10, .10, .10, .10, .10, .08, .07, .05, .03, .02, .02, .01, .01, .005, .005],  # comune
+    ]
     resurse = ofin.citeste_resurse()
     OUT.mkdir(exist_ok=True)
     chei = sys.argv[1:] or list(LICITATII)
