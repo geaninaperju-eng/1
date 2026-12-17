@@ -1500,7 +1500,7 @@ LICITATII.update({
                      "Manaila – Șef Serviciu Aprovizionare, Achiziții și Administrativ; Cornel Niculescu – întocmit "
                      "documentația (din Documentația de atribuire nr. BC5/7/3235/03.12.2026); restul persoanelor se "
                      "cer entității contractante"),
-        "experienta": False, "acces": True, "vizita": True,
+        "experienta": False, "acces": False, "vizita": True,
         "anexa_detaliata": True,
         "anexa_titlu": "ANEXĂ LA FORMULARUL DE PROPUNERE FINANCIARĂ – CENTRALIZATOR DE PREȚURI PE POZIȚII",
         "extra": [("decl_asumare_caiet", "Declarație privind asumarea cerințelor din Proiectul tehnic nr. 509/2025"),
