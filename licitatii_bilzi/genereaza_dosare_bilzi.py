@@ -2224,7 +2224,7 @@ def genereaza_docx(cheie):
                  "Lista nominală a personalului și a autovehiculelor pentru acces în cazarmă"]
         sectiuni += [decl_164_165_167, experienta, lista_personal]
     elif cheie in ("romeo", "loto", "cfr_galati", "cfr_mangalia", "cfr_sibiu", "salubris", "bjt_tulcea",
-                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad"):
+                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad", "fantanele"):
         opis += ["Declarație privind neîncadrarea în art. 164, 165 și 167 din Legea nr. 98/2016",
                  "Lista lucrărilor similare executate, cu documente constatatoare (informativ)"]
         sectiuni += [decl_164_165_167, experienta]
@@ -2435,6 +2435,121 @@ def genereaza_xlsx(cheie):
     return path
 
 
+# ---------------------------------------------------------------- licitații 18.12.2026
+_F3_FANT = [
+    ("RPCT26B1", "Desfacere învelitoare existentă", "mp", 480),
+    ("CK19A1", "Montaj lambriuri lemn", "mp", 60),
+    ("7100461", "Lambriu lemn grosime 19 mm", "mp", 61.8),
+    ("CE05A1", "asim – Montaj sistem învelitoare metalică cu prindere click, accesorii metalice și sistem pluvial",
+     "mp", 500),
+    ("7100460", "Scândură dimensionată 10 cm × 2,5 cm / 4 ml", "mc", 6.5),
+    ("7100462", "Șipcă 5 cm × 2,5 cm / 4 ml", "buc", 250),
+    ("7100463", "Cuie 80", "kg", 5),
+    ("7100464", "Cuie 100", "kg", 5),
+    ("7100465", "Cuie striate 800–4000 buc/cutie", "buc", 2),
+    ("7100466", "Gaz Hilti pentru pistol cuie", "buc", 4),
+    ("7100467", "Capse prindere folie", "buc", 4),
+    ("7100468", "Scândură tivită", "mc", 2),
+    ("7100650", "Jgheab L=3 ml", "buc", 10),
+    ("7100651", "Brățară jgheab", "buc", 17),
+    ("7100652", "Capac universal jgheab", "buc", 25),
+    ("7100654", "Cârlig jgheab scurt 185 mm", "buc", 138),
+    ("7100655", "Colțar exterior 90 grade", "buc", 3),
+    ("7100656", "Colțar interior 90 grade", "buc", 2),
+    ("7100657", "Racord jgheab–burlan", "buc", 17),
+    ("7100658", "Cot burlan 60 grade", "buc", 48),
+    ("7100660", "Prelungitor burlan L=1 m", "buc", 16),
+    ("7100661", "Burlan L=3 m", "buc", 22),
+    ("7100662", "Brățară burlan", "buc", 40),
+    ("7100663", "Ramificație burlan", "buc", 1),
+    ("7100664", "Jgheab L=4 m", "buc", 16),
+    ("7100667", "Tablă GreenCoat Pural Matt BT 0,53 RAL 7016 gri grafit Clasic Click (sau echivalent)", "mp", 564),
+    ("7100668", "Tablă plană 1250×2000", "buc", 3),
+    ("7100669", "Element special streașină", "buc", 31),
+    ("7100670", "Element special fronton", "buc", 37),
+    ("7100671", "Element special coamă", "buc", 33),
+    ("7100672", "Element special dolie", "buc", 17),
+    ("7100673", "Element special calcan", "buc", 27),
+    ("7100674", "Element special etanșare", "buc", 66),
+    ("7100675", "Set parazăpadă bare 3 m + prindere", "buc", 22),
+    ("7100676", "Adeziv sigilant Colonzinc 290 ml", "buc", 4),
+    ("7100678", "Șurub fixare 4,8×35 mm 250 buc/cutie", "buc", 1),
+    ("7100679", "Șurub coasere 4,8×20 mm 250 buc/cutie", "buc", 1),
+    ("7100680", "Vopsea retuș 0,1 l", "buc", 1),
+    ("7100681", "Folie anticondens 140 – 75 mp/rolă", "buc", 9),
+    ("7100682", "Șurub clasic 500 buc/cutie zincat", "buc", 12),
+    ("CN09A1", "Vopsitorii pe lambriu de lemn, executate cu vopsele de ulei în 2 straturi", "mp", 150),
+    ("6103218", "Vopsea ulei orice culoare", "kg", 36),
+]
+
+LICITATII.update({
+    "fantanele": {
+        "fisier": "ADV1561826_DS_Bacau_cazare_OS_Fantanele",
+        "valabilitate": "90 (nouăzeci)",
+        "titlu": "Lucrări refacere acoperiș spații de cazare DSBC 2026 II (O.S. Fântânele)",
+        "autoritate": "REGIA NAȚIONALĂ A PĂDURILOR – ROMSILVA prin DIRECȚIA SILVICĂ BACĂU",
+        "autoritate_scurt": "Direcția Silvică Bacău (O.S. Fântânele)",
+        "email_depunere": "anunturi.seap@bacau.rosilva.ro",
+        "nr_anunt": "ADV1561826",
+        "data_anunt": "17.12.2026",
+        "termen": "23.12.2026",
+        "ora": "15:00",
+        "cpv": "45261910-6 – Reparare de acoperișuri",
+        "valoare": 155100.27,
+        "amplasament": "Spațiile de cazare ale Ocolului Silvic Fântânele, județul Bacău (Direcția Silvică Bacău)",
+        "procedura": "cumpărare directă",
+        "durata": "2 (două) luni efective de la ordinul de începere (caietul de sarcini nr. 12439/02.12.2026 și art. 5.1 "
+                  "din proiectul de contract)",
+        "garantie": "24",
+        "catalog": True,
+        "decizie": "Pădureanu Leonard – Director, Bitir Ioan – Director Tehnic, Tabacaru Ion – Director Economic",
+        "experienta": False, "acces": False, "vizita": False,
+        "distanta": "cca. 200 km (Buzău – Focșani – Bacău – Fântânele; adresa exactă a cantonului se confirmă cu O.S.)",
+        "saptamani": 8,
+        "durata_scurt": "2 luni (8 săptămâni)",
+        "lucrari": [
+            "desfacerea învelitorii existente (480 mp), coborârea controlată, sortarea și evacuarea deșeurilor;",
+            "structura suport a învelitorii din scândură dimensionată 10×2,5 cm (6,5 mc), șipci 5×2,5 cm (250 buc) și "
+            "scândură tivită (2 mc), cu folie anticondens 140 g/mp (9 role) prinsă cu capse;",
+            "învelitoare metalică modulară cu prindere click (fixare ascunsă) din tablă GreenCoat Pural BT 0,53 mm, "
+            "zinc min. 275 g/mp, RAL 7016 gri grafit (564 mp), cu elemente speciale din același material: streașină "
+            "(31 buc), fronton (37), coamă (33), dolie (17), calcan (27), etanșare (66) și tablă plană (3 foi);",
+            "sistem parazăpadă cu bare din țeavă de oțel prevopsită Z200 (22 seturi de 3 m cu prinderi);",
+            "sistem pluvial 125/90 din tablă de 0,60 mm (Scandic Color GreenCoat RWS sau echivalent): jgheaburi "
+            "(10 × 3 m + 16 × 4 m), 138 cârlige, burlane (22 × 3 m), coturi, racorduri, colțare, capace, brățări;",
+            "montaj lambriu din lemn de 19 mm (60 mp) și vopsirea lambriului în 2 straturi (150 mp), RAL 7033;",
+            "curățenia finală, evacuarea deșeurilor și recepția la terminarea lucrărilor.",
+        ],
+        "etape": [
+            "Săptămâna 1 – Ordinul de începere, predarea amplasamentului, transportul materialelor (Buzău – Fântânele), "
+            "organizarea de șantier, delimitarea zonei de lucru.",
+            "Săptămânile 1–3 – Desfacerea învelitorii pe tronsoane, verificarea șarpantei, structura suport din scândură "
+            "și șipci, folia anticondens; fiecare tronson se închide în aceeași zi (prelate pe timp de ploaie).",
+            "Săptămânile 3–6 – Montajul tablei click de la streașină spre coamă; coame, dolii, calcane, borduri, "
+            "elemente de etanșare, parazăpezi.",
+            "Săptămânile 6–7 – Sistemul pluvial (jgheaburi, burlane, racorduri), lambriul de lemn.",
+            "Săptămâna 8 – Vopsirea lambriului în 2 straturi, retușuri, curățenie, evacuarea deșeurilor, recepția.",
+        ],
+        "materiale": [
+            "tablă click ", Y("RA1 Mat Premium Plus GreenCoat Pural BT 0,53 mm RAL 7016 (sau echivalent – producătorul "
+            "și denumirea comercială se confirmă la comandă, cu fișă tehnică, declarație de performanță și garanție "
+            "50 ani coroziune / 35 ani culoare)"), "; elemente speciale din același material; sistem pluvial ",
+            Y("Scandic Color 0,60 mm GreenCoat RWS sau echivalent"), "; parazăpezi cu țeavă Z200 prevopsită; folie "
+            "anticondens 140 g/mp; scândură și șipci de rășinoase; lambriu 19 mm; vopsea pe bază de apă RAL 7033; "
+            "șuruburi de fixare și coasere, adeziv Colonzinc.",
+        ],
+        "f3": [("Deviz ofertă DMI054 (varianta II) – Refacere acoperiș spații de cazare O.S. Fântânele", _F3_FANT)],
+        "note_f3": "Sursa: Anexa 1 la caietul de sarcini nr. 12439/02.12.2026 – Lista cu cantitățile de lucrări (F3, "
+                   "deviz ofertă DMI054 varianta II), 42 de poziții cu aceleași coduri și cantități. Cumpărare directă, "
+                   "prețul cel mai scăzut; fără cerințe de experiență, cifră de afaceri sau ISO (doar certificat ONRC). "
+                   "Garanție 24 luni, GBE 5%, durata 2 luni. Oferta pe e-mail la anunturi.seap@bacau.rosilva.ro + "
+                   "prețul publicat în catalogul SICAP până la 23.12.2026 ora 15:00. Transportul, cazarea echipei și "
+                   "containerele de deșeuri sunt incluse în prețul articolelor de manoperă (F3 nu are rânduri pentru "
+                   "ele).",
+    },
+})
+
+
 if __name__ == "__main__":
     LICITATII["dofteana"]["distanta"] = "cca. 190 km (Buzău – Focșani – Onești – Dofteana)"
     LICITATII["c4"]["distanta"] = "cca. 115 km (Buzău – București)"
@@ -2540,6 +2655,11 @@ if __name__ == "__main__":
         [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, .40, .40, .20],            # C6
         [.10, .10, .10, .10, .10, .10, .10, .08, .07, .05, .03, .02, .02, .01, .01, .005, .005],  # comune
     ]
+    LICITATII["fantanele"]["analize"] = analize_bilzi.FANTANELE
+    LICITATII["fantanele"]["depunere"] = ("e-mail anunturi.seap@bacau.rosilva.ro până la 23.12.2026 ora 15:00 + valoarea "
+                                          "ofertei publicată în catalogul SICAP (CPV 45261910-6, denumirea din anunț) până "
+                                          "la aceeași oră")
+    LICITATII["fantanele"]["grafic"] = [[0.10, 0.15, 0.15, 0.15, 0.15, 0.12, 0.10, 0.08]]
     resurse = ofin.citeste_resurse()
     OUT.mkdir(exist_ok=True)
     chei = sys.argv[1:] or list(LICITATII)

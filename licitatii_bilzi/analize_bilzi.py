@@ -481,3 +481,59 @@ for _cap, _d in zip(_CR, [
      "G.8": _KG},
 ]):
     CFR_RAD.update({(_cap, k): v for k, v in _d.items()})
+
+# ---------------------------------------------------------------- licitații 18.12.2026
+# Spații de cazare O.S. Fântânele (Romsilva DS Bacău, ADV1561826) – F3 deviz DMI054 varianta II: ca la Cabana Romeo,
+# articolele de montaj sunt manoperă, materialele au rânduri proprii. Transportul (Buzău – Fântânele ~200 km),
+# cazarea echipei și containerele de deșeuri sunt incluse în articolele de manoperă (nu au rând propriu în F3).
+CAP_FANT = "Deviz ofertă DMI054 (varianta II) – Refacere acoperiș spații de cazare O.S. Fântânele"
+FANTANELE = {(CAP_FANT, k): v for k, v in {
+    # desfacere învelitoare existentă: coborâre, sortare, 2 containere de 7 mc la 480 mp
+    "RPCT26B1": [("O02", 0.12), ("O03", 0.25), ("T02", 0.0042)],
+    # montaj lambriu lemn 19 mm (60 mp)
+    "CK19A1": [("O01", 0.90), ("O03", 0.20), ("U01", 0.05)],
+    # montaj sistem click + accesorii + pluvial, inclusiv structura suport (scândură, șipcă, folie);
+    # transport materiale ~6 t × 200 km, cazare echipă ~100 nopți, 2 drumuri dus-întors cu microbuzul
+    "CE05A1": [("O02", 0.55), ("O01", 0.10), ("O03", 0.20), ("U02", 0.05), ("U01", 0.03),
+               ("T01", 2.4), ("R10", 0.20), ("R11", 1.6)],
+    "7100461": [("B30", 1.0)],
+    "7100460": [("M02", 1.0)],
+    "7100462": [("B31", 1.0)],
+    "7100463": [("M05", 1.0)],
+    "7100464": [("M05", 1.0)],
+    "7100465": [("B32", 1.0)],
+    "7100466": [("B33", 1.0)],
+    "7100467": [("B34", 1.0)],
+    "7100468": [("M02", 1.0)],
+    "7100650": [("B10", 1.0)],
+    "7100651": [("B12", 1.0)],
+    "7100652": [("B13", 1.0)],
+    "7100654": [("B14", 1.0)],
+    "7100655": [("B15", 1.0)],
+    "7100656": [("B15", 1.0)],
+    "7100657": [("B16", 1.0)],
+    "7100658": [("B17", 1.0)],
+    "7100660": [("B18", 1.0)],
+    "7100661": [("B19", 1.0)],
+    "7100662": [("B20", 1.0)],
+    "7100663": [("B21", 1.0)],
+    "7100664": [("B11", 1.0)],
+    "7100667": [("B01", 1.0)],
+    "7100668": [("B02", 1.0)],
+    "7100669": [("B03", 1.0)],
+    "7100670": [("B04", 1.0)],
+    "7100671": [("B05", 1.0)],
+    "7100672": [("B06", 1.0)],
+    "7100673": [("B07", 1.0)],
+    "7100674": [("B08", 1.0)],
+    "7100675": [("B22", 1.0)],
+    "7100676": [("B23", 1.0)],
+    "7100678": [("B24", 1.0)],
+    "7100679": [("B25", 1.0)],
+    "7100680": [("B26", 1.0)],
+    "7100681": [("B27", 1.0)],
+    "7100682": [("B28", 1.0)],
+    # vopsitorii lambriu 2 straturi (150 mp – ambele fețe / pazii), vopseaua are rând propriu (6103218)
+    "CN09A1": [("O07", 0.30), ("O03", 0.03)],
+    "6103218": [("B29", 1.0)],
+}.items()}
