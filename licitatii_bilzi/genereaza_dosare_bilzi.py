@@ -2505,6 +2505,20 @@ LICITATII.update({
         "decizie": "Pădureanu Leonard – Director, Bitir Ioan – Director Tehnic, Tabacaru Ion – Director Economic",
         "experienta": False, "acces": False, "vizita": False,
         "distanta": "cca. 200 km (Buzău – Focșani – Bacău – Fântânele; adresa exactă a cantonului se confirmă cu O.S.)",
+        "personal": [
+            ["Șef de echipă / conducător tehnic al lucrării", "1", "Execuție, calitate, SSM, legătura cu O.S. Fântânele"],
+            ["Dulgheri", Y("2"), "Structura suport (scândură, șipci), lambriu"],
+            ["Montatori învelitori / tinichigii", Y("3"), "Folie, tablă click, elemente speciale, parazăpezi, pluvial"],
+            ["Muncitori necalificați", Y("2"), "Desfaceri, manipulare materiale, deșeuri, vopsire lambriu (ajutor)"],
+        ],
+        "utilaje": [
+            "autocamion pentru materiale (Buzău – Fântânele) și autoutilitară/microbuz pentru echipă și scule;",
+            "schele metalice și scări, linii de ancorare, hamuri, plase de protecție, prelate pentru închiderea zilnică;",
+            "scule electrice profesionale: fierăstraie circulare, mașini de înșurubat, foarfeci și clești pentru tablă, "
+            "pistol de cuie cu gaz, capsator pentru folie;",
+            "containere pentru deșeuri (2 × 7 mc) și tobogan de evacuare;",
+            "echipamente individuale de protecție pentru lucrul la înălțime.",
+        ],
         "saptamani": 8,
         "durata_scurt": "2 luni (8 săptămâni)",
         "lucrari": [
