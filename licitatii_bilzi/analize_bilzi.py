@@ -537,3 +537,29 @@ FANTANELE = {(CAP_FANT, k): v for k, v in {
     "CN09A1": [("O07", 0.30), ("O03", 0.03)],
     "6103218": [("B29", 1.0)],
 }.items()}
+
+# ---------------------------------------------------------------- licitații 22.12.2026
+# Teatrul de Vară „Radu Beligan” Bacău (invitația 222287/18.12.2026) – Anexa 1 are 10 articole; lucrările cerute de caiet
+# fără rând propriu sunt incluse astfel: desprinderea membranei vechi + deșeurile (~10 kg/mp) în art. 1, tabla aticurilor
+# (cca. 0,30 mp/m, cantitate neprecizată în caiet) în art. 7. Cazare ~0,036 nopți/mp la zona 1, echipă de 6.
+CAP_TVB = "Deviz ofertă – 1. Reparații acoperiș (Anexa nr. 1 la caietul de sarcini)"
+TEATRU_BACAU = {(CAP_TVB, k): v for k, v in {
+    # desprindere membrană existentă, curățare, amorsă în 2 straturi (0,25 kg/mp·strat)
+    "RPCE01A%": [("H24", 0.50), ("O02", 0.16), ("O03", 0.28), ("R15", 0.010), ("R10", 0.045)],
+    "RPCE35A#": [("H12", 1.15), ("H13", 1.12), ("N18", 0.50), ("O02", 0.47), ("O03", 0.16), ("R10", 0.070),
+                 ("R11", 0.80), ("U04", 0.008)],
+    "RPSXB16": [("H17", 1.0), ("H16", 1.0), ("N10", 0.5), ("N18", 0.3), ("O02", 2.0), ("O03", 0.5)],
+    "RPCE27XA-asim": [("H20", 1.0), ("O02", 0.25)],
+    "SB10XA-asim": [("V04", 1.0), ("H13", 0.30), ("N10", 0.3), ("N18", 0.2), ("O02", 0.8), ("O03", 0.2)],
+    # desfacere + înlocuire ~6,5 șuruburi/mp, șnur ~1,15 ml/mp (petreceri longitudinale + transversale), garnituri la
+    # străpungeri, verificare placă cu placă, curățare; linii de viață, nacelă 6 zile
+    "RPCI16XA-asim": [("V01", 6.5), ("V02", 1.15), ("N10", 0.010), ("O02", 0.28), ("O03", 0.12), ("U02", 0.16),
+                      ("D02", 0.0024), ("R17", 0.0008), ("R10", 0.036), ("R11", 0.60)],
+    # dolii + capac deversor desfășurată ~0,80 mp/m + tablă aticuri ~0,30 mp/m
+    "RCSI18C%-asim": [("M20", 1.10), ("V01", 8.0), ("N10", 0.20), ("O02", 0.80), ("O03", 0.30), ("U02", 0.15),
+                      ("R10", 0.10)],
+    "RPCI08C-01%-asim": [("V03", 1.10), ("N17", 0.05), ("O02", 0.25), ("O03", 0.05)],
+    # transport Buzău – Bacău ~185 km (articolul din F3 e scris pe 12 km)
+    "TRA01A12": [("T01", 185.0)],
+    "TRB05A29": [("O03", 2.5)],
+}.items()}

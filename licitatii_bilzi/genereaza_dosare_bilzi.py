@@ -1800,6 +1800,9 @@ def scrisoare(doc, L, opis):
     parts = ["Ca urmare a anunțului de cumpărare directă ", L["nr_anunt"],
              f" publicat în SEAP la data de {L['data_anunt']}, privind atribuirea contractului „{L['titlu']}”, cod CPV ",
              L["cpv"], f", noi, {FIRMA['denumire']}, vă transmitem alăturat oferta noastră."]
+    if L.get("intro"):
+        parts = [L["intro"], f" privind atribuirea contractului „{L['titlu']}”, cod CPV ", L["cpv"],
+                 f", noi, {FIRMA['denumire']}, vă transmitem alăturat oferta noastră."]
     P(doc, *parts, align="j")
     if L["catalog"]:
         P(doc, "Prețul ofertat a fost publicat în catalogul electronic SEAP, sub denumirea și codul CPV din anunț, "
@@ -1935,6 +1938,90 @@ def formular_oferta(doc, L):
     P(doc, "OPERATOR ECONOMIC", after=0)
     P(doc, B(FIRMA["denumire"]), after=0)
     P(doc, "Semnătura autorizată și ștampila")
+
+
+def in_litere(v):
+    """Suma în litere: 12345.67 → „douăsprezece mii trei sute patruzeci și cinci lei și 67 bani”."""
+    U = ["", "unu", "doi", "trei", "patru", "cinci", "șase", "șapte", "opt", "nouă", "zece", "unsprezece", "doisprezece",
+         "treisprezece", "paisprezece", "cincisprezece", "șaisprezece", "șaptesprezece", "optsprezece", "nouăsprezece"]
+    F = {1: "una", 2: "două", 12: "douăsprezece"}
+
+    def sub1000(n, fem=False):
+        w = []
+        if n >= 100:
+            w.append("una sută" if n // 100 == 1 else f"{F.get(n // 100, U[n // 100])} sute")
+            n %= 100
+        if n >= 20:
+            z = {2: "două", 6: "șai"}.get(n // 10, U[n // 10]) + "zeci"
+            w.append(z + (f" și {F.get(n % 10, U[n % 10]) if fem else U[n % 10]}" if n % 10 else ""))
+        elif n:
+            w.append(F.get(n, U[n]) if fem else U[n])
+        return " ".join(w)
+    lei_, bani = divmod(round(v * 100), 100)
+    mii, rest = divmod(lei_, 1000)
+    w = []
+    if mii:
+        w.append("una mie" if mii == 1 else sub1000(mii, True) + (" de" if mii % 100 == 0 or mii % 100 >= 20 else "") + " mii")
+    if rest:
+        w.append(sub1000(rest))
+    de = " de" if lei_ % 100 == 0 or lei_ % 100 >= 20 else ""
+    return " ".join(w) + de + f" lei și {bani:02d} bani"
+
+
+def formular_bacau(doc, L):
+    """Modelul „Formular de ofertă” al Primăriei Municipiului Bacău (docx-ul din documentație)."""
+    c = L["calc"]
+    P(doc, "OFERTANTUL", after=0)
+    P(doc, B(FIRMA["denumire"]), after=10)
+    P(doc, B("FORMULAR DE OFERTĂ"), align="c", size=13, after=10)
+    P(doc, "Către, Primăria Municipiului Bacău, Str. Pictor Theodor Aman nr. 94 C, 600164, BACĂU")
+    P(doc, "Domnilor,")
+    P(doc, f"1. Având în vedere Invitația de participare nr. 222287 din 18.12.2026, subsemnații, reprezentanți ai "
+           f"ofertantului {FIRMA['denumire']}, ne oferim ca, în conformitate cu prevederile și cerințele cuprinse în "
+           "Caietul de sarcini, să executăm „Lucrări de reparații și reetanșare a acoperișului la clădirea Teatrului de "
+           "Vară „Radu Beligan” Bacău” la o valoare totală de ", B(f"{lei(c['total'])} lei"),
+      f" ({in_litere(c['total'])}), la care se adaugă taxa pe valoarea adăugată de ", B(f"{lei(c['tva'])} lei"),
+      f" ({in_litere(c['tva'])}).", align="j")
+    P(doc, "2. Ne angajăm ca, în cazul în care oferta noastră este stabilită câștigătoare, să executăm lucrările conform "
+           "cerințelor beneficiarului.", align="j")
+    P(doc, "3. Ne angajăm să menținem această ofertă valabilă pentru o durată de 90 (nouăzeci) zile, respectiv până la "
+           "data de 18.04.2027, și ea va rămâne obligatorie pentru noi și poate fi acceptată oricând înainte de "
+           "expirarea perioadei de valabilitate.", align="j")
+    P(doc, "4. Până la încheierea și semnarea contractului de achiziție publică această ofertă, împreună cu comunicarea "
+           "transmisă de dumneavoastră, prin care oferta noastră este stabilită admisibilă, vor constitui un contract "
+           "angajant între noi.", align="j")
+    P(doc, "5. Precizăm că nu depunem ofertă alternativă.")
+    P(doc, "6. Înțelegem că nu sunteți obligați să acceptați oferta cu cel mai scăzut preț sau orice altă ofertă pe care "
+           "o puteți primi.", align="j")
+    P(doc, "Data: ", None, before=8)
+    P(doc, f"Subsemnatul {FIRMA['admin']}, în calitate de administrator, legal autorizat să semnez oferta pentru și în "
+           f"numele {FIRMA['denumire']}", align="j")
+    P(doc, "Semnătura autorizată și ștampila")
+
+
+def centralizator_bacau(doc, L):
+    c = L["calc"]
+    t = lei(c["total"])
+    P(doc, B("ANEXA 2 – CENTRALIZATORUL CHELTUIELILOR PE CATEGORII DE LUCRĂRI, OBIECT"), align="c", size=13, after=8)
+    P(doc, "Beneficiar: Municipiul Bacău", after=0)
+    P(doc, f"Executant: {FIRMA['denumire']}", after=0)
+    P(doc, "Obiectivul: Reparații acoperiș la Teatrul de Vară „Radu Beligan”. Obiectul: 1 Obiect (Grup Devize) 1")
+    table(doc, ["Nr. cap. deviz general", "Cheltuieli pe categoria de lucrări", "Valoare fără TVA (lei)"], [
+        ["", B("I. Construcții și instalații"), ""],
+        ["4.1.1", "Terasamente, sistematizare pe verticală și amenajări exterioare", "0,00"],
+        ["4.1.2", "Rezistență", "0,00"],
+        ["4.1.3", "Arhitectură – 1 Reparații acoperiș", t],
+        ["4.1.4", "Instalații", "0,00"],
+        ["4.1.5", "Alte categorii de construcții", "0,00"],
+        ["", B("TOTAL CAPITOL I"), t],
+        ["", "TOTAL CAPITOL II – Montaj", "0,00"],
+        ["", "TOTAL CAPITOL III – Procurare", "0,00"],
+        ["", "TOTAL CAPITOL IV – Probe", "0,00"],
+        ["", B("TOTAL fără TVA"), [B(t)]],
+        ["", "TVA 21%", lei(c["tva"])],
+        ["", B("TOTAL cu TVA"), [B(suma(L, "total_tva"))]],
+    ], widths=[3, 10, 4])
+    semnatura(doc)
 
 
 def suma(L, cheie):
@@ -2215,6 +2302,8 @@ def genereaza_docx(cheie):
     if L.get("anexa_detaliata"):
         sectiuni[2] = anexa_detaliata
         opis[4] = "Anexa la formularul de ofertă – centralizator de prețuri (material / manoperă pe poziții)"
+    if L.get("formular"):
+        sectiuni[1] = globals()[L["formular"]]
     if L.get("fara_decl_contract"):
         sectiuni.remove(decl_contract)
         opis.remove("Declarație privind însușirea modelului de contract")
@@ -2224,7 +2313,7 @@ def genereaza_docx(cheie):
                  "Lista nominală a personalului și a autovehiculelor pentru acces în cazarmă"]
         sectiuni += [decl_164_165_167, experienta, lista_personal]
     elif cheie in ("romeo", "loto", "cfr_galati", "cfr_mangalia", "cfr_sibiu", "salubris", "bjt_tulcea",
-                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad", "fantanele"):
+                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad", "fantanele", "teatru_bacau"):
         opis += ["Declarație privind neîncadrarea în art. 164, 165 și 167 din Legea nr. 98/2016",
                  "Lista lucrărilor similare executate, cu documente constatatoare (informativ)"]
         sectiuni += [decl_164_165_167, experienta]
@@ -2564,6 +2653,118 @@ LICITATII.update({
 })
 
 
+# ---------------------------------------------------------------- licitații 22.12.2026
+LICITATII.update({
+    "teatru_bacau": {
+        "fisier": "Bacau_222287_Teatrul_de_Vara",
+        "valabilitate": "90 (nouăzeci)",
+        "titlu": "Lucrări de reparații și reetanșare a acoperișului la clădirea Teatrului de Vară „Radu Beligan” Bacău",
+        "autoritate": "MUNICIPIUL BACĂU",
+        "autoritate_scurt": "Municipiul Bacău",
+        "email_depunere": "lacramioara.lita@primariabacau.ro",
+        "intro": "Ca urmare a Invitației de participare nr. 222287 din 18.12.2026,",
+        "nr_anunt": "Invitația 222287/18.12.2026",
+        "data_anunt": "21.12.2026",
+        "termen": "18.01.2027",
+        "ora": "neprecizată – se depune cel târziu în ziua lucrătoare anterioară",
+        "cpv": "45453000-7, 45261900-3, 45261310-0, 45421100-5",
+        "valoare": 215000.00,
+        "amplasament": "Teatrul de Vară „Radu Beligan”, str. Vasile Alecsandri nr. 39 bis, municipiul Bacău",
+        "procedura": "achiziție directă",
+        "durata": "60 (șaizeci) de zile calendaristice de la data prevăzută în ordinul de începere",
+        "garantie": "60 (5 ani – reetanșarea învelitorii din tablă) și, respectiv, 120 (10 ani – hidroizolația cu membrane "
+                    "bituminoase)",
+        "catalog": False, "fara_decl_contract": True, "formular": "formular_bacau",
+        "extra": [("centralizator_bacau", "Anexa 2 – Centralizatorul cheltuielilor pe categorii de lucrări, obiect"),
+                  ("decl_asumare_caiet", "Declarație privind asumarea cerințelor din caietul de sarcini")],
+        "opis_extra": ["Fișele tehnice și declarațiile de performanță ale materialelor (membrane, amorsă, șuruburi cu "
+                       "șaibă EPDM, șnur de mastic bituminos, bandă bituminoasă, tablă)"],
+        "decizie": Y("Lucian-Daniel Stanciu-Viziteu – Primar, Mihaela Grosu – Șef Serviciu Achiziții Publice și "
+                     "Contractare Servicii Sociale, Daniel Roșu – Șef Serviciu (semnatarii documentației; lista completă "
+                     "se confirmă la Serviciul Achiziții, tel. 0234 581 849)"),
+        "experienta": False, "acces": False, "vizita": False,
+        "distanta": "cca. 185 km (Buzău – Focșani – Adjud – Bacău)",
+        "saptamani": 8,
+        "durata_scurt": "60 de zile calendaristice (8 săptămâni)",
+        "personal": [
+            ["Șef de echipă / conducător tehnic al lucrării", "1", "Execuție, calitate, SSM, legătura cu beneficiarul"],
+            ["Montatori învelitori metalice / tinichigii", Y("3"), "Șuruburi, șnur de mastic, dolii, deversoare, aticuri"],
+            ["Hidroizolatori (montatori membrane termosudabile)", Y("2"), "Amorsă, membrane, receptori, aeratoare"],
+            ["Muncitori necalificați", Y("2"), "Desprinderea membranei vechi, manipulare materiale, deșeuri, curățenie"],
+        ],
+        "utilaje": [
+            "autocamion pentru materiale și autoutilitară/microbuz pentru echipă și scule;",
+            "nacelă autoridicătoare și automacara, închiriate pentru zilele de acces și ridicare a materialelor;",
+            "linii de viață, puncte de ancorare, hamuri și corzi de asigurare pentru lucrul pe suprafața boltită;",
+            "mașini de înșurubat cu limitator de cuplu, scule de tăiat și fălțuit tablă;",
+            "arzătoare cu furtun și regulator de presiune, butelii cu gaz, role de presare;",
+            "stingătoare la fiecare punct de lucru cu flacără deschisă; echipament individual de protecție.",
+        ],
+        "lucrari": [
+            "Zona 1 – revizia învelitorii din tablă curbată (2.580 mp): înlocuirea integrală a șuruburilor cu șuruburi "
+            "autoforante noi cu șaibă EPDM, înlocuirea garniturilor deteriorate la străpungeri și inserarea unui șnur "
+            "continuu de mastic bituminos la suprapunerile longitudinale și transversale;",
+            "modificarea tablei de dolie și confecționarea capacului deversor la liniile de convergență transversale (160 m);",
+            "bandă bituminoasă de etanșare a petrecerilor la gurile de aerisire (40 m), cu suprapuneri de min. 10 cm;",
+            "Zona 2 – terasa spațiilor tehnice și a cabinelor actorilor (470 mp): desprinderea membranei existente, "
+            "curățarea suportului, amorsarea în două straturi;",
+            "hidroizolație nouă din membrane bituminoase termosudabile în două straturi (470 mp), cu racorduri la "
+            "elementele verticale;",
+            "4 guri de scurgere (receptori), 4 parafrunzare și 4 aeratoare de hidroizolație;",
+            "repararea/înlocuirea, după caz, a tablei de protecție a aticurilor (tablă min. 0,5 mm);",
+            "transportul materialelor, colectarea selectivă și evacuarea deșeurilor la centre autorizate.",
+        ],
+        "etape": [
+            "Săptămâna 1 – ordinul de începere, predarea amplasamentului, măsurători comune, convențiile de mediu, SSM și "
+            "situații de urgență; aprovizionare; montarea liniilor de viață și împrejmuirea zonei de lucru.",
+            "Săptămânile 1–5 (Zona 1) – verificarea placă cu placă, apoi, pe tronsoane: desfacerea șuruburilor, curățarea "
+            "petrecerii, inserarea șnurului de mastic, montarea șuruburilor noi cu strângere controlată, fără deformarea "
+            "tablei sau strivirea garniturii. Fiecare tronson se închide în aceeași zi.",
+            "Săptămânile 4–6 – modificarea doliilor, capacele deversoare, tabla aticurilor cu pantă de scurgere, banda "
+            "bituminoasă pe toată circumferința gurilor de aerisire.",
+            "Săptămânile 5–7 (Zona 2) – desprinderea membranei vechi pe porțiuni, curățare, amorsă în două straturi (uscare "
+            "min. 2 ore), receptori și aeratoare; primul strat de membrană din zona cea mai joasă spre amonte, țesut, cu "
+            "suprapuneri de min. 10 cm frontal și 7 cm longitudinal; verificare prin ciocănire și proces-verbal de lucrări "
+            "ascunse; al doilea strat decalat, cu sudurile primului strat acoperite de mijlocul membranei superioare. "
+            "Lucrările la cald se fac numai la peste 5 °C și fără ploaie, ninsoare, ceață sau vânt puternic (C112-86).",
+            "Săptămâna 8 – verificarea etanșeității și a cuplului de strângere, prin sondaj; remedieri, curățarea "
+            "acoperișului, evacuarea deșeurilor, documentele de calitate și recepția.",
+            "Lucrările zgomotoase sau care cer acces la scenă se programează împreună cu beneficiarul, în funcție de "
+            "programul de spectacole.",
+        ],
+        "materiale": [
+            "șuruburi autoforante zincate cu șaibă de etanșare EPDM; șnur de mastic bituminos elastic, rezistent la UV; ",
+            Y("membrane bituminoase SBS termosudabile – strat 1 de 4 kg/mp fără ardezie și strat 2 cu ardezie (tipul exact "
+              "și fișele tehnice se confirmă cu furnizorul, compatibile cu garanția de 10 ani)"),
+            "; amorsă bituminoasă; bandă bituminoasă autoadezivă de 100 mm; receptori cu flanșă pentru membrane, "
+            "parafrunzare, aeratoare; tablă prevopsită 0,50 mm (BILKA) pentru dolii, deversoare și aticuri.",
+        ],
+        "f3": [("Deviz ofertă – 1. Reparații acoperiș (Anexa nr. 1 la caietul de sarcini)", [
+            ("RPCE01A%", "Amorsarea suprafețelor pentru aplicarea izolației hidrofuge, executată cu două straturi din "
+                         "soluție bituminoasă de profunzime", "mp", 470),
+            ("RPCE35A#", "Izolații hidrofuge la acoperiș cu membrane bituminoase, executate prin încălzire cu flacără, "
+                         "2 straturi", "mp", 470),
+            ("RPSXB16", "Montarea gurii de scurgere (receptor)", "buc", 4),
+            ("RPCE27XA-asim", "Montat parafrunzare", "buc", 4),
+            ("SB10XA-asim", "Montat aerator hidroizolație terasă la membrane bituminoase", "buc", 4),
+            ("RPCI16XA-asim", "Revizia învelitorilor din tablă cutată (înlocuire șuruburi, garnituri și etanșare îmbinări)",
+             "mp", 2580),
+            ("RCSI18C%-asim", "Modificare tablă dolie și confecționare capac deversor la liniile de convergență "
+                              "transversale", "m", 160),
+            ("RPCI08C-01%-asim", "Aplicare bandă bituminoasă etanșare petreceri la partea superioară la hidroizolațiile "
+                                 "actuale", "m", 40),
+            ("TRA01A12", "Transportul rutier al materialelor, semifabricatelor cu autobasculanta pe dist. = 12 km", "t", 5.26),
+            ("TRB05A29", "Transportul materialelor și deșeurilor prin purtat direct, materiale incomode sub 25 kg, "
+                         "distanța 90 m", "t", 5.26),
+        ])],
+        "note_f3": "Sursa: Anexa nr. 1 la caietul de sarcini nr. 185130/07.09.2026 (Deviz „1”), 10 articole cu aceleași "
+                   "coduri și cantități. Desprinderea membranei existente și eliminarea deșeurilor sunt incluse în art. 1, "
+                   "iar repararea/înlocuirea tablei aticurilor (cca. 48 mp) în art. 7. Prețul din art. 9 acoperă transportul "
+                   "real al materialelor până la Bacău. Cheltuieli indirecte 10%, ca în formularul autorității.",
+    },
+})
+
+
 if __name__ == "__main__":
     LICITATII["dofteana"]["distanta"] = "cca. 190 km (Buzău – Focșani – Onești – Dofteana)"
     LICITATII["c4"]["distanta"] = "cca. 115 km (Buzău – București)"
@@ -2674,6 +2875,11 @@ if __name__ == "__main__":
                                           "ofertei publicată în catalogul SICAP (CPV 45261910-6, denumirea din anunț) până "
                                           "la aceeași oră")
     LICITATII["fantanele"]["grafic"] = [[0.10, 0.15, 0.15, 0.15, 0.15, 0.12, 0.10, 0.08]]
+    LICITATII["teatru_bacau"]["analize"] = analize_bilzi.TEATRU_BACAU
+    LICITATII["teatru_bacau"]["indirecte"] = 0.10
+    LICITATII["teatru_bacau"]["depunere"] = ("e-mail lacramioara.lita@primariabacau.ro sau plic sigilat la Primăria Bacău, "
+                                             "str. Pictor Teodor Aman nr. 94 C, camera 11; clarificări până la 11.01.2027")
+    LICITATII["teatru_bacau"]["grafic"] = [[0.08, 0.13, 0.13, 0.14, 0.16, 0.16, 0.14, 0.06]]
     resurse = ofin.citeste_resurse()
     OUT.mkdir(exist_ok=True)
     chei = sys.argv[1:] or list(LICITATII)

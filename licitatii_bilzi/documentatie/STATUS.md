@@ -106,3 +106,6 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 - ⚪ `SCN1182686_Apa_Brasov_Prejmer` – Compania Apa Brașov, SE Prejmer, 396.017,50 lei, termen 18.01.2027: antemăsurătoarea (8 pag., scanată) nu are acoperiș (tencuieli, termopane, epoxidic, sanitare).
 - ⚪ ADV1559927 Penitenciarul Jilava (camere vizită, interior), MC1040297 SJU Bacău (consultare de piață, garderobă).
 - Termene apropiate pentru oferte deja făcute: SCN1182052 CFR Sibiu baracă – 02.12 15:00 (SEAP, vizită obligatorie); ADV1559372 Școala Centrală Câmpina – 02.12 16:00 (e-mail); CN1098200 CFR Sibiu clădire administrativă – 14.12 15:00 (SEAP, vizită obligatorie).
+
+## Descărcate pe 22.12.2026 (ofertă făcută – vezi licitatii_bilzi/oferte/Bacau_222287)
+- `PMB_Teatru_Vara_Bacau` – Municipiul Bacău, invitația nr. 222287/18.12.2026, caiet de sarcini nr. 185130/07.09.2026 (11 pag., F3 la pag. 9–10, centralizator pag. 11): reetanșare acoperiș Teatrul de Vară „Radu Beligan”, 215.000 lei, termen 18.01.2027 (ora neprecizată), clarificări până la 11.01.2027, e-mail lacramioara.lita@primariabacau.ro. Fără experiență/CA/ISO. Garanție 5 ani (tablă) / 10 ani (hidroizolație). Ofertă 197.363,14 lei fără TVA (91,8%, adaos 25%, indirecte 10%). De clarificat: F3 nu are rânduri pentru desprinderea membranei vechi și tabla aticurilor (incluse în art. 1 și 7).
