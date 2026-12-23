@@ -563,3 +563,29 @@ TEATRU_BACAU = {(CAP_TVB, k): v for k, v in {
     "TRA01A12": [("T01", 185.0)],
     "TRB05A29": [("O03", 2.5)],
 }.items()}
+
+# ---------------------------------------------------------------- licitații 23.12.2026
+# CFR Călători București – clădire administrativă + dormitor mecanici (SCN1183295), 894 mp terasă. Echipă de 6, navetă
+# Buzău – București (~230 km/zi, ~40 zile) și 2 curse de materiale, incluse în poziția 9. Aticul de 195 m cere
+# racordarea membranei pe verticală (~0,30 m => +6,5% la membrana finală și amorsă).
+CAP_CFR_AD = "Modernizare acoperiș și refacere sistem evacuare ape pluviale"
+CFR_ADMIN = {(CAP_CFR_AD, k): v for k, v in {
+    # mai multe straturi vechi (50 mc deșeuri / 894 mp ≈ 5–6 cm), decopertare mecanică + manuală până la placă
+    "1": [("O02", 0.20), ("O03", 0.70), ("R14", 0.10), ("J15", 0.15), ("R17", 0.0011)],
+    "2": [("W02", 1.0), ("O03", 1.0)],
+    # ~0,5 t/mc afânat; încărcare, coborâre, transport și eliminare la operator autorizat
+    "3": [("R15", 0.50), ("O03", 2.5)],
+    "4": [("W03", 1.0), ("O03", 1.0)],
+    "5": [("M33", 25.0), ("O04", 0.70), ("O03", 0.40)],
+    "6": [("N15", 1.15), ("N18", 0.25), ("O02", 0.30), ("O03", 0.10)],
+    "7": [("N17", 0.32), ("O02", 0.05), ("O03", 0.03)],
+    "8": [("W01", 1.10), ("N18", 0.05), ("O02", 0.10), ("O03", 0.05)],
+    "9": [("R13", 1.22), ("N18", 0.28), ("O02", 0.32), ("O03", 0.12), ("R11", 10.3), ("F07", 0.00224)],
+    "10": [("V04", 1.0), ("R13", 0.30), ("N10", 0.30), ("N18", 0.20), ("O02", 0.80), ("O03", 0.20)],
+    "11": [("H17", 1.0), ("H16", 1.0), ("H20", 1.0), ("N10", 0.50), ("N18", 0.30), ("O02", 2.5), ("O03", 1.0)],
+    # tablă prevopsită 0,50 mm, desfășurată ~60 cm + suprapuneri, inclusiv demontarea șorțurilor vechi
+    "12": [("M20", 0.70), ("K04", 3.0), ("N10", 0.12), ("O02", 0.65), ("O03", 0.25), ("U02", 0.10)],
+    # ~10 m de coloană la fiecare din cele 9 puncte (înălțimea se măsoară la vizită)
+    "13": [("W04", 10.5), ("W05", 1.0), ("N10", 1.0), ("M33", 25.0), ("J15", 2.0), ("O02", 9.0), ("O03", 6.0)],
+    "14": [("W06", 1.0)],
+}.items()}

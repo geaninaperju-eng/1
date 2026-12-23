@@ -109,3 +109,6 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 
 ## Descărcate pe 22.12.2026 (ofertă făcută – vezi licitatii_bilzi/oferte/Bacau_222287)
 - `PMB_Teatru_Vara_Bacau` – Municipiul Bacău, invitația nr. 222287/18.12.2026, caiet de sarcini nr. 185130/07.09.2026 (11 pag., F3 la pag. 9–10, centralizator pag. 11): reetanșare acoperiș Teatrul de Vară „Radu Beligan”, 215.000 lei, termen 18.01.2027 (ora neprecizată), clarificări până la 11.01.2027, e-mail lacramioara.lita@primariabacau.ro. Fără experiență/CA/ISO. Garanție 5 ani (tablă) / 10 ani (hidroizolație). Ofertă 197.363,14 lei fără TVA (91,8%, adaos 25%, indirecte 10%). De clarificat: F3 nu are rânduri pentru desprinderea membranei vechi și tabla aticurilor (incluse în art. 1 și 7).
+
+## Descărcate pe 23.12.2026 (ofertă făcută – vezi licitatii_bilzi/oferte/SCN1183295)
+- `SCN1183295_cfr_admin_dormitor` – CFR Călători SRTFC București, clădire administrativă + dormitor mecanici, Calea Griviței 347: hidroizolație 894 mp, 492.235,64 lei, SEAP, termen 11.01.2027 15:00, vizită obligatorie, garanție participare 4.922 lei, fără experiență/CA/ISO. Caiet scanat 4 pag.; tabelul de prețuri e în Documentatie-semnat.docx. Ofertă 237.773,23 lei fără TVA (48,3%, adaos 25%, indirecte 10%). De clarificat: pozițiile 10–11 lipsesc din formular; reparații membrană 200/894 mp; diverse 20% distincte.

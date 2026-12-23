@@ -1662,6 +1662,122 @@ LICITATII.update({
 })
 
 
+# ---------------------------------------------------------------- licitații 23.12.2026
+LICITATII.update({
+    "cfr_admin": {
+        "fisier": "SCN1183295_CFR_Calatori_Bucuresti_cladire_administrativa",
+        "valabilitate": "90 (nouăzeci)",
+        "titlu": "Modernizare acoperiș și refacere sistem evacuare ape pluviale Clădire administrativă + dormitor "
+                 "mecanici la Depoul București Călători",
+        "autoritate": "SNTFC „CFR CĂLĂTORI” S.A. – Sucursala Regională de Transport Feroviar de Călători București",
+        "autoritate_scurt": "S.R.T.F.C. București",
+        "email_depunere": "depunere online în SEAP (procedura simplificată SCN1183295, nr. referință SRTFCBUC53/2026)",
+        "nr_anunt": "SCN1183295",
+        "data_anunt": "22.12.2026",
+        "termen": "11.01.2027",
+        "ora": "15:00",
+        "cpv": "45261310-0 – Lucrări de hidroizolare",
+        "valoare": 492235.64,
+        "amplasament": "Depoul București Călători, Calea Griviței nr. 347, sector 1, București",
+        "procedura": "procedură simplificată (Legea nr. 99/2016)",
+        "sectorial": True,
+        "durata": "90 (nouăzeci) de zile calendaristice de la predarea amplasamentului și emiterea ordinului de începere",
+        "garantie": "24",
+        "catalog": False,
+        "decizie": "Ciprian Ștefan Franculescu – Director SRTFC București; Roxana Mihaela Mircioiu – Contabil Șef; "
+                   "Ștefania Lazăr – Compartiment Juridic; Iuliana Talpiga – Șef Serviciu OTD și IT; Magdalena Manaila – "
+                   "Șef Serviciu Aprovizionare, Achiziții și Administrativ; Cornel Niculescu – Economist, Serviciul "
+                   "Aprovizionare, Achiziții și Administrativ (din fișa de date DF1287237)",
+        "experienta": False, "acces": False, "vizita": True,
+        "formular": "formular_cfr_admin", "anexa_fn": "anexa_cfr_admin",
+        "norme": "Lucrările se execută cu respectarea Legii nr. 10/1995 privind calitatea în construcții, a HG nr. 343/2017 "
+                 "privind recepția lucrărilor, a normativelor NP 121/2006, NP 040/2002 și NP 069/2002, a Legii nr. 50/1991 "
+                 "și a celorlalte reglementări din caietul de sarcini, inclusiv a normelor specifice activității feroviare.",
+        "extra": [("tabel_cerinte_cfr", "Formularul de propunere tehnică (tabel cerință – mod de îndeplinire, Cap. 1–6)"),
+                  ("decl_asumare_caiet", "Declarație privind asumarea cerințelor din caietul de sarcini"),
+                  ("consimtamant", "Declarație privind acordul prelucrării datelor cu caracter personal (GDPR)")],
+        "opis_extra": ["Fișe tehnice și declarații de performanță: membrană cu ardezie min. 4 mm (armătură poliester "
+                       "200 g/mp), membrană perforată de difuzie, amorsă, aeratoare, sifoane, tablă prevopsită"],
+        "personal": [
+            ["Șef de echipă / conducător tehnic al lucrării", "1", "Execuție, calitate, SSM, legătura cu beneficiarul"],
+            ["Hidroizolatori (membrane termosudabile)", Y("3"), "Amorsă, strat de difuzie, membrană, sifoane, aeratoare"],
+            ["Tinichigii / montatori", Y("1"), "Tabla de atic, coloane pluviale"],
+            ["Muncitori necalificați", Y("2"), "Desfacerea hidroizolației vechi, deșeuri, manipulare, curățenie"],
+        ],
+        "utilaje": [
+            "lift electric / elevator de materiale pentru transportul pe verticală, pe durata execuției;",
+            "containere metalice pentru deșeuri, amplasate în incintă; autocamion și autoutilitară;",
+            "ciocane demolatoare și mașini de tăiat hidroizolația; arzătoare cu regulator de presiune, butelii, role;",
+            "abkant și foarfeci pentru tablă, mașini de găurit și înșurubat;",
+            "linii de ancorare, hamuri, prelate de protecție și stingătoare la fiecare punct de lucru cu flacără.",
+        ],
+        "distanta": "cca. 115 km (Buzău – București)",
+        "saptamani": 13,
+        "durata_scurt": "90 de zile calendaristice (13 săptămâni)",
+        "lucrari": [
+            "desfacerea integrală a hidroizolației vechi (894 mp), până la placa suport, mecanic și manual;",
+            "containere în incintă, încărcarea, transportul și eliminarea deșeurilor (50 mc) la operator autorizat;",
+            "lift electric pentru materiale și deșeuri pe durata lucrărilor pe acoperiș;",
+            "repararea fisurilor și a zonelor degradate ale plăcii cu mortar M100 (200 mp) și reparații locale cu membrană "
+            "bituminoasă (200 mp, conform formularului de ofertă);",
+            "amorsă bituminoasă cu solvent (894 mp) și strat de difuzie din membrană perforată (894 mp);",
+            "membrană bituminoasă cu ardezie, min. 4 mm, armătură din poliester 200 g/mp, lipită la cald (894 mp), cu "
+            "racordare pe atic;",
+            "16 aeratoare și 10 sifoane de acoperiș, conform caietului de sarcini;",
+            "înlocuirea tablei de atic (195 ml) cu tablă prevopsită, cu suprapuneri etanșe și fixare mecanică;",
+            "refacerea sistemului de evacuare a apelor pluviale (9 puncte): racorduri, coloane, piese de trecere, etanșări;",
+            "protejarea echipamentelor de pe acoperiș și curățenia la sfârșitul fiecărei zile.",
+        ],
+        "etape": [
+            "Înainte de ofertare – vizitarea obligatorie a amplasamentului și măsurători (suprafață, lățimea aticului, "
+            "înălțimea coloanelor pluviale, grosimea straturilor vechi).",
+            "Săptămâna 1 – predarea amplasamentului, convențiile SSM, situații de urgență și mediu, organizarea de șantier, "
+            "liftul, containerul, liniile de ancorare, aprovizionarea.",
+            "Săptămânile 2–6 – pe tronsoane: desfacerea hidroizolației vechi, evacuarea deșeurilor, curățarea plăcii, "
+            "repararea fisurilor cu mortar M100 și reparațiile cu membrană. Zona descoperită se protejează în aceeași zi.",
+            "Săptămânile 4–10 – montarea sifoanelor și refacerea coloanelor pluviale; amorsa pe suport uscat; stratul de "
+            "difuzie; membrana cu ardezie, cu suprapuneri de min. 10 cm pe lungime și 15 cm la capete, începând din punctul "
+            "cel mai jos; aeratoarele, distribuite uniform.",
+            "Săptămânile 9–12 – demontarea șorțurilor vechi și montarea tablei de atic, etanșarea marginilor.",
+            "Săptămâna 13 – verificarea etanșeității, remedieri, curățenie, documentele de calitate și recepția.",
+            "Lucrările cu flacără se fac numai pe vreme favorabilă și la temperatura indicată de producătorul membranei, cu "
+            "permis de lucru cu foc.",
+        ],
+        "materiale": [
+            Y("membrană bituminoasă cu ardezie de 4,2 mm, armătură din poliester (se confirmă la furnizor armătura de "
+              "200 g/mp – General Membrane sau echivalent)"),
+            "; membrană perforată pentru strat de difuzie; amorsă bituminoasă cu solvent; membrană PA4 pentru reparații "
+            "locale; mortar M100; aeratoare Ø75; sifoane cu flanșă și parafrunzar; tablă prevopsită 0,50 mm (BILKA) "
+            "pentru atic; tuburi și piese pentru coloane pluviale.",
+        ],
+        "f3": [("Modernizare acoperiș și refacere sistem evacuare ape pluviale", [
+            ("1", "Desfacere hidroizolație existentă deteriorată, până la nivelul plăcii suport", "mp", 894),
+            ("2", "Container pentru debarasare și evacuare deșeuri", "buc", 8),
+            ("3", "Îndepărtarea deșeurilor, transportul deșeurilor la o rampă/groapă autorizată", "mc", 50),
+            ("4", "Închiriere lift electric pentru manipularea materialelor pe acoperiș", "zi", 40),
+            ("5", "Reparații fisuri placă cu mortar M100", "mp", 200),
+            ("6", "Reparații cu membrană bituminoasă (petice/straturi locale)", "mp", 200),
+            ("7", "Aplicat amorsă pe bază de solvent General Membrane (sau echivalent)", "mp", 894),
+            ("8", "Aplicare strat de difuzie – membrană perforată (PVS sau echivalent)", "mp", 894),
+            ("9", "Aplicare strat de membrană bituminoasă cu ardezie PA 4 mm, armătură poliester 200 g/mp, similar General "
+                  "Membrane", "mp", 894),
+            ("10", "Aeratoare – montare (caiet de sarcini, pct. 3.1)", "buc", 16),
+            ("11", "Sifoane (receptoare) de acoperiș – montare (caiet de sarcini, pct. 3.1)", "buc", 10),
+            ("12", "Înlocuire tablă atic – demontarea șorțurilor existente și montarea unei table noi", "ml", 195),
+            ("13", "Refacere sistem evacuare ape pluviale – racorduri la sifoane, coloane pluviale, piese de trecere și "
+                   "etanșări", "buc", 9),
+            ("14", "Material mărunt și alte materiale", "set", 1),
+        ])],
+        "note_f3": "Sursa: formularul din Documentația de atribuire nr. BC5/7/3325/09.12.2026 și Caietul de sarcini "
+                   "nr. BC 7.1/E1/41/1007/26.06.2026. Formularul sare de la poziția 9 la 12: pozițiile 10 (16 aeratoare) și "
+                   "11 (10 sifoane) au fost completate din caiet. Cantitățile lipsă din formular (8 containere, 40 zile de "
+                   "lift, 1 set) sunt estimate de ofertant. Reparațiile cu membrană: 200 mp în formular, 894 mp în caiet – "
+                   "ofertat 200 mp. „Diverse și neprevăzute” (max. 20%) este sumă distinctă în contract (art. 4) și NU este "
+                   "inclusă în preț.",
+    },
+})
+
+
 # ---------------------------------------------------------------- utilitare docx
 
 def lei(v):
@@ -1890,7 +2006,7 @@ def propunere_tehnica(doc, L):
               "remedierea pe cheltuiala noastră a oricărei lucrări care nu respectă caietul de sarcini;",
               "situații de lucrări cu antemăsurătorile aferente, la finalizarea fiecărei etape."]:
         bullet(doc, t)
-    P(doc, "Lucrările se execută cu respectarea Legii nr. 10/1995 privind calitatea în construcții, a HG nr. 273/1994 "
+    P(doc, L.get("norme") or "Lucrările se execută cu respectarea Legii nr. 10/1995 privind calitatea în construcții, a HG nr. 273/1994 "
            "privind recepția lucrărilor, a normativelor NP 069-2014, C 37-1988, ST 014-1996, C 56-2002 și a celorlalte "
            "reglementări din caietul de sarcini.", align="j")
 
@@ -2021,6 +2137,88 @@ def centralizator_bacau(doc, L):
         ["", "TVA 21%", lei(c["tva"])],
         ["", B("TOTAL cu TVA"), [B(suma(L, "total_tva"))]],
     ], widths=[3, 10, 4])
+    semnatura(doc)
+
+
+def formular_cfr_admin(doc, L):
+    """Modelul „Formular de propunere financiară” din Documentația de atribuire SRTFC București."""
+    c = L["calc"]
+    P(doc, B(FIRMA["denumire"]), after=10)
+    P(doc, B("FORMULAR DE PROPUNERE FINANCIARĂ"), align="c", size=13, after=10)
+    P(doc, "Către: S.N.T.F.C. „CFR-CĂLĂTORI” S.A. – S.R.T.F.C. București, Bulevardul Dinicu Golescu nr. 38, sector 1")
+    P(doc, f"1. Examinând documentația procedurii, subscrisa {FIRMA['denumire']}, reprezentată legal prin {FIRMA['admin']}, "
+           "administrator, în conformitate cu prevederile și cerințele cuprinse în documentația mai sus menționată, ne "
+           f"oferim să executăm „{L['titlu']}”, cod CPV 45261310-0, pentru suma de ", B(f"{lei(c['total'])} lei"),
+      f" ({in_litere(c['total'])}), la care se adaugă TVA în valoare de ", B(f"{lei(c['tva'])} lei"),
+      f" ({in_litere(c['tva'])}).", align="j")
+    P(doc, "2. Ne angajăm ca, în cazul în care oferta noastră este stabilită câștigătoare, să executăm lucrarea în termenul "
+           "impus, de 90 de zile calendaristice.", align="j")
+    P(doc, "3. Ne angajăm să menținem această ofertă valabilă pentru o durată de 90 (nouăzeci) de zile, respectiv până la "
+           "data de 11.04.2027, și ea va rămâne obligatorie pentru noi și poate fi acceptată oricând înainte de expirarea "
+           "perioadei de valabilitate.", align="j")
+    P(doc, "4. Până la încheierea și semnarea contractului de achiziție publică această ofertă, împreună cu comunicarea "
+           "transmisă, prin care oferta noastră este stabilită câștigătoare, vor constitui un contract angajant între noi.",
+      align="j")
+    P(doc, "5. Precizăm că nu depunem ofertă alternativă.")
+    P(doc, "6. Am înțeles și consimțim ca, în cazul în care oferta noastră este stabilită ca fiind câștigătoare, să "
+           "constituim garanția de bună execuție în conformitate cu prevederile din documentația de atribuire.", align="j")
+    P(doc, "Data completării: ", None, before=8)
+    P(doc, f"{FIRMA['admin']}, în calitate de administrator, autorizat să semnez oferta pentru și în numele "
+           f"{FIRMA['denumire']}", align="j")
+    P(doc, "Semnătura")
+
+
+def anexa_cfr_admin(doc, L):
+    """Tabelul de prețuri al formularului CFR (un singur preț unitar pe poziție)."""
+    c = L["calc"]
+    k = c["total"] / c["directe"]
+    rows = [[cod, den, um, cant, r2_(sum(pu.values()) * k)] for _, cod, den, um, cant, pu, _ in c["linii"]]
+    val = [r2_(r[3] * r[4]) for r in rows]
+    assert rows[-1][3] == 1
+    val[-1] = rows[-1][4] = r2_(c["total"] - sum(val[:-1]))  # rotunjirile se preiau la poziția „set”
+    P(doc, B("ANEXĂ LA FORMULARUL DE PROPUNERE FINANCIARĂ"), align="c", size=13, after=6)
+    P(doc, f"„{L['titlu']}”", align="c", after=6)
+    table(doc, ["Nr. crt.", "Capitolul de lucrări", "U.M.", "Cantitate", "Preț unitar (lei fără TVA)",
+                "Total (lei fără TVA)"],
+          [[r[0], r[1], r[2], f"{r[3]:g}", lei(r[4]), lei(v)] for r, v in zip(rows, val)] +
+          [["", B("TOTAL GENERAL fără TVA"), "", "", "", [B(lei(c["total"]))]],
+           ["", "TVA 21%", "", "", "", lei(c["tva"])],
+           ["", B("TOTAL cu TVA"), "", "", "", [B(suma(L, "total_tva"))]]],
+          widths=[1.1, 7.6, 1.2, 1.7, 2.7, 2.9], size=9)
+    P(doc, "Prețurile unitare includ manopera, materialele, utilajele, transportul, cheltuielile indirecte și profitul. "
+           "Pozițiile 10 și 11 (aeratoare și sifoane) sunt cele din caietul de sarcini, pct. 3.1. Cantitățile de la "
+           "pozițiile 2, 4 și 14, necompletate în formular, sunt estimate de ofertant.", size=9, align="j")
+    P(doc, "Suma maximă pentru cheltuieli diverse și neprevăzute (cel mult 20% din prețul inițial, conform modelului de "
+           f"contract, art. 4): {lei(r2_(c['total'] * 0.2))} lei fără TVA. Este distinctă de prețul ofertei și nu este "
+           "inclusă în acesta.", size=9, align="j")
+    semnatura(doc)
+
+
+def r2_(x):
+    return ofin.r2(x)
+
+
+def tabel_cerinte_cfr(doc, L):
+    P(doc, B("FORMULAR DE PROPUNERE TEHNICĂ"), align="c", size=13, after=4)
+    P(doc, f"„{L['titlu']}”", align="c", after=8)
+    table(doc, ["Nr. crt.", "Cerința din Caietul de sarcini nr. BC 7.1/E1/41/1007/26.06.2026", "Referința", "Modul de îndeplinire"], [
+        ["1", "Introducere", "Cap. 1", "Cerințele caietului sunt acceptate ca minimale și sunt respectate integral. "
+         "Propunerea tehnică urmează capitolele caietului."],
+        ["2", "Informații generale privind achiziția", "Cap. 2", "Lucrările se execută la Depoul București Călători, Calea "
+         "Griviței nr. 347, sector 1, pentru SNTFC „CFR Călători” S.A. – SRTFC București (Propunerea tehnică, pct. 1)."],
+        ["3", "Obiectul contractului", "Cap. 3", "Executăm toate lucrările de la pct. 3.1: desfacere 894 mp, deșeuri, lift, "
+         "tablă de atic 195 ml, reparații cu mortar M100 și membrană, 16 aeratoare, 10 sifoane, amorsă, strat de difuzie, "
+         "membrană cu ardezie 4 mm / poliester 200 g/mp, sistem pluvial. Respectăm NP 121/2006, NP 040/2002, NP 069/2002, "
+         "Legea 10/1995. Materialele au declarații de performanță / conformitate CE (Propunerea tehnică, pct. 2, 4 și 7)."],
+        ["4", "Capacitatea tehnică și profesională", "Cap. 4", "Personal calificat, cu relații contractuale; organizare de "
+         "șantier, acces, SSM, PSI și norme feroviare în sarcina noastră; hidroizolația se execută numai pe vreme favorabilă; "
+         "remediem orice degradare produsă (Propunerea tehnică, pct. 3, 5, 6 și 9)."],
+        ["5", "Termene de execuție", "Cap. 5", "90 de zile calendaristice de la predarea amplasamentului și ordinul de "
+         "începere (graficul de execuție anexat)."],
+        ["6", "Recepția lucrării", "Cap. 6", "Recepție după verificarea etanșeității, a calității și a documentelor "
+         "materialelor. Garanție 24 de luni; participăm la recepția finală, conform HG 343/2017, și remediem "
+         "deficiențele fără costuri suplimentare (Propunerea tehnică, pct. 8)."],
+    ], widths=[1, 5, 1.9, 9.1], size=9)
     semnatura(doc)
 
 
@@ -2304,6 +2502,8 @@ def genereaza_docx(cheie):
         opis[4] = "Anexa la formularul de ofertă – centralizator de prețuri (material / manoperă pe poziții)"
     if L.get("formular"):
         sectiuni[1] = globals()[L["formular"]]
+    if L.get("anexa_fn"):
+        sectiuni[2] = globals()[L["anexa_fn"]]
     if L.get("fara_decl_contract"):
         sectiuni.remove(decl_contract)
         opis.remove("Declarație privind însușirea modelului de contract")
@@ -2313,7 +2513,7 @@ def genereaza_docx(cheie):
                  "Lista nominală a personalului și a autovehiculelor pentru acces în cazarmă"]
         sectiuni += [decl_164_165_167, experienta, lista_personal]
     elif cheie in ("romeo", "loto", "cfr_galati", "cfr_mangalia", "cfr_sibiu", "salubris", "bjt_tulcea",
-                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad", "fantanele", "teatru_bacau"):
+                   "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad", "fantanele", "teatru_bacau", "cfr_admin"):
         opis += ["Declarație privind neîncadrarea în art. 164, 165 și 167 din Legea nr. 98/2016",
                  "Lista lucrărilor similare executate, cu documente constatatoare (informativ)"]
         sectiuni += [decl_164_165_167, experienta]
@@ -2880,6 +3080,11 @@ if __name__ == "__main__":
     LICITATII["teatru_bacau"]["depunere"] = ("e-mail lacramioara.lita@primariabacau.ro sau plic sigilat la Primăria Bacău, "
                                              "str. Pictor Teodor Aman nr. 94 C, camera 11; clarificări până la 11.01.2027")
     LICITATII["teatru_bacau"]["grafic"] = [[0.08, 0.13, 0.13, 0.14, 0.16, 0.16, 0.14, 0.06]]
+    LICITATII["cfr_admin"]["analize"] = analize_bilzi.CFR_ADMIN
+    LICITATII["cfr_admin"]["indirecte"] = 0.10
+    LICITATII["cfr_admin"]["depunere"] = ("online în SEAP (DUAE + propunere tehnică + propunere financiară + garanție de "
+                                          "participare 4.922 lei, valabilă 3 luni); vizitarea amplasamentului obligatorie")
+    LICITATII["cfr_admin"]["grafic"] = [[.04, .08, .10, .10, .10, .10, .10, .10, .09, .08, .05, .04, .02]]
     resurse = ofin.citeste_resurse()
     OUT.mkdir(exist_ok=True)
     chei = sys.argv[1:] or list(LICITATII)
