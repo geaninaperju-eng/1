@@ -589,3 +589,54 @@ CFR_ADMIN = {(CAP_CFR_AD, k): v for k, v in {
     "13": [("W04", 10.5), ("W05", 1.0), ("N10", 1.0), ("M33", 25.0), ("J15", 2.0), ("O02", 9.0), ("O03", 6.0)],
     "14": [("W06", 1.0)],
 }.items()}
+
+# ---------------------------------------------------------------- licitații 24.12.2026
+# CFR Călători București – remiza circulară linia 20-21 (SCN1183324), 490 mp. Echipă de 6, ~28 zile de lucru cu navetă
+# Buzău – București (~230 km/zi ≈ 6.440 km) și o cursă de materiale, incluse în poziția 9.
+CAP_CFR_RM = "Modernizare acoperiș remiza circulară, segment linia 20-21"
+CFR_REMIZA = {(CAP_CFR_RM, k): v for k, v in {
+    "1": [("O02", 0.20), ("O03", 0.70), ("R14", 0.10), ("J15", 0.15), ("R17", 0.0020)],
+    # un container în formular; ~27 mc de deșeuri afânate => 4 ridicări de 7 mc cuprinse în preț
+    "2": [("W02", 4.0), ("O03", 4.0)],
+    "3": [("R15", 1.0), ("O03", 5.0)],
+    "4": [("W07", 1.0), ("O03", 0.10)],
+    # mortar ~1.900 kg/mc + 5% pierderi, preparat și ridicat pe acoperiș
+    "5": [("M33", 1995.0), ("O04", 14.0), ("O03", 12.0)],
+    "6": [("N15", 1.15), ("N18", 0.25), ("O02", 0.30), ("O03", 0.10)],
+    "7": [("W08", 1.15), ("N18", 0.28), ("O02", 0.30), ("O03", 0.10)],
+    "8": [("N17", 0.32), ("O02", 0.05), ("O03", 0.03)],
+    "9": [("R13", 1.18), ("N18", 0.28), ("O02", 0.32), ("O03", 0.12), ("R11", 13.15), ("F07", 0.00204)],
+    "10": [("M21", 1.05), ("M22", 2.0), ("N11", 0.25), ("N12", 0.33), ("O02", 0.70), ("O03", 0.20), ("U02", 0.10)],
+    "11": [("M23", 1.05), ("M25", 0.17), ("M27", 0.33), ("M28", 0.17), ("M29", 0.70), ("O02", 0.60), ("O03", 0.20),
+           ("U02", 0.10)],
+    # 2 sifoane + 2 coloane de 6 m (se verifică la vizită)
+    "12": [("H17", 2.0), ("H16", 2.0), ("H20", 2.0), ("W04", 12.6), ("W05", 2.0), ("N10", 2.0), ("M33", 50.0),
+           ("J15", 4.0), ("O02", 18.0), ("O03", 12.0)],
+    "13": [("W06", 0.6)],
+}.items()}
+
+# CFR Călători București – Revizia de Vagoane Grivița (SCN1183327), 2.100 mp, două straturi de membrană peste
+# termoizolație. Echipă de 10–12, ~55 zile de lucru cu 2 microbuze (~230 km/zi fiecare = 25.300 km) și 6 curse de
+# materiale (membrane ~28 t, EPS 180 mc), incluse în poziția 12. Agregatele au prețul cu livrare.
+CAP_CFR_GR = "Modernizare acoperiș și refacere sistem evacuare ape pluviale"
+CFR_GRIVITA = {(CAP_CFR_GR, k): v for k, v in {
+    # 40 mc / 2.100 mp ≈ 2 cm: numai membranele vechi
+    "1": [("O02", 0.15), ("O03", 0.50), ("R14", 0.10), ("J15", 0.10), ("R17", 0.0010)],
+    "2": [("W02", 1.0), ("O03", 1.0)],
+    # membrane bituminoase vechi, ~0,9 t/mc
+    "3": [("R15", 0.90), ("O03", 3.0)],
+    "4": [("W03", 1.0), ("O03", 1.0)],
+    "5": [("W10", 1.12), ("N18", 0.20), ("O02", 0.15), ("O03", 0.05)],
+    "6": [("W09", 1.05), ("H04", 0.12), ("O02", 0.15), ("O03", 0.12)],
+    # șapă de 5 cm: ~15 kg ciment, 0,06 mc agregate, fibre 0,9 kg/mc, turnare mecanizată
+    "7": [("H09", 15.0), ("H07", 0.06), ("H08", 0.045), ("H10", 0.05), ("O04", 0.30), ("O03", 0.25)],
+    "8": [("N17", 0.32), ("O02", 0.05), ("O03", 0.03)],
+    "9": [("H12", 1.15), ("N18", 0.25), ("O02", 0.22), ("O03", 0.08)],
+    "10": [("M20", 0.70), ("K04", 3.0), ("N10", 0.12), ("O02", 0.65), ("O03", 0.25), ("U02", 0.10)],
+    # 10 sifoane + ~8 m de coloană la fiecare (se verifică la vizită)
+    "11": [("H17", 10.0), ("H16", 10.0), ("H20", 10.0), ("W04", 84.0), ("W05", 10.0), ("N10", 15.0), ("M33", 250.0),
+           ("J15", 20.0), ("O02", 100.0), ("O03", 65.0)],
+    # inclusiv un aerator la ~60 mp pentru stratul de difuzie, consumabile de montaj, navetă și curse de materiale
+    "12": [("H13", 1.15), ("N18", 0.28), ("O02", 0.26), ("O03", 0.10), ("V04", 0.017), ("W06", 0.0006),
+           ("R11", 12.05), ("F07", 0.00286)],
+}.items()}
