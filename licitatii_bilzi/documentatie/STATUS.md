@@ -120,3 +120,8 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 
 ## Descărcate pe 25.12.2026 (neofertat – condiții de confirmat cu clientul)
 - 🟡 `SCN1183421_BNR_lot13_terasa_C1` – BNR, „Lucrări de reparații și igienizări”, 13 loturi, SEAP, termen 21.01.2027 15:00, clarificări până la 07.01.2027, fără garanție de participare, GBE 7,5%. Lot 13: hidroizolare terasă corp C1 (str. Dr. Staicovici 42-48, București), 555 mp SBS 5 mm + 105 ml glafuri atic, 126.082,57 lei. Cere lucrări similare cu membrane bituminoase (5 ani, fără valoare minimă, se acceptă terț/asociat) și certificat de aplicator de la producătorul membranei, RTE. F3 scanat 2 pag. (lipsește poz. 8). Dacă clientul confirmă cele două condiții → de făcut oferta. Lot 6 Brașov (150.000 lei): aproape numai finisaje interioare.
+
+## 29.12.2026 – raport zilnic (204 anunțuri, 28 noi) – nicio licitație nouă potrivită pentru ofertă
+- 🟡 MC1040482 Energonuclear (CNE Cernavodă, U3): consultare de piață, balustrade ~309,5 m + 174 capace tablă striată, propuneri până la 22.01.2027 13:00; cere ISO 9001 certificat – nu e acoperiș, de decis cu clientul.
+- ⚪ SCN1183458 CFR București, scurgeri placa turnantă (38.682,98 lei) – servicii de canalizare.
+- Termene: SCN1183043 hala RAD – 04.01.2027 15:00 (ultima zi de clarificări 29.12); 11.01, 13.01, 15.01 CFR București; 18.01 Bacău.
