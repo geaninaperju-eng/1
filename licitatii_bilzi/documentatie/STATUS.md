@@ -125,3 +125,9 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 - 🟡 MC1040482 Energonuclear (CNE Cernavodă, U3): consultare de piață, balustrade ~309,5 m + 174 capace tablă striată, propuneri până la 22.01.2027 13:00; cere ISO 9001 certificat – nu e acoperiș, de decis cu clientul.
 - ⚪ SCN1183458 CFR București, scurgeri placa turnantă (38.682,98 lei) – servicii de canalizare.
 - Termene: SCN1183043 hala RAD – 04.01.2027 15:00 (ultima zi de clarificări 29.12); 11.01, 13.01, 15.01 CFR București; 18.01 Bacău.
+
+## 30.12.2026 – raport zilnic (223 anunțuri, 29 noi) – nicio licitație nouă potrivită pentru ofertă
+- 🟡 AJOFM Brașov – Centrul de Tineret, str. Turnului 5A, 120.000 lei, termen 15.01.2027 14:00, plic la str. Lungă 1A: 26 de poziții, aproape numai finisaje interioare (hidroizolație copertină 7,92 mp); clauză suspensivă de finanțare – neofertat, de decis cu clientul.
+- 🔵 SCN1183506 Școala Zorești (Vernești, Buzău), 2.129.492 lei, termen 12.01.2027 15:00 – cere experiență 2.129.492 lei; doar subcontractor.
+- ⚪ Spitalul Județean Miercurea Ciuc, 889.967,80 lei, termen 05.01.2027 10:00 – nu e acoperiș.
+- SCN1183043 hala RAD: reverificat, termen neschimbat 04.01.2027 15:00, aceleași documente.
