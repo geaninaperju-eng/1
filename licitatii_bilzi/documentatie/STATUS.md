@@ -131,3 +131,7 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 - 🔵 SCN1183506 Școala Zorești (Vernești, Buzău), 2.129.492 lei, termen 12.01.2027 15:00 – cere experiență 2.129.492 lei; doar subcontractor.
 - ⚪ Spitalul Județean Miercurea Ciuc, 889.967,80 lei, termen 05.01.2027 10:00 – nu e acoperiș.
 - SCN1183043 hala RAD: reverificat, termen neschimbat 04.01.2027 15:00, aceleași documente.
+
+## 31.12.2026 – raport zilnic (226 anunțuri, 22 noi) – nicio licitație nouă potrivită pentru ofertă
+- 🟡 SCN1183584 Municipiul Bacău – reparații acoperișuri Piața Centrală (677.000 lei) + CAEx (600.000 lei), SEAP, termen 04.02.2027 15:00, prețul cel mai scăzut. Experiență cerută 600.000 lei (lot 1) / 670.000 lei (lot 2) în max. 2 contracte – doar cu asociat/terț susținător; neofertat.
+- ⚪ SCN1183591 Radiocom Semenic (127.500 lei, hidroizolație 496 mp) – lucrarea e în Caraș-Severin, în afara razei.
