@@ -240,3 +240,14 @@ W07;Lift electric / elevator de materiale pentru acoperiș (închiriere, pe oră
 W08;Membrană bituminoasă SBS rezistentă la penetrarea rădăcinilor, cu granule de ardezie (tip Graviflex 5,2 kg/mp, armătură poliester);mp;Material;34.71;Maxbau.ro 24.12.2026: Graviflex 5.2 SBS 210 lei/rolă 5 mp ≈ 42 lei/mp, considerat cu TVA → 34,71 fără TVA – de confirmat rezistența la rădăcini din fișa tehnică
 W09;Polistiren expandat EPS 200, grosime 10 cm;mp;Material;33.63;Căutare web 24.12.2026: Hirsch EPS 200 10 cm 101,72 lei/bax 2,5 mp (e-izolatii.ro) → 40,69 cu TVA → 33,63 fără TVA – de confirmat prețul la furnizor
 W10;Membrană bituminoasă barieră de vapori + strat de difuzie, 2 în 1;mp;Material;25.77;Depozit-online.ro 24.12.2026: membrană autoadezivă cu barieră de vapori, rolă 15 mp 467,73 lei cu TVA → 31,18 → 25,77 fără TVA (reper pentru produsul 2 în 1) – de cerut ofertă
+X01;Membrană bituminoasă elastomerică SBS 4 kg/mp, armătură poliester, flexibilitate la rece -15 °C (strat 1);mp;Material;20;Estimare 01.01.2027 (SBS -15 °C, peste PA4 uzual Hornbach 156–188 lei/rolă 10 mp cu TVA) – de cerut ofertă la furnizor
+X02;Membrană bituminoasă elastomerică SBS 5 kg/mp cu ardezie, armătură poliester, flexibilitate la rece -15 °C (strat 2);mp;Material;26;Estimare 01.01.2027 (între PA4,5 cu ardezie 201 lei/rolă și Graviflex 5,2 kg SBS 42 lei/mp cu TVA) – de cerut ofertă la furnizor
+X03;Fereastră PVC albă fixă, 5 camere, armătură oțel zincat, geam dublu 24 mm Low-E (Ug ≤ 1,1, Uw ≤ 1,5), la comandă, cu livrare;mp;Material;380;Dedeman 01.01.2027: fereastră PVC 5 camere LowE 24 mm 146×116 cm, cu ochi mobil, 779 lei cu TVA → 380 lei/mp fără TVA (cele fixe sunt mai ieftine, diferența acoperă livrarea) – de cerut ofertă la producător
+X04;Vopsea ultralavabilă interior/exterior, albă (găleată 15 l);l;Material;24.74;Hornbach 01.01.2027: Spor ultralavabilă cu silicon interior/exterior 15 l 449 lei cu TVA → 24,74 lei/l fără TVA
+X05;Folie PVC/PE de protecție;kg;Material;14;Estimare – de verificat
+X06;Spumă poliuretanică de montaj (tub 750 ml);buc;Material;32;Estimare – de verificat
+X07;Silicon de etanșare exterior (tub 280 ml);buc;Material;20;Estimare – de verificat
+X08;Ancore / dibluri și șuruburi pentru tâmplărie;buc;Material;1.5;Estimare – de verificat
+X09;Soluție degresantă și antimucegai (biocid) pentru pereți;l;Material;12;Estimare – de verificat
+X10;Suflantă / compresor electric pentru curățare cu aer comprimat;ore;Utilaj;15;Estimare – de verificat
+X11;Transport materiale la baraj Râușor (autoutilitară 3,5 t, Buzău – Râușor dus-întors ~420 km);cursă;Transport;1750;Calcul din K13 (750 lei la 180 km → ~4,2 lei/km × 420 km) – de verificat

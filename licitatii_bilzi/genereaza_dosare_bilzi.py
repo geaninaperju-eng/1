@@ -1948,7 +1948,7 @@ def propunere_tehnica(doc, L):
         ["Amplasament", L["amplasament"]],
         ["Obiect", [f"Execuția lucrărilor „{L['titlu']}”, conform caietului de sarcini și listei de cantități F3"]],
         ["Durata de execuție ofertată", [L["durata"]]],
-        ["Începerea lucrărilor", "În maximum 72 de ore de la emiterea ordinului de începere"],
+        ["Începerea lucrărilor", L.get("incepere", "În maximum 72 de ore de la emiterea ordinului de începere")],
         ["Garanția lucrărilor", [L["garantie"], " de luni calendaristice de la recepția la terminarea lucrărilor"]],
         ["Distanța sediu – amplasament", [Y(L["distanta"])]],
     ], widths=[5, 12])
@@ -2538,10 +2538,12 @@ def genereaza_docx(cheie):
         sectiuni += [decl_164_165_167, experienta, lista_personal]
     elif cheie in ("romeo", "loto", "cfr_galati", "cfr_mangalia", "cfr_sibiu", "salubris", "bjt_tulcea",
                    "dgaspc_mangalia", "tuiasi_t20", "campina", "termocentrale", "depabd", "cfr_rad", "fantanele", "teatru_bacau", "cfr_admin",
-                   "cfr_remiza", "cfr_grivita"):
+                   "cfr_remiza", "cfr_grivita", "leresti"):
         opis += ["Declarație privind neîncadrarea în art. 164, 165 și 167 din Legea nr. 98/2016",
                  "Lista lucrărilor similare executate, cu documente constatatoare (informativ)"]
         sectiuni += [decl_164_165_167, experienta]
+    if L.get("experienta"):
+        opis = [o.replace(" (informativ)", "") for o in opis]
     opis += L.get("opis_extra", [])
     for nume, titlu in L.get("extra", []):
         opis.append(titlu)
@@ -2553,7 +2555,8 @@ def genereaza_docx(cheie):
         sectiuni += [decl_garantie]
     if L.get("sectorial"):
         opis.insert(1, "DUAE completat în SEAP (răspuns la DUAE-cererea entității contractante)")
-        opis.insert(2, "Dovada constituirii garanției de participare")
+        if not L.get("fara_gp"):
+            opis.insert(2, "Dovada constituirii garanției de participare")
     if L.get("vizita"):
         opis.insert(3, "Confirmarea vizitării amplasamentului (obligatorie – fără ea oferta nu este luată în considerare)")
     scrisoare(doc, L, opis)
@@ -3237,6 +3240,452 @@ LICITATII.update({
 })
 
 
+# ---------------------------------------------------------------- licitații 01.01.2027 (Hidroelectrica)
+import analize_bilzi
+
+_HIDRO = "S.P.E.E.H. HIDROELECTRICA S.A. București"
+
+
+def formular_hidro(doc, L):
+    """Formularul PF din „Formulare și modele” (Hidroelectrica)."""
+    c = L["calc"]
+    antet(doc)
+    P(doc, "Formular PF", align="r", size=9)
+    P(doc, B("FORMULAR DE OFERTĂ"), align="c", size=13, after=4)
+    P(doc, f"Pentru executarea lucrărilor: „{L['titlu']}”. Cod CPV: {L['cpv']}", align="c", after=8)
+    P(doc, f"Către {_HIDRO}")
+    P(doc, "Domnilor,")
+    P(doc, f"1. Examinând documentația pentru elaborarea și prezentarea ofertei, subsemnații, reprezentanți ai ofertantului "
+           f"{FIRMA['denumire']}, ne oferim ca, în conformitate cu prevederile și cerințele cuprinse în documentația mai sus "
+           f"menționată, să executăm „{L['titlu']}”, cod CPV {L['cpv']}, la prețul de ", B(f"{lei(c['total'])} lei"),
+      f" ({in_litere(c['total'])}), la care se adaugă taxa pe valoare adăugată în valoare de ", B(f"{lei(c['tva'])} lei"),
+      f" ({in_litere(c['tva'])}).", align="j")
+    for t in [
+        "2. Ne angajăm ca, în cazul în care oferta noastră este stabilită ca fiind câștigătoare, să executăm lucrările în "
+        "conformitate cu cerințele achizitorului.",
+        "3. Ne angajăm să menținem această ofertă valabilă pentru o durată de 90 de zile de la data limită de depunere a "
+        "ofertelor și ea va rămâne obligatorie pentru noi și poate fi acceptată oricând înainte de expirarea perioadei de "
+        "valabilitate.",
+        "4. Până la încheierea și semnarea contractului de achiziție sectorială, această ofertă, împreună cu comunicarea "
+        "transmisă de dumneavoastră, prin care oferta noastră este stabilită ca fiind câștigătoare, vor constitui un contract "
+        "angajant între noi.",
+        "5. Am înțeles și consimțim ca, în cazul în care oferta noastră este stabilită ca fiind câștigătoare, să constituim "
+        "garanția de bună execuție în conformitate cu prevederile din documentația pentru elaborarea și prezentarea ofertei "
+        "(10% din valoarea fără TVA a contractului, în 5 zile lucrătoare de la semnare).",
+        "6. Înțelegem că nu sunteți obligați să acceptați oferta cu cel mai scăzut preț sau oricare altă ofertă pe care o "
+        "puteți primi."]:
+        P(doc, t, align="j")
+    semnatura(doc)
+
+
+def _randuri_f3(L):
+    """Prețuri unitare complete (cu CAM, indirecte și profit) pe poziții; rotunjirile se preiau la o poziție cu cantitate
+    mică, al cărei total se declară separat, ca suma să dea exact totalul ofertei."""
+    c = L["calc"]
+    k = c["total"] / c["directe"]
+    return [[cap, cod, den, um, cant, ofin.r2(sum(pu.values()) * k)] for cap, cod, den, um, cant, pu, _ in c["linii"]]
+
+
+def anexa_hidro(doc, L):
+    c = L["calc"]
+    antet(doc)
+    P(doc, B("ANEXA 1 – OFERTA FINANCIARĂ"), align="c", size=13, after=6)
+    P(doc, f"„{L['titlu']}”", align="c", after=6)
+    P(doc, B("1. Preț ofertă și prețuri unitare"))
+    table(doc, ["Denumire", "Valoare (lei fără TVA)"],
+          [[cap, suma_cap(L, cap)] for cap in capitole(L)] +
+          [[B("Valoarea totală a ofertei"), [B(lei(c["total"]))]], ["TVA 21%", lei(c["tva"])],
+           [B("Total cu TVA"), [B(suma(L, "total_tva"))]]], widths=[12, 5])
+    P(doc, "Prețuri unitare de referință pe articole, cu contribuția asiguratorie, cheltuielile indirecte și profitul incluse. "
+           "Totalul angajant este cel din Formularul PF și din Listele cu cantități (Excel, foaia F3), unde aceste cheltuieli "
+           "sunt evidențiate separat, ca în modelul entității contractante; față de el pot apărea diferențe de rotunjire.",
+      size=9, align="j")
+    tr = []
+    for cap in capitole(L):
+        tr.append(["", B(cap), "", "", ""])
+        tr += [[cod, den, um, f"{cant:g}".replace(".", ","), lei(pu)] for cp, cod, den, um, cant, pu in _randuri_f3(L)
+               if cp == cap]
+    table(doc, ["Simbol", "Denumire", "UM", "Cantitate", "Preț unitar (lei)"], tr, widths=[2.7, 8.6, 1.3, 2, 2.4], size=8)
+    P(doc, B("2. Subcontractanți"))
+    P(doc, "Procentul lucrărilor executate de subcontractanți: 0% din prețul total ofertat. Denumirea părții subcontractate: "
+           "nu este cazul.")
+    P(doc, B("3. Persoane responsabile"))
+    P(doc, f"Responsabil de contract: {FIRMA['admin']}, telefon {FIRMA['tel']}, e-mail {FIRMA['email']}.")
+    P(doc, "În valoarea totală a ofertei sunt incluse toate costurile necesare executării lucrării conform cerințelor "
+           "caietului de sarcini.", align="j")
+    semnatura(doc)
+
+
+def pt_hidro(doc, L):
+    """Formularul PT: comentariu articol cu articol la cerințele caietului de sarcini."""
+    antet(doc)
+    P(doc, "Formular PT", align="r", size=9)
+    P(doc, f"Către {_HIDRO}")
+    P(doc, B("PROPUNERE TEHNICĂ – CORESPONDENȚA CU CAIETUL DE SARCINI NR. 105967/04.11.2026"), align="c", size=12, after=6)
+    P(doc, f"Subsemnatul {FIRMA['admin']}, reprezentant legal al {FIRMA['denumire']}, înmatriculată la Registrul Comerțului "
+           f"sub nr. {FIRMA['rc']}, CUI {FIRMA['cui']}, în calitate de ofertant la procedura de atribuire a contractului de "
+           f"achiziție sectorială având ca obiect „{L['titlu']}”, organizată de {_HIDRO}, formulăm prezenta propunere tehnică, "
+           "ca parte integrantă din oferta noastră:", align="j")
+    P(doc, B("1. Declarație referitoare la veridicitatea informațiilor prezentate"))
+    P(doc, "Subscrisa, prin reprezentantul legal, declară pe propria răspundere, sub sancțiunile aplicate faptei de fals în "
+           "acte publice, că datele și informațiile prezentate în această ofertă sunt reale, complete și corecte și că a luat "
+           "la cunoștință de prevederile art. 326 „Falsul în declarații” din Codul penal. Înțelegem că entitatea contractantă "
+           "are dreptul de a solicita orice informații suplimentare pentru verificare și autorizăm orice instituție sau "
+           "persoană juridică să furnizeze informații reprezentanților Hidroelectrica despre aspectele tehnice de mai jos. "
+           "Oferta a fost întocmită în baza documentației de atribuire și a răspunsurilor la clarificări atașate anunțului.",
+      align="j")
+    P(doc, B("2. Conținutul propunerii tehnice"))
+    R = [
+        ("1.1 Lucrări necesare: refacere hidroizolație; înlocuirea ferestrelor cu ramă metalică cu ferestre PVC; reparații "
+         "tencuieli și zugrăveli lavabile interioare",
+         "Executăm integral toate cele trei categorii, în cantitățile din liste: hidroizolație în două straturi 95 mp, ferestre "
+         "PVC 21,5 mp (6 bucăți), tencuieli 40 mp, spaleți 45 m, zugrăveli 385 mp."),
+        ("1.2 Desfacerea șorțului din tablă zincată și a hidroizolației existente",
+         "Demontăm șorțul aticului (cca. 39 m / 12 mp), hidroizolația veche (95 mp) și șapa de protecție (63 mp), pe porțiuni care "
+         "se pot închide în aceeași zi. Tabla se predă șefului CHE Lerești, cu proces-verbal."),
+        ("1.3 Curățarea suportului cu aer comprimat", "Suflare cu aer comprimat pe 95 mp, pe suport uscat, înainte de șapă și "
+         "de amorsare."),
+        ("1.4 Turnarea stratului de pantă din șapă de ciment", "Șapă din mortar de ciment de 1,5–2 cm pe 63 mp, cu panta dirijată "
+         "către cele 3 guri de scurgere; amorsarea se face după uscare."),
+        ("1.5 Amorsarea integrală a suportului", "Amorsă bituminoasă cu solvent pe toată suprafața, orizontal și vertical (95 mp), "
+         "cca. 0,3 l/mp."),
+        ("1.6 Strat 1: membrană SBS poliester 4 mm / 4 kg/mp, -15 °C sau superior",
+         "Membrană elastomerică SBS, armătură din poliester, 4 kg/mp, flexibilitate la rece de cel puțin -15 °C, lipită la cald. "
+         "Marca și fișa tehnică: se anexează."),
+        ("1.7 Strat final: membrană SBS poliester 5 kg/mp cu ardezie, -15 °C sau superior",
+         "Membrană elastomerică SBS cu ardezie, armătură din poliester, 5 kg/mp, flexibilitate la rece de cel puțin -15 °C, cu "
+         "rosturile decalate față de primul strat și racord pe atic. Marca și fișa tehnică: se anexează."),
+        ("1.8 Montarea șorțului din tablă zincată; gurile de scurgere", "Șorț nou pe 39 m, pe strat de carton bitumat, fixat mecanic "
+         "și etanșat; 3 guri de scurgere Ø100 mm înlocuite și izolate."),
+        ("1.9 Transportul deșeurilor la puncte speciale de colectare", "Deșeurile nevalorificabile se colectează în recipiente "
+         "marcate, se transportă pe cheltuiala noastră la operator autorizat și predăm documentele cerute de HG 1061/2008."),
+        ("1.10 Înlocuirea ferestrelor: PVC 5 camere, armare cu oțel zincat, Uw max. 1,5 W/mpK; geam dublu 24 mm, Low-E, max. "
+         "1,1 W/mpK; marcaj CE", "Ferestre PVC fixe, 5 camere, armate cu oțel zincat, Uw ≤ 1,5 W/mpK, geam dublu de 24 mm Low-E, "
+         "Ug ≤ 1,1 W/mpK, cu marcaj CE: 3 buc. de cca. 1,75 × 2,5 m și 3 buc. de 1,77 × 1,43 m. Facem propriile măsurători înainte "
+         "de comandă. Montaj cu ancore, spumă poliuretanică și etanșare cu silicon."),
+        ("1.11 Glafuri, spaleți, pervaz exterior din tablă zincată", "Reparăm spaleții pe 45 m și montăm 13 m de pervaz exterior din "
+         "tablă zincată, pe pat de mortar și carton bitumat."),
+        ("1.12 Protejarea echipamentelor cu folie; tencuieli și zugrăveli interioare", "Acoperim echipamentele înainte de orice "
+         "lucrare cu praf. Degresăm 200 mp, refacem 40 mp de tencuială și aplicăm două straturi de vopsea lavabilă de "
+         "interior/exterior pe 385 mp."),
+        ("1.13 Transportul materialelor cu auto și prin purtare directă", "Inclus în preț, inclusiv ridicarea cu scripetele pe terasă."),
+        ("1.14 Condiții de execuție (hidroizolații la peste 5 °C, fără ploaie; măsuri pe timp rece la tencuieli; C 3-76, SR EN "
+         "13300, GP 114-2006)", "Membranele se aplică numai la peste 5 °C, pe suport uscat, de lucrători instruiți pentru arzătoare "
+         "cu flacără. La temperaturi sub +5 °C protejăm și încălzim zona de tencuieli, conform instrucțiunilor producătorului."),
+        ("2.1 Rezultate: lucrări conforme, deșeuri sortate, zonă eliberată, documentații", "Predăm graficul actualizat, "
+         "înregistrările de calitate, declarațiile de conformitate/performanță, documentele deșeurilor și zona de lucru curată."),
+        ("2.2 Personal: reprezentant de contract și șef de punct de lucru permanent pe șantier",
+         f"Reprezentant de contract: {FIRMA['admin']}, tel. {FIRMA['tel']}. Șeful de punct de lucru: ____________ (se nominalizează), "
+         "prezent permanent pe șantier. Îndeplinesc toate sarcinile din cap. 3.4. Personalul este calificat, apt medical și "
+         "instruit, iar lista se transmite pentru autorizarea accesului."),
+        ("3.1 Ordinul de începere", "Începem după semnarea contractului, constituirea garanției de bună execuție și emiterea "
+         "ordinului de începere, în funcție de vreme și de acces."),
+        ("3.2 Termen de execuție 40 de zile; mobilizare max. 5 zile lucrătoare", "Executăm în 40 de zile calendaristice de la "
+         "procesul-verbal de predare-primire a amplasamentului. Ne mobilizăm în cel mult 5 zile lucrătoare."),
+        ("4. Garanție tehnică minim 60 de luni", "Acordăm 60 de luni de la aprobarea recepției la terminarea lucrărilor."),
+        ("5. Graficul de execuție", "Este prezentat la propunerea tehnică (6 săptămâni)."),
+        ("6. Listele cu cantități și listele de consumuri – fără valori", "Sunt prezentate la propunerea tehnică, fără prețuri."),
+        ("Cap. 5–6 din caiet: SSM, mediu, calitate, subcontractanți", "Încheiem Convenția SSM/Mediu/SU, respectăm Legea 319/2006, "
+         "HG 300/2006, OUG 195/2005 și OUG 92/2021 și predăm lista substanțelor periculoase cu fișele de securitate. Nu folosim "
+         "subcontractanți."),
+        ("Cap. 7 din caiet: ipoteze și riscuri", "Acceptăm condițiile și alocarea riscurilor din caietul de sarcini."),
+    ]
+    table(doc, ["Nr.", "Cerința", "Modul de îndeplinire"], [[str(i), a, b] for i, (a, b) in enumerate(R, 1)],
+          widths=[1, 6.5, 9.5], size=9)
+    semnatura(doc)
+
+
+def decl_f8(doc, L):
+    antet(doc)
+    P(doc, "Formular nr. 8", align="r", size=9)
+    P(doc, B("DECLARAȚIE"), align="c", size=13, after=0)
+    P(doc, "privind respectarea cerințelor de calitate, protecția mediului, securitate și sănătatea muncii", align="c", after=8)
+    P(doc, f"Subsemnatul {FIRMA['admin']}, reprezentant legal al {FIRMA['denumire']}, declar pe propria răspundere că mă angajez "
+           "să îndeplinesc obligațiile contractuale în conformitate cu regulile obligatorii referitoare la condițiile de muncă și "
+           "de protecție a muncii care sunt în vigoare în România. La elaborarea ofertei am ținut cont de aceste obligații și am "
+           "inclus costul pentru îndeplinirea lor.", align="j")
+    P(doc, "De asemenea, declar, sub sancțiunile aplicate faptei de fals în acte publice, că pe toată durata de execuție a "
+           "lucrărilor voi respecta obligațiile în domeniul legislației mediului, al legislației sociale și al legislației "
+           "muncii, astfel cum sunt menționate în legislația națională, în documentele achiziției și la articolul 18 alineatul "
+           "(2) din Directiva 2014/24/UE.", align="j")
+    P(doc, "Prezenta declarație este valabilă pentru întreaga durată a contractului.")
+    semnatura(doc)
+
+
+def decl_f10(doc, L):
+    antet(doc)
+    P(doc, "Formular 10", align="r", size=9)
+    P(doc, B("DECLARAȚIE"), align="c", size=13, after=0)
+    P(doc, "privind respectarea măsurilor restrictive aplicate conform Regulamentului (UE) 2022/576 al Consiliului din 8 aprilie "
+           "2022 de modificare a Regulamentului (UE) nr. 833/2014", align="c", after=8)
+    f = FIRMA["denumire"]
+    P(doc, f"Subsemnatul {FIRMA['admin']}, reprezentant legal al {f}, în calitate de ofertant la procedura {L['nr_anunt']} pentru "
+           f"achiziția de „{L['titlu']}”, organizată de către S.P.E.E.H. Hidroelectrica S.A., cunoscând prevederile Regulamentului "
+           "(UE) 2022/576, inclusiv art. 5k, sub sancțiunea excluderii din procedura de atribuire și sub sancțiunile aplicabile "
+           "faptei de fals în acte publice, declar următoarele:", align="j")
+    for t in [
+        f"(a) Operatorul economic {f} pe care îl reprezint nu este un resortisant rus ori o persoană fizică sau juridică, o "
+        "entitate sau un organism stabilit în Rusia.",
+        f"(b) Operatorul economic {f} nu este o persoană juridică, o entitate sau un organism ale cărui drepturi de proprietate "
+        "sunt deținute, în mod direct sau indirect, în proporție de peste 50% de o entitate menționată la litera (a).",
+        f"(c) Nici subsemnatul, nici operatorul economic {f} nu suntem o persoană fizică sau juridică, o entitate sau un organism "
+        "care acționează în numele sau în conformitate cu instrucțiunile unei entități menționate la litera (a) sau (b).",
+        "(d) Niciunul dintre subcontractanții, furnizorii sau entitățile pe ale căror capacități mă bazez și care reprezintă mai "
+        "mult de 10% din valoarea contractului nu se încadrează în condițiile de excludere de la literele a), b) și c)."]:
+        P(doc, t, align="j", after=0)
+        P(doc, "DA [X]        NU [ ]", after=6)
+    P(doc, "Înțeleg că, în cazul în care această declarație nu este conformă cu realitatea, sunt pasibil de încălcarea "
+           "prevederilor legislației penale privind falsul în declarații.", align="j")
+    P(doc, Y("Clientul confirmă răspunsurile înainte de semnare. Formularul se cere și furnizorilor care depășesc 10% din "
+             "valoarea contractului (de exemplu, producătorul ferestrelor)."), size=9)
+    semnatura(doc)
+
+
+def decl_f12(doc, L):
+    antet(doc)
+    P(doc, "Formular 12 – Formular PESC", align="r", size=9)
+    P(doc, B("DECLARAȚIE PE PROPRIA RĂSPUNDERE"), align="c", size=13, after=0)
+    P(doc, "privind respectarea măsurilor restrictive aplicate conform Regulamentului (UE) 2025/903 al Consiliului din 13 mai "
+           "2025 de modificare a Regulamentului (UE) nr. 269/2014", align="c", after=8)
+    P(doc, f"Subsemnatul {FIRMA['admin']}, reprezentant legal al {FIRMA['denumire']}, în calitate de ofertant la procedura "
+           f"{L['nr_anunt']} pentru „{L['titlu']}”, organizată de către S.P.E.E.H. Hidroelectrica S.A., cunoscând prevederile "
+           "Regulamentului (UE) 2025/903 și ale Deciziei (PESC) 2025/904, sub sancțiunea excluderii din procedura de atribuire și "
+           "sub sancțiunile aplicabile faptei de fals în acte publice, declar următoarele:", align="j")
+    for t in [
+        f"1. că {FIRMA['denumire']}, precum și entitățile afiliate, subcontractanții și terții susținători nu se află pe lista "
+        "entităților supuse măsurilor restrictive impuse de Uniunea Europeană în temeiul Regulamentului (UE) nr. 269/2014, "
+        "modificat prin Regulamentul (UE) 2025/903, al Deciziei (PESC) 2014/145, modificată prin Decizia (PESC) 2025/904, și al "
+        "Deciziei (PESC) 2014/512, modificată prin Decizia (PESC) 2025/1320;",
+        "2. că nu am participat și nu am permis, direct sau indirect, transferul proprietății, al controlului sau al beneficiului "
+        "economic al intereselor de afaceri ale unor persoane fizice sau juridice sancționate conform legislației europene;",
+        "3. că mă angajez să notific autoritatea contractantă în cazul în care apar modificări în situația juridică a entității "
+        "pe care o reprezint, care ar putea conduce la includerea pe lista sancțiunilor."]:
+        P(doc, t, align="j")
+    semnatura(doc)
+
+
+def docx_tehnic_hidro(L, resurse):
+    """Propunerea tehnică separată, FĂRĂ VALORI: Formular PT + descriere + liste cantități + consumuri + grafic + F8."""
+    doc = new_doc()
+    pt_hidro(doc, L)
+    page_break(doc)
+    propunere_tehnica(doc, L)
+    page_break(doc)
+    P(doc, B("LISTELE CU CANTITĂȚI DE LUCRĂRI PE CATEGORII DE LUCRĂRI – FĂRĂ VALORI"), align="c", size=12)
+    for cap, arts in L["f3"]:
+        P(doc, B(cap), before=6)
+        table(doc, ["Nr.", "Simbol", "Denumire", "UM", "Cantitate"],
+              [[str(i), c, d, u, f"{q:g}".replace(".", ",")] for i, (c, d, u, q) in enumerate(arts, 1)],
+              widths=[1, 3, 9, 1.5, 2.5], size=9)
+    page_break(doc)
+    P(doc, B("LISTELE PRIVIND CONSUMURILE – FĂRĂ VALORI"), align="c", size=12)
+    tot = {}
+    for cap, arts in L["f3"]:
+        for c, _, _, q in arts:
+            for rc, cons in L["analize"][(cap, c)]:
+                tot[rc] = tot.get(rc, 0) + cons * q
+    for cat, nume in (("Material", "C6 – Consumuri de resurse materiale"), ("Manopera", "C7 – Consumuri de mână de lucru"),
+                      ("Utilaj", "C8 – Ore de funcționare a utilajelor"), ("Transport", "C9 – Transporturi")):
+        P(doc, B(nume), before=6)
+        r = [(resurse[k]["denumire"], resurse[k]["um"], v) for k, v in tot.items() if resurse[k]["categorie"] == cat]
+        table(doc, ["Nr.", "Denumirea resursei", "UM", "Consum"],
+              [[str(i), d, u, lei(v)] for i, (d, u, v) in enumerate(r, 1)], widths=[1, 11, 2, 3], size=9)
+    page_break(doc)
+    P(doc, B("GRAFICUL DE EXECUȚIE PROPUS"), align="c", size=12)
+    P(doc, f"Durata: {L['durata_scurt']}", align="c")
+    G = [("Predare amplasament, convenții SSM/mediu, măsurători, comanda ferestrelor", "1"),
+         ("Desfacere șorț, hidroizolație și șapă; curățare", "12"), ("Șapă de pantă, guri de scurgere, uscare", "23"),
+         ("Amorsă și hidroizolație în două straturi, șorț atic", "34"), ("Protejarea echipamentelor, schelă, demontare ferestre", "23"),
+         ("Montaj ferestre PVC, pervaze, spaleți", "345"), ("Desfacere și refacere tencuieli, degresare", "34"),
+         ("Zugrăveli lavabile", "456"), ("Curățenie, documente, recepție", "6")]
+    table(doc, ["Activitate"] + [f"S{i}" for i in range(1, 7)],
+          [[a] + ["■" if str(i) in s else "" for i in range(1, 7)] for a, s in G], widths=[9.5] + [1.2] * 6, size=9)
+    semnatura(doc)
+    page_break(doc)
+    decl_f8(doc, L)
+    lege_sectoriala(doc, L)
+    footer(doc, f"{FIRMA['denumire']} – Propunere tehnică „{L['titlu']}”")
+    path = OUT / f"Propunere_tehnica_FARA_VALORI_{L['fisier']}.docx"
+    doc.save(path)
+    compacteaza_docx(path)
+    return path
+
+
+def clarificari_hidro(L, resurse):
+    """Formularul 14 (clarificări, SEAP) și Formularul 13 (cerere de acces pentru vizită)."""
+    doc = new_doc()
+    P(doc, "Formular nr. 14", align="r", size=9)
+    P(doc, f"Cu referire la: procedura simplificată {L['nr_anunt']} (13267213/2026/197M)", after=0)
+    P(doc, f"Cod CPV: {L['cpv']}", after=0)
+    P(doc, f"Obiect: {L['titlu']}", after=8)
+    P(doc, B("SOLICITĂRI DE CLARIFICĂRI – DOCUMENTAȚIE DE ATRIBUIRE"), align="c", size=13)
+    Q = [("Caiet de sarcini, cap. 2.1 și listele de cantități (ferestre)", "Fotografiile din caiet arată grilaje metalice la "
+          "ferestre. Vă rugăm să precizați dacă grilajele se demontează și se remontează și, dacă da, în ce articol din listă se "
+          "cuprinde această lucrare."),
+         ("Listele de cantități, cap. 2, art. 4 și 5", "Vă rugăm să confirmați că toate cele 6 ferestre sunt fixe, fără ochi mobil "
+          "pentru ventilare sau curățare."),
+         ("Caiet de sarcini, cap. 2.1 și lista 1, art. 5", "Caietul cere turnarea stratului de pantă, iar lista prevede mortar de "
+          "1,5–2 cm grosime. Vă rugăm să confirmați că panta se corectează în limita acestei grosimi medii."),
+         ("Lista 1, art. 7", "Amorsarea integrală nu are rând separat. Vă rugăm să confirmați că se include în articolul 7."),
+         ("Listele de cantități, transport", "Molozul și hidroizolația veche depășesc cantitatea de 2,5 t prevăzută la transport. Vă "
+          "rugăm să confirmați că eliminarea deșeurilor se include în articolele de desfacere."),
+         ("Fișa de date, IV.4.2", "Oferta financiară cere „Formular 10 – Declarație de acceptare a condițiilor contractuale”, dar "
+          "Formularul 10 din modele este declarația privind Regulamentul (UE) 2022/576. Vă rugăm să confirmați că depunem ambele "
+          "declarații.")]
+    table(doc, ["Nr.", "Secțiune", "Întrebare", "Răspuns (entitatea contractantă)"],
+          [[str(i), a, b, ""] for i, (a, b) in enumerate(Q, 1)], widths=[1, 4, 8.5, 3.5], size=9)
+    P(doc, Y("Se trimite în SEAP, secțiunea „Întrebări”, până la 12.01.2027, semnat electronic și în format .docx (limita este de "
+             "8 zile înainte de 21.01.2027)."), size=9)
+    semnatura(doc)
+    page_break(doc)
+    P(doc, "Formular nr. 13", align="r", size=9)
+    P(doc, B("CERERE ACCES HIDROELECTRICA"), align="c", size=13, after=8)
+    P(doc, "Se trimite la claudiu.sima@hidroelectrica.ro și sharges@hidroelectrica.ro", size=9)
+    P(doc, f"Subsemnatul {FIRMA['admin']}, reprezentant al {FIRMA['denumire']}, adresa e-mail {FIRMA['email']}, vă rog să aprobați "
+           "accesul în spațiul Hidroelectrica – priza energetică baraj Râușor (CHE Lerești) următoarelor persoane:", align="j")
+    table(doc, ["Nr.", "Nume și prenume", "Cetățenia", "Firma", "Funcția", "CI / Pașaport seria, nr."],
+          [["1", FIRMA["admin"], None, FIRMA["denumire"], "Administrator", None], ["2", None, None, None, None, None]],
+          widths=[1, 4, 2.5, 4, 2.5, 3], size=9)
+    P(doc, "Pentru ziua: ", None, ", începând cu ora ", None)
+    P(doc, f"Scopul accesului: vizitarea amplasamentului pentru întocmirea ofertei la procedura {L['nr_anunt']} – măsurarea "
+           "ferestrelor și a terasei, verificarea accesului și a grilajelor.", align="j")
+    semnatura(doc)
+    path = OUT / f"Clarificari_F14_si_cerere_vizita_F13_{L['nr_anunt']}.docx"
+    doc.save(path)
+    compacteaza_docx(path)
+    return path
+
+
+LICITATII.update({
+    "leresti": {
+        "fisier": "SCN1183594_Hidroelectrica_Leresti_baraj_Rausor",
+        "valabilitate": "90 (nouăzeci)",
+        "titlu": "CHE Lerești – Refacere hidroizolație și reparații curente la priza energetică baraj Râușor",
+        "autoritate": "S.P.E.E.H. HIDROELECTRICA S.A. – Sucursala Hidrocentrale Curtea de Argeș",
+        "autoritate_scurt": "Hidroelectrica – SH Curtea de Argeș",
+        "email_depunere": "depunere exclusiv online în SEAP (procedura simplificată SCN1183594, nr. referință 13267213/2026/197M)",
+        "nr_anunt": "SCN1183594", "data_anunt": "30.12.2026", "termen": "21.01.2027", "ora": "15:00",
+        "cpv": "45453000-7 – Lucrări de reparații generale și de renovare",
+        "valoare": 61868.91,
+        "amplasament": "Priza energetică baraj Râușor, CHE Lerești, județul Argeș (acces din DJ 734)",
+        "procedura": "procedură simplificată (Legea nr. 99/2016)",
+        "sectorial": True, "fara_gp": True, "catalog": False, "experienta": True, "acces": False,
+        "durata": "40 (patruzeci) de zile calendaristice de la procesul-verbal de predare-primire a amplasamentului",
+        "durata_scurt": "40 de zile calendaristice (6 săptămâni)",
+        "garantie": "60", "saptamani": 6,
+        "incepere": "Mobilizare în maximum 5 zile lucrătoare de la ordinul de începere",
+        "distanta": "cca. 210 km (Buzău – baraj Râușor)",
+        "decizie": "Iulius-Dan Plăveti – Președinte Directorat; Bogdan Nicolae Badea, Ianas Radoi, Radu Ioan Constantin, Florentina "
+                   "Șușnea – membri Directorat; Marian Fetiță – Manager Departament Contabilitate; Ion Moncea – Manager "
+                   "Departament Juridic; Silvia Achilina Sologiuc – Manager Departament Achiziții; Elena Bruma – Șef Serviciu "
+                   "Mentenanță Construcții; Sorin Bogatoniu – Șef Serviciu Achiziții; Marius Vîlcescu – Manager SH Curtea de "
+                   "Argeș; Gheorghe Boian – Șef Serviciu Construcții Hidrotehnice; Victor Bulancea, Georgiana Bucur, Remus "
+                   "Cîmpeanu – ingineri Serviciul Construcții Hidrotehnice; Cristian Neacșu, Georgiana Diaconu – economiști, "
+                   "Compartiment Achiziții (din fișa de date DF1288161)",
+        "formular": "formular_hidro", "anexa_fn": "anexa_hidro",
+        "documente_separate": ["docx_tehnic_hidro", "clarificari_hidro"],
+        "norme": "Lucrările se execută cu respectarea Legii nr. 10/1995, a HG nr. 273/1994 actualizată prin HG nr. 343/2017, a "
+                 "ghidului GP 114-2006 privind hidroizolațiile cu membrane bituminoase, a normativului C 3-76 și a SR EN 13300 "
+                 "pentru zugrăveli și a celorlalte reglementări din caietul de sarcini.",
+        "extra": [("pt_hidro", "Formularul PT – corespondența cu cerințele caietului de sarcini"),
+                  ("decl_f8", "Formular 8 – calitate, mediu, securitate și sănătatea muncii"),
+                  ("decl_f10", "Formular 10 – măsuri restrictive, Regulamentul (UE) 2022/576"),
+                  ("decl_f12", "Formular 12 (PESC) – măsuri restrictive, Regulamentul (UE) 2025/903")],
+        "opis_extra": ["Propunerea tehnică separată, fără valori (liste de cantități, consumuri, grafic) – .pdf și .docx",
+                       "Fișe tehnice: membrane SBS 4 kg/mp și 5 kg/mp cu ardezie (-15 °C), ferestre PVC 5 camere, vopsea lavabilă"],
+        "personal": [
+            ["Șef de punct de lucru", "1", "Permanent pe șantier: execuție, calitate, SSM, legătura cu beneficiarul"],
+            ["Hidroizolatori / tinichigii", Y("2"), "Membrane, guri de scurgere, șorț de atic, pervaze"],
+            ["Zidar / zugrav / montator tâmplărie", Y("1"), "Șapă, tencuieli, ferestre, zugrăveli"],
+            ["Muncitori necalificați", Y("1"), "Desfaceri, manipulare, curățenie"]],
+        "utilaje": ["autoutilitară de 3,5 t și microbuz pentru echipă;", "scripete / elevator pentru ridicarea materialelor pe terasă;",
+                    "ciocan demolator, polizor unghiular, suflantă cu aer comprimat;",
+                    "arzătoare cu regulator de presiune, butelii, role; stingătoare la punctul de lucru cu flacără;",
+                    "schelă metalică tubulară, linii de ancorare, hamuri, folii și prelate de protecție."],
+        "lucrari": [
+            "demontarea șorțului din tablă zincată de la atic (cca. 39 m) și predarea tablei către beneficiar;",
+            "desfacerea hidroizolației vechi (95 mp) și a șapei de protecție (63 mp), curățarea cu aer comprimat;",
+            "șapă de pantă din mortar de ciment de 1,5–2 cm (63 mp) și amorsarea integrală a suportului;",
+            "hidroizolație în două straturi, SBS 4 kg/mp și SBS 5 kg/mp cu ardezie (95 mp), și 3 guri de scurgere Ø100 mm;",
+            "șorț nou din tablă zincată la atic (39 m);",
+            "înlocuirea a 6 ferestre metalice cu ferestre PVC (21,5 mp), spaleți (45 m) și pervaze exterioare (13 m);",
+            "refacerea tencuielilor interioare (40 mp), degresare (200 mp) și zugrăveli lavabile în două straturi (385 mp);",
+            "protejarea echipamentelor, transportul materialelor și evacuarea deșeurilor."],
+        "etape": [
+            "Săptămâna 1 – predarea amplasamentului, Convenția SSM/Mediu/SU, accesul personalului, măsurarea și comanda ferestrelor, "
+            "aprovizionarea, începerea desfacerilor pe terasă.",
+            "Săptămâna 2 – terminarea desfacerilor, curățarea suportului, șapa de pantă, pregătirea gurilor de scurgere. Zonele "
+            "descoperite se protejează în fiecare zi cu prelate.",
+            "Săptămâna 3 – amorsa pe suport uscat și primul strat de membrană; în paralel, la interior, protejarea echipamentelor, "
+            "schela și desfacerea tencuielilor degradate.",
+            "Săptămâna 4 – stratul final cu ardezie, racordurile pe atic, șorțul de tablă; montajul ferestrelor și al pervazelor.",
+            "Săptămâna 5 – spaleți, tencuieli, degresare, primul strat de vopsea lavabilă.",
+            "Săptămâna 6 – al doilea strat, verificarea etanșeității, curățenie, documentele de calitate și recepția.",
+            "Lucrările cu flacără se fac numai la temperaturi de peste 5 °C, fără ploaie, cu permis de lucru cu foc."],
+        "materiale": ["membrană bituminoasă elastomerică SBS, armătură poliester, 4 kg/mp, -15 °C; membrană SBS cu ardezie, armătură "
+                      "poliester, 5 kg/mp, -15 °C; amorsă bituminoasă; guri de scurgere Ø100 mm; tablă zincată; ferestre PVC cu "
+                      "5 camere, geam dublu 24 mm Low-E; mortar de ciment și ciment-var; vopsea lavabilă de interior/exterior."],
+        "f3": [(analize_bilzi.CAP_LR1, [
+            ("RPCT26A1", "Desfacerea învelitorilor din tablă zincată sau neagră de 0,4–0,5 mm grosime, cu recuperarea materialului "
+                         "prin îndepărtarea și tunderea tablei", "mp", 12),
+            ("RPCT41A1", "Desfacerea izolației hidrofuge vechi în vederea refacerii", "mp", 95),
+            ("RPCT40A1", "Desfacerea șapei de protecție la izolații hidrofuge și termice, executate din mortar de ciment 2,5–3,5 cm "
+                         "grosime", "mp", 63),
+            ("H1B01B1(1)", "Pregătirea suprafeței rocii de fundație în vederea betonării în condiții de lucru normale, prin suflare "
+                           "cu aer comprimat (asimilat)", "mp", 95),
+            ("RPCE12A%", "Strat suport (de egalizare) sau șapă de protecție pentru hidroizolații executate la reparații de terase sau "
+                         "balcoane, cu mortar de ciment în grosime de 1,5–2 cm", "mp", 63),
+            ("RPCE29C1(1)", "Izolația gurilor de scurgere interioare sau exterioare executată la repararea teraselor (asimilat)",
+             "buc", 3),
+            ("IZF67B+(1)", "Hidroizolații pentru acoperișuri terasă necirculabilă sistem dublustrat, suport planșeu de beton, lucrare "
+                           "complexitate medie pe suprafețe mari", "mp", 95),
+            ("20043594", "7,2 Membrană bituminoasă cu elastoplastomeri Elastech 1000 PA 5, armare cu poliester, ardezie, 5,0 kg/mp, "
+                         "compound SBS, flexibilitate la rece -15 °C (sau echivalent)", "mp", 104.5),
+            ("20043606", "7,3 Membrană bituminoasă cu elastoplastomeri Elastech 1000 Plus P 4, armare cu poliester, 4,0 kg/mp, "
+                         "compound SBS, flexibilitate la rece -15 °C (sau echivalent)", "mp", 109.25),
+            ("20043630", "7,4 Guri de scurgere 100 mm", "buc", 3),
+            ("RPCI31B1", "Glafuri și copertine din tablă zincată, pe elemente de beton, pe un strat de carton bitumat, la clădiri "
+                         "existente, din tablă de 0,4 mm grosime, cu lățimea desfășurată între 30–50 cm", "m", 39),
+            ("RPCU09E-12#", "Transport cu scripete, inclusiv montare și demontare schelet, încărcare, descărcare (următorii 10 m) "
+                            "(corecție)", "t", 2.5),
+            ("TRA01A08", "Transportul rutier al materialelor, semifabricatelor cu autobasculanta pe dist. = 8 km", "t", 2.5),
+        ]), (analize_bilzi.CAP_LR2, [
+            ("RCSP45A%(1)", "Demontări: ferestre metalice", "kg", 94),
+            ("RPCT10A1", "Desfacerea tencuielilor interioare sau exterioare obișnuite la pereți, pe suprafețe care urmează a se tencui",
+             "mp", 40),
+            ("RPCJ34A#(1)", "Diverse lucrări: spălarea manuală a tencuielilor speciale la fațade (asimilat degresarea suprafețelor)",
+             "mp", 200),
+            ("CK03B+", "Montare ferestre din tâmplărie de PVC, cu un singur canat fix, având suprafața tocului peste 2,5 mp, izolarea "
+                       "rosturilor cu spume poliuretanice, etanșarea cu spume siliconice, montată la pereți din cărămidă plină",
+             "mp", 13.5),
+            ("2,52315E+12 (4,8)", "4,8 Ferestre din profile PVC într-un canat", "mp", 13.5),
+            ("CK02B+", "Montare ferestre din tâmplărie de PVC, cu un singur canat fix, având suprafața tocului între 1 mp și 2,5 mp "
+                       "inclusiv, izolarea rosturilor cu spume poliuretanice, etanșarea cu spume siliconice", "mp", 8),
+            ("2,52315E+12 (5,8)", "5,8 Ferestre din profile PVC într-un canat", "mp", 8),
+            ("RCSJ06A%", "Reparații de tencuieli interioare, în jurul tocurilor și pervazurilor, la uși și ferestre, de 2 cm grosime, "
+                         "drișcuite, spaleți drepți, până la 15 cm lățime", "m", 45),
+            ("RPCJ11A1", "Reparații de tencuieli interioare, subțiri, la pereți și stâlpi din beton armat, drișcuite, 1 cm grosime",
+             "mp", 40),
+            ("RPCR08A#(1)", "Vopsit int/ext cu vopsea acetat polivinil (zugrăveli lavabile), 2 straturi, executat manual, pe tencuieli "
+                            "existente", "mp", 385),
+            ("6104349", "8,4 Vopsea lavabilă Casati Tecnopaint special pentru int/ext (sau echivalent)", "l", 173.25),
+            ("6716912", "8,8 Folie PVC plastifiată tip C gr. = 0,5 mm S 9076", "kg", 9.9985),
+            ("CE23A01%", "Glafuri și copertine de tablă zincată de 0,4 mm grosime, pe un strat de carton bitumat, montate pe o șapă de "
+                         "egalizare din mortar de ciment-var M 100-T, cu lățimea desfășurată până la 15 cm", "m", 13),
+            ("RPCH31A%", "Montarea și demontarea schelei pentru lucrări de construcții: schelă metalică tubulară pentru lucrări int. și "
+                         "ext. până la h = 7 m", "mp", 50),
+            ("TRB05B23", "Transportul materialelor prin purtat direct, materiale incomode peste 25 kg, distanța 30 m", "t", 5),
+            ("TRA02B08", "Transportul rutier al materialelor ușoare cu autocamionul pe dist. = 8 km", "t", 5),
+        ])],
+        "note_f3": "Sursa: Listele cu cantități II.3 din Caietul de sarcini nr. 105967/04.11.2026 (pag. 19–20), cu aceleași simboluri și "
+                   "cantități. Pozițiile 7,2–7,4, 4,8, 5,8, 8,4 și 8,8 sunt materialele articolelor de care țin. Amorsa, cazarea și "
+                   "deplasarea echipei sunt incluse în articolul 7 (lista 1) și articolul 8 (lista 2); eliminarea deșeurilor, în "
+                   "articolele de desfacere. Demontarea grilajelor de la ferestre, vizibile în fotografii, nu are articol și NU este "
+                   "inclusă – de clarificat.",
+    },
+})
+
+
 if __name__ == "__main__":
     LICITATII["dofteana"]["distanta"] = "cca. 190 km (Buzău – Focșani – Onești – Dofteana)"
     LICITATII["c4"]["distanta"] = "cca. 115 km (Buzău – București)"
@@ -3369,6 +3818,11 @@ if __name__ == "__main__":
                                             "participare 8.711 lei, valabilă 3 luni); vizitarea amplasamentului obligatorie "
                                             "(Flaviu Anghel, tel. 0775 674 243)")
     LICITATII["cfr_grivita"]["grafic"] = [[.04, .06, .08, .10, .10, .10, .10, .10, .10, .09, .07, .04, .02]]
+    LICITATII["leresti"]["analize"] = analize_bilzi.LERESTI
+    LICITATII["leresti"]["indirecte"] = 0.05
+    LICITATII["leresti"]["depunere"] = ("online în SEAP (DUAE + propunere tehnică + propunere financiară criptată), semnătură "
+                                        "electronică extinsă; fără garanție de participare; vizită recomandată")
+    LICITATII["leresti"]["grafic"] = [[0.15, 0.40, 0.35, 0.10, 0, 0], [0, 0.05, 0.20, 0.30, 0.30, 0.15]]
     resurse = ofin.citeste_resurse()
     OUT.mkdir(exist_ok=True)
     chei = sys.argv[1:] or list(LICITATII)
@@ -3379,5 +3833,7 @@ if __name__ == "__main__":
         p = ofin.genereaza(L, FIRMA, resurse, OUT / f"Propunere_financiara_BILZI_{L['fisier']}.xlsx", adaos,
                            L.get("indirecte", 0.05), calc)
         print(genereaza_docx(k))
+        for f in L.get("documente_separate", []):
+            print(globals()[f](L, resurse))
         print(p, f"adaos {adaos:.1%}", f"total {calc['total']:,.2f} / estimat {L['valoare']:,.2f}",
               f"= {calc['total'] / L['valoare']:.1%}", "directe", round(calc['directe']))

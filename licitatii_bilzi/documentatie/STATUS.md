@@ -135,3 +135,7 @@ Niciun fișier nu depășește 50 MB (cel mai mare: Călărași „1. CAIET DE S
 ## 31.12.2026 – raport zilnic (226 anunțuri, 22 noi) – nicio licitație nouă potrivită pentru ofertă
 - 🟡 SCN1183584 Municipiul Bacău – reparații acoperișuri Piața Centrală (677.000 lei) + CAEx (600.000 lei), SEAP, termen 04.02.2027 15:00, prețul cel mai scăzut. Experiență cerută 600.000 lei (lot 1) / 670.000 lei (lot 2) în max. 2 contracte – doar cu asociat/terț susținător; neofertat.
 - ⚪ SCN1183591 Radiocom Semenic (127.500 lei, hidroizolație 496 mp) – lucrarea e în Caraș-Severin, în afara razei.
+
+## Descărcate pe 01.01.2027 (ofertă făcută – vezi licitatii_bilzi/oferte/SCN1183594)
+- `SCN1183594_leresti_baraj_rausor` – Hidroelectrica SH Curtea de Argeș, priza energetică baraj Râușor: hidroizolație 95 mp, ferestre PVC 21,5 mp, tencuieli, zugrăveli; 61.868,91 lei, SEAP, termen 21.01.2027 15:00, experiență 50.000 lei cumulat (îndeplinită), fără garanție de participare/CA/ISO, vizită recomandată. Caiet scanat 21 pag. (liste la pag. 19–20). Ofertă 59.946,46 lei fără TVA (96,9%, adaos 13,5%, indirecte 5%). Propunerea tehnică se încarcă separat, FĂRĂ VALORI. De clarificat (până la 12.01): grilajele de la ferestre, ferestre fixe, grosimea pantei. De confirmat prețul la ferestre și la membranele SBS -15 °C.
+- 🔵 SCN1183628 ASE București (învelitoare titan-zinc, 7.669.081 lei; experiență 7,5 mil. lei); SCN1183632 Sector 1 sală de sport temporară.

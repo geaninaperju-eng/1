@@ -640,3 +640,50 @@ CFR_GRIVITA = {(CAP_CFR_GR, k): v for k, v in {
     "12": [("H13", 1.15), ("N18", 0.28), ("O02", 0.26), ("O03", 0.10), ("V04", 0.017), ("W06", 0.0006),
            ("R11", 12.05), ("F07", 0.00286)],
 }.items()}
+
+# ---------------------------------------------------------------- licitații 01.01.2027
+# Hidroelectrica – priza energetică baraj Râușor (SCN1183594). Echipă de 4, ~13 zile de lucru, cazare 11 nopți (44 nopți·persoană), 3 drumuri
+# dus-întors Buzău – Râușor (~420 km) + naveta locală (~1.700 km), 1 cursă de materiale. Mobilizarea este împărțită între
+# articolul 7 (hidroizolație, cap. 1) și articolul 8 (zugrăveli, cap. 2). Membranele, ferestrele, vopseaua, folia și gurile
+# de scurgere au rânduri proprii de material în liste. Transporturile TRA sunt pe 8 km, ca în liste.
+CAP_LR1 = "1. Refacere hidroizolație clădire priză energetică baraj Râușor"
+CAP_LR2 = "2. Înlocuire tâmplărie, refacere tencuieli și zugrăveli interioare"
+LERESTI = {(CAP_LR1, k): v for k, v in {
+    "RPCT26A1": [("O02", 0.30), ("O03", 0.20)],
+    # membrane vechi ~10 kg/mp, cu eliminarea deșeurilor bituminoase
+    "RPCT41A1": [("O02", 0.12), ("O03", 0.32), ("R14", 0.10), ("R15", 0.010)],
+    # șapă 3 cm ~63 kg/mp, cu eliminarea molozului
+    "RPCT40A1": [("O03", 0.60), ("J15", 0.25), ("R15", 0.063)],
+    "H1B01B1(1)": [("X10", 0.03), ("O03", 0.03)],
+    # mortar de ciment 2 cm în medie, cu corectarea pantei către gurile de scurgere
+    "RPCE12A%": [("N19", 42.0), ("O04", 0.40), ("O03", 0.30)],
+    "RPCE29C1(1)": [("H16", 1.0), ("N10", 0.5), ("N18", 0.3), ("O02", 2.0), ("O03", 0.5)],
+    # amorsă integrală + lipirea la cald a două straturi; mobilizarea echipei, accesul la înălțime
+    "IZF67B+(1)": [("N17", 0.32), ("N18", 0.50), ("O02", 0.45), ("O03", 0.15), ("R17", 0.0053), ("R10", 0.20),
+                   ("R11", 7.5), ("X11", 0.0063)],
+    "20043594": [("X02", 1.0)],
+    "20043606": [("X01", 1.0)],
+    "20043630": [("N20", 1.0)],
+    "RPCI31B1": [("M34", 0.45), ("H15", 0.40), ("K04", 3.0), ("N10", 0.08), ("O02", 0.55), ("O03", 0.15),
+                 ("U02", 0.10)],
+    "RPCU09E-12#": [("O03", 3.0), ("W07", 3.0)],
+    "TRA01A08": [("T01", 8.0), ("O03", 1.0)],
+}.items()}
+LERESTI.update({(CAP_LR2, k): v for k, v in {
+    "RCSP45A%(1)": [("O06", 0.10), ("O03", 0.08), ("R14", 0.05)],
+    "RPCT10A1": [("O03", 0.40), ("J15", 0.10), ("R15", 0.030)],
+    "RPCJ34A#(1)": [("X09", 0.12), ("O03", 0.10)],
+    "CK03B+": [("X06", 0.30), ("X07", 0.35), ("X08", 4.0), ("O07", 0.80), ("O03", 0.35), ("U02", 0.15)],
+    "2,52315E+12 (4,8)": [("X03", 1.0)],
+    "CK02B+": [("X06", 0.40), ("X07", 0.45), ("X08", 5.0), ("O07", 1.00), ("O03", 0.35), ("U02", 0.20)],
+    "2,52315E+12 (5,8)": [("X03", 1.0)],
+    "RCSJ06A%": [("M33", 6.0), ("O04", 0.45), ("O03", 0.12)],
+    "RPCJ11A1": [("M33", 18.0), ("K10", 0.15), ("O04", 0.65), ("O03", 0.25)],
+    "RPCR08A#(1)": [("K08", 0.10), ("O07", 0.12), ("O03", 0.03), ("R10", 0.065), ("R11", 2.55), ("X11", 0.00104)],
+    "6104349": [("X04", 1.0)],
+    "6716912": [("X05", 1.0)],
+    "CE23A01%": [("M34", 0.20), ("H15", 0.15), ("M33", 3.0), ("K04", 3.0), ("N10", 0.08), ("O02", 0.40), ("O03", 0.10)],
+    "RPCH31A%": [("U06", 1.0), ("O08", 0.35)],
+    "TRB05B23": [("O03", 2.5)],
+    "TRA02B08": [("T01", 8.0), ("O03", 1.0)],
+}.items()})
